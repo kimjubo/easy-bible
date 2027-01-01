@@ -445,3 +445,792 @@ BIBLE.push(String.raw`
 34 You children of snakes! How can you say good things when you are evil? What fills the heart comes out of the mouth.
 35 Good people take good things out of their store of good. Evil people take evil things out of their store of evil.
 36 I tell you, on the day of judgment people will have to explain every [[careless word|This does not really mean that we will be punished for every silly joke. It means that words that hurt others, or words we do not take responsibility for, are not a light matter to God.]] they have spoken.
+37 By your own words you will be found innocent, and by your own words you will be found guilty.”
+### The Sign of Jonah
+38 Then some of the scribes and Pharisees said to Jesus, “Teacher, we want to see a [[sign|Proof that someone was sent by God. They had already seen many things he did, but they kept asking for more proof without wanting to believe.]] from you.”
+39 He answered, “The evil and unfaithful people of this time ask for a sign! But the only sign they will be given is the sign of [[the prophet Jonah|A prophet who ran away from God’s command and spent three days in the belly of a big fish. Later he went to the Gentile city of Nineveh and told the people to repent, and they did.]].
+40 Jonah was in the belly of the big fish for three days and three nights. In the same way, the Son of Man will be in the heart of the earth for [[three days and three nights|Jews counted even part of a day as a whole day. Jesus was buried on Friday and rose on Sunday, so this counts as three days.]].
+41 At the judgment the people of Nineveh will stand up with the people of this time and show that they are guilty, because Nineveh repented when Jonah preached. But look, someone greater than Jonah is here.
+42 At the judgment the [[queen of the South|The queen of Sheba in 1 Kings 10. She heard how wise Solomon was and made a long journey to see him.]] will stand up with the people of this time and show that they are guilty, because she came from the ends of the earth to hear Solomon’s wisdom. But look, someone greater than Solomon is here.
+### The Unclean Spirit That Comes Back
+43 When an unclean spirit goes out of a person, it wanders through dry places looking for somewhere to rest. If it does not find any,
+44 it says, ‘I will go back to the house I left.’ When it gets there, it finds the house [[empty|If we only drive out what is bad and leave our heart empty, something worse can move in. It means that we need to fill that place with God.]], swept clean, and put in order.
+45 Then it goes and brings back seven other spirits even worse than itself, and they move in and live there. So in the end that person is worse off than before. That is how it will be with the evil people of this time.”
+### The True Family of Jesus
+46 While Jesus was still talking to the crowds, his mother and his [[brothers|Catholics understand these ‘brothers’ to be cousins or other close relatives. In the language of that time, relatives were also called brothers. We believe that Mary stayed a virgin all her life.]] stood outside, wanting to speak with him.
+47 Someone told him, “Your mother and your brothers are standing outside. They want to speak with you.”
+48 Jesus replied, “Who is my mother? Who are my brothers?”
+49 He pointed to his disciples and said, “Here are my mother and my brothers.
+50 Whoever [[does what my Father in heaven wants|Jesus is not looking down on his family. He means that there is a family even deeper than blood. Mary was the very first member of it, because she said yes to God’s word.]] is my brother and sister and mother.”
+## Chapter 13
+### The Sower
+1 That day Jesus went out of the house and sat down by the lake.
+2 So many people gathered around him that he got into a boat and sat in it, while the whole crowd stood on the shore.
+3 He told them many things in [[parables|A way of explaining something difficult through a story from everyday life. Chapter 13 brings together seven parables about the kingdom of heaven.]]. “A sower went out [[to scatter seed|In those days farmers sometimes scattered the seed first and plowed afterward. So some seed fell on the path or on rocky ground.]],” he said.
+4 “Some seeds fell on the path, and birds came and ate them up.
+5 Some fell on rocky ground, where there was not much soil. They sprouted quickly because the soil was not deep.
+6 But when the sun rose, they were scorched. They had no roots, so they dried up.
+7 Some fell among thorns, and the thorns grew up and choked them.
+8 But some seeds fell on good soil and produced grain, a hundred or sixty or thirty times as much as was planted.
+9 If you have ears, listen!”
+### Why Jesus Used Parables
+10 The disciples came and asked him, “Why do you speak to them in parables?”
+11 He answered, “You have been given the gift of knowing [[the mysteries of the kingdom of heaven|Things people cannot find out by themselves and can know only when God shows them. The mystery is that in Jesus, God has already begun to rule.]], but they have not.
+12 [[Those who have will be given more|This is not about money. People who listen with open hearts understand more and more. People who do not want to listen lose even the little they knew.]], and they will have plenty. But those who do not have will lose even what they have.
+13 This is why I speak to them in parables: they look but do not see, and they listen but do not hear or understand.
+14 Isaiah’s prophecy is coming true in them: ‘You will listen and listen, but you will not understand. You will look and look, but you will not see.
+15 [[The hearts of these people have become dull|These words are from Isaiah 6. They do not mean that God stops people from hearing on purpose. They describe the sad fact that people have closed their own ears and eyes.]]. Their ears can hardly hear, and they have shut their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn back to me, and I would heal them.’
+16 But your eyes are blessed because they see, and your ears are blessed because they hear.
+17 I tell you the truth: many prophets and good people wanted to see what you see, but they did not see it. They wanted to hear what you hear, but they did not hear it.
+### What the Parable of the Sower Means
+18 So listen to what the parable of the sower means.
+19 When someone hears the word about the kingdom and does not understand it, the evil one comes and snatches away what was planted in that person’s heart. This is the seed on the path.
+20 The seed on rocky ground is someone who hears the word and accepts it right away with joy.
+21 But this person has no roots and does not last long. When trouble or persecution comes because of the word, this person quickly falls.
+22 The seed among thorns is someone who hears the word, but the worries of this world and the pull of money choke it, and it bears no fruit.
+23 The seed on good soil is someone who hears the word and understands it. Such people bear fruit, some a hundred times, some sixty, and some thirty.”
+### The Wheat and the Weeds
+24 Jesus told them another parable. “The kingdom of heaven is like a man who planted good seed in his field.
+25 While everyone was asleep, his enemy came, scattered [[weeds|This was a poisonous weed that looks very much like wheat. It is hard to tell them apart before the heads appear. Their roots also get tangled together, so the weeds are hard to pull out.]] among the wheat, and went away.
+26 When the plants grew and the grain appeared, the weeds showed up too.
+27 The servants went to the owner and said, ‘Sir, did you not plant good seed in your field? Where did the weeds come from?’
+28 ‘An enemy did this,’ he said. The servants asked, ‘Do you want us to go and pull them out?’
+29 ‘No,’ he said. ‘If you pull out the weeds, you might pull up the wheat with them.
+30 [[Let them both grow together until the harvest|This means that God is patient with a world where good and evil people are mixed together. We should not be in a hurry to decide who the weeds are.]]. At harvest time I will tell the workers to gather the weeds first and tie them in bundles to be burned. Then they will gather the wheat into my barn.’”
+### The Mustard Seed and the Yeast
+31 Jesus told them another parable. “The kingdom of heaven is like a [[mustard seed|A tiny seed, only 1 or 2 millimeters across. The full-grown plant can be taller than a person.]] that a man took and planted in his field.
+32 It is smaller than any other seed. But when it has grown, it is the biggest of the garden plants. It becomes a tree, and the birds of the sky come and live in its branches.”
+33 He told them another parable. “The kingdom of heaven is like [[yeast|It makes bread rise. Just a little is enough to puff up all the dough. Here it is a picture of the power of God’s kingdom, which changes the world without being noticed.]] that a woman mixed into [[a huge batch of flour|The Greek says ‘three measures.’ It was enough to make bread for more than a hundred people.]] until all of it rose.”
+34 Jesus told the crowds all these things in parables. He told them nothing without using a parable.
+35 In this way, what was said through the prophet came true: “I will open my mouth and speak in parables. I will tell things that have been hidden since the world was made.”
+### What the Parable of the Weeds Means
+36 Then Jesus left the crowds and went into the house. His disciples came and said, “Explain to us the parable of the weeds in the field.”
+37 He answered, “The one who plants the good seed is the Son of Man.
+38 The field is the world. The good seed is the children of the kingdom, and the weeds are the children of the evil one.
+39 The enemy who planted the weeds is the devil. The harvest is the end of the world, and the workers are angels.
+40 Just as the weeds are gathered and burned in the fire, so it will be at the end of the world.
+41 The Son of Man will send his angels. They will gather out of his kingdom everyone who leads others into sin and everyone who does evil,
+42 and they will throw them into the blazing furnace. There they will cry and grind their teeth.
+43 Then those who did what is right will shine like the sun in their Father’s kingdom. If you have ears, listen!
+### The Treasure, the Pearl, and the Net
+44 The kingdom of heaven is like [[treasure hidden in a field|There were no banks in those days, so people often buried valuable things in the ground. God’s kingdom is so precious and brings such joy that it is worth giving up everything for it.]]. Someone finds it, hides it again, and happily goes and sells everything he has to buy that field.
+45 The kingdom of heaven is also like a merchant looking for fine pearls.
+46 When he found one worth a great deal, he went and sold everything he had and bought it.
+47 The kingdom of heaven is also like a net that was thrown into the sea and caught all kinds of fish.
+48 When it was full, they pulled it onto the shore. Then they sat down, put the good fish into baskets, and threw the bad ones away.
+49 That is how it will be at the end of the world. The angels will go out and separate the evil people from the good
+50 and throw them into the blazing furnace. There they will cry and grind their teeth.
+51 Do you understand all this?” “Yes!” they answered.
+52 He said to them, “So every scribe who has become a disciple of the kingdom of heaven is like the owner of a house who [[brings out both new things and old things|This means treasuring the teaching of the Old Testament and also handing on the new teaching of Jesus. It may also be a picture of Matthew himself.]] from his storeroom.”
+### Jesus Is Rejected in His Hometown
+53 When Jesus had finished these parables, he left that place.
+54 He went to his hometown and taught the people in their synagogue. They were amazed. “Where did this man get such wisdom and the power to do miracles?” they said.
+55 “Is he not the [[carpenter|A skilled worker who not only made things from wood but also helped build houses. The townspeople looked down on Jesus because he came from an ordinary family.]]’s son? Is not his mother named Mary, and are not his brothers James, Joseph, Simon, and Judas?
+56 Do not all his sisters live here with us? So where did he get all this?”
+57 And they were offended by him. Jesus said to them, “A prophet is respected everywhere except in his own hometown and in his own house.”
+58 He did not do many miracles there, [[because they did not believe|He did not lack the power. It means that miracles happen when they meet faith that opens the heart.]].
+## Chapter 14
+### The Death of John the Baptist
+1 At that time [[Herod the ruler|This is not Herod the Great, who tried to kill Jesus as a baby, but his son Herod Antipas. He ruled Galilee with Rome’s permission.]] heard the news about Jesus.
+2 He said to his servants, “That man is John the Baptist. He has come back from the dead. That is why he has such power to do miracles.”
+3 Herod had earlier arrested John, tied him up, and put him in prison because of [[Herodias|She had been married to Herod’s brother, but she left him and married Herod. The law did not allow a man to marry the wife of a brother who was still alive.]], the wife of his brother Philip.
+4 John had told him again and again, “It is not right for you to have her.”
+5 Herod wanted to kill John, but he was afraid of the people, because they believed that John was a prophet.
+6 Then Herod’s birthday came. The daughter of Herodias danced for the guests, and Herod was delighted.
+7 So he promised with an [[oath|A solemn promise made in God’s name. He had sworn it in front of his guests, so he was too proud to take it back.]] to give her anything she asked for.
+8 The girl did what her mother told her and said, “Bring me the head of John the Baptist here on a platter.”
+9 The king was upset. But because he had sworn an oath and his guests were there, he ordered that it be done.
+10 He sent someone to cut off John’s head in the prison.
+11 The head was brought on a platter and given to the girl, and she took it to her mother.
+12 John’s disciples came, took his body, and buried it. Then they went and told Jesus.
+### Jesus Feeds Five Thousand
+13 When Jesus heard the news, he left by boat to be alone in a quiet place. But the people heard about it and followed him on foot from the towns.
+14 When he got out of the boat and saw the large crowd, he felt deep pity for them and healed their sick.
+15 When evening came, the disciples said to him, “This place is far from everything, and it is late. Send the people away so that they can go to the villages and buy themselves some food.”
+16 Jesus said, “They do not need to go away. [[You give them something to eat|Jesus tells them to offer what they have first, even if it is only a little. Through what the disciples offer, he feeds everyone.]].”
+17 “All we have here is five loaves of bread and two fish,” they said.
+18 “Bring them here to me,” he said.
+19 He had the people sit down on the grass. He took the five loaves and the two fish, looked up to heaven, [[said the blessing, broke the bread|These are the same actions as at the Last Supper and at Mass today. This miracle points ahead to the Eucharist.]], and gave it to the disciples. They gave it to the people.
+20 Everyone ate and was full. They picked up the leftover pieces and filled [[twelve baskets|The number reminds us of the twelve tribes of Israel. It means that there is more than enough for all of God’s people.]].
+21 About five thousand men had eaten, [[not counting women and children|It was the custom then to count only grown men. Matthew points out that women and children were there too, so the crowd was really much bigger.]].
+### Jesus Walks on the Water
+22 Right away Jesus made the disciples get into the boat and go ahead of him to the other side while he sent the people home.
+23 After that, he went up the mountain alone to pray. When night came, he was there by himself.
+24 By then the boat was already [[far from land|The Greek says ‘many stadia.’ One stadion was about 185 meters, or 600 feet.]]. It was being tossed by the waves, because the wind was against it.
+25 Just before dawn Jesus came toward them, walking on the lake.
+26 When the disciples saw him walking on the lake, they were terrified. “It is a ghost!” they said, and they screamed in fear.
+27 At once Jesus spoke to them. “Take heart! [[It is I|In the Old Testament, God used the same words to say who he is. They remind us of what he said to Moses in Exodus 3.]]. Do not be afraid.”
+28 Peter said, “Lord, if it is really you, order me to come to you on the water.”
+29 “Come,” he said. Peter got out of the boat and walked on the water toward Jesus.
+30 But [[when he noticed the strong wind|He could walk while he looked at Jesus, but he sank when he looked at the wind. Only Matthew tells this story about Peter. He is a lot like us when we believe and then lose our nerve.]], he became afraid and began to sink. “Lord, save me!” he cried out.
+31 Right away Jesus reached out his hand and caught him. “How little faith you have!” he said. “Why did you doubt?”
+32 When they got into the boat, the wind stopped.
+33 Those who were in the boat bowed down to him and said, “You really are the Son of God.”
+### Jesus Heals the Sick at Gennesaret
+34 After crossing the lake, they came to land at Gennesaret.
+35 The people there recognized Jesus. They sent word to the whole area, and people brought him everyone who was sick.
+36 They begged him to let the sick touch just the tassel on his cloak. Everyone who touched it was healed.
+## Chapter 15
+### What Makes a Person Unclean
+1 Then some Pharisees and scribes came to Jesus from Jerusalem and said,
+2 “Why do your disciples break [[the tradition of our ancestors|Detailed rules that teachers had added and handed down about how to keep the law written in Scripture.]]? They [[do not wash their hands|This was about religion, not about germs. People thought they had to wash in a certain way to be clean before God.]] before they eat.”
+3 Jesus answered, “And why do you break God’s commandment for the sake of your tradition?
+4 God said, ‘Honor your father and mother,’ and, ‘Anyone who curses father or mother must be put to death.’
+5 But you say that a person can tell father or mother, ‘What I should have given you is now [[a gift to God|People said that property declared this way did not have to be used for one’s parents. God was being used as an excuse to avoid taking care of them.]].’
+6 Then, you say, that person does not have to honor his father. So you have made God’s word useless for the sake of your tradition.
+7 You hypocrites! Isaiah was right when he prophesied about you:
+8 ‘These people honor me with their lips, but their hearts are far away from me.
+9 Their worship of me is empty. They teach human rules as if they were the teachings of God.’”
+10 Jesus called the people to him and said, “Listen and understand.
+11 What goes into your mouth does not make you unclean. What comes out of your mouth is what makes you unclean.”
+12 Then the disciples came and said, “Do you know that the Pharisees were offended when they heard that?”
+13 He answered, “Every plant that my Father in heaven did not plant will be pulled up by the roots.
+14 Leave them alone. They are [[blind guides of the blind|A picture of leaders who teach others but cannot see what matters themselves. It is not meant to blame people who have lost their sight.]]. If one blind person leads another, both will fall into a pit.”
+15 Peter said, “Explain this parable to us.”
+16 “Do you still not understand either?” Jesus said.
+17 “Do you not see that whatever goes into the mouth goes into the stomach and then out into the toilet?
+18 But what comes out of the mouth comes from the heart. That is what makes a person unclean.
+19 Out of the heart come evil thoughts, murder, adultery, sexual sin, stealing, lies, and hurtful talk about others.
+20 These are the things that make a person unclean. Eating with unwashed hands does not make a person unclean.”
+### The Faith of a Canaanite Mother
+21 Jesus left there and went to the area of Tyre and Sidon.
+22 A [[Canaanite woman|The Canaanites lived in the land before Israel came. They were Gentiles, and Jews kept away from them.]] from that area came out and shouted, “Have mercy on me, Lord, Son of David! My daughter has a demon and is suffering terribly.”
+23 Jesus did not say a word to her. His disciples came and said, “Send her away. She keeps shouting after us.”
+24 He answered, “I was sent only to [[the lost sheep of the people of Israel|This is about order. Salvation comes to Israel first and then to the whole world. It does not mean that he rejects other nations.]].”
+25 But the woman came and bowed down in front of him. “Lord, help me!” she said.
+26 He answered, “It is not right to take the children’s bread and throw it to the [[puppies|In those days some Jews used the word ‘dogs’ to look down on Gentiles. Jesus uses a softer word that means pet dogs in the house. He was probably testing her so that her faith would be seen.]].”
+27 “Yes, Lord,” she said. “But even the puppies eat the crumbs that fall from their master’s table.”
+28 Then Jesus said to her, “Woman, [[your faith is great|In the Gospel of Matthew, the people praised for great faith are this woman and the centurion in chapter 8. Both were Gentiles.]]! What you want will be done for you.” And at that very hour her daughter was healed.
+### Jesus Heals Many People
+29 Jesus left there and walked along the Sea of Galilee. Then he went up a mountain and sat down.
+30 Large crowds came to him, bringing people who could not walk, people who could not see, people with disabilities, people who could not speak, and many others. They laid them at his feet, and he healed them.
+31 Those who could not speak were talking, those with disabilities were made well, the lame were walking, and the blind could see. The people were amazed when they saw this, and they [[praised the God of Israel|Many think this means that Gentiles came to know the God of Israel and praised him.]].
+### Jesus Feeds Four Thousand
+32 Jesus called his disciples and said, “I feel sorry for these people. They have been with me for three days now, and they have nothing to eat. I do not want to send them away hungry. They might faint on the way.”
+33 The disciples said, “Where could we get enough bread out here to feed such a crowd?”
+34 “How many loaves do you have?” Jesus asked. “Seven,” they said, “and a few small fish.”
+35 He told the people to sit down on the ground.
+36 He took the seven loaves and the fish, [[gave thanks|The word ‘Eucharist’ comes from the Greek word for ‘give thanks.’]], broke them, and gave them to the disciples. The disciples gave them to the people.
+37 Everyone ate and was full. They picked up the leftover pieces and filled [[seven baskets|Seven is a number that stands for completeness and for the whole world. Many take it to mean that the bread of Jesus is for every nation.]].
+38 Four thousand men had eaten, not counting women and children.
+39 Then Jesus sent the people home, got into the boat, and went to the area of Magadan.
+## Chapter 16
+### People Who Ask for a Sign
+1 The Pharisees and [[Sadducees|A group made up mostly of the rich priestly families who ran the Temple. They held only to the five books of Moses and did not believe in resurrection or angels. They disagreed with the Pharisees about many things.]] came to test Jesus. They asked him to show them a [[sign|Proof that someone was sent by God.]] from heaven.
+2 He answered, “In the evening, when the sky is red, you say, ‘The weather will be good.’
+3 In the morning, when the sky is red and cloudy, you say, ‘It will be stormy today.’ [[You know how to read the sky|They could read the weather well, but they missed a much more important signal: with Jesus, God’s kingdom had come.]]. Can you not read the signs of the times?
+4 The evil and unfaithful people of this time ask for a sign! But the only sign they will be given is [[the sign of Jonah|Jonah was inside the fish for three days and then came out. In the same way, Jesus would die and rise on the third day.]].” Then he left them and went away.
+### The Yeast of the Pharisees and Sadducees
+5 When the disciples crossed to the other side of the lake, they had forgotten to bring bread.
+6 Jesus said to them, “Be careful. Watch out for the [[yeast|It makes bread rise. Just a little is enough to puff up all the dough. Here it is a picture of wrong teaching that spreads quietly.]] of the Pharisees and Sadducees.”
+7 They whispered to each other, “Is he saying this because we did not bring any bread?”
+8 Jesus knew this and said, “How little faith you have! Why are you whispering about having no bread?
+9 Do you still not understand? Do you not remember the five loaves for the five thousand, and how many baskets you filled?
+10 Or the seven loaves for the four thousand, and how many baskets you filled?
+11 How can you not see that I was not talking about bread? Watch out for the yeast of the Pharisees and Sadducees.”
+12 Then they understood. He was not telling them to watch out for yeast in bread but for the teaching of the Pharisees and Sadducees.
+### “Who Do You Say I Am?”
+13 When Jesus came to the area of [[Caesarea Philippi|A city at the far north of Israel, where people worshiped the Roman emperor and many gods. It was also a place with a huge cliff of rock.]], he asked his disciples, “Who do people say the Son of Man is?”
+14 They answered, “Some say John the Baptist. Others say Elijah, and still others say Jeremiah or one of the prophets.”
+15 “And you?” he asked. “Who do you say I am?”
+16 Simon Peter answered, “You are the Christ, the Son of the living God.”
+17 Jesus said to him, “You are blessed, [[Simon Bar-Jonah|An Aramaic name that means ‘Simon, son of Jonah.’]]! No human being showed you this. My Father in heaven did.
+18 And I tell you, you are [[Peter|The name means ‘rock’ in Greek. Catholics believe that Jesus made Peter the foundation of the Church, and that the pope, the bishop of Rome, carries on Peter’s role.]], and on this rock I will build my [[church|The original word means ‘people who have been called together.’ It is not a building but the people of God gathered by Jesus. Matthew is the only one of the four Gospels that uses this word.]]. Even the powers of death will not defeat it.
+19 I will give you [[the keys of the kingdom of heaven|Giving someone the keys means giving them the duty and the authority to take care of the house. In Isaiah 22, the official in charge of the king’s house receives the key. Keys also appear on the pope’s coat of arms.]]. Whatever you [[bind|Teachers of that time used ‘bind’ and ‘loose’ to mean forbid and allow. The Church teaches that the authority to teach, to lead, and to forgive sins is also included here.]] on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”
+20 Then he strictly ordered his disciples not to tell anyone that he was the Christ.
+### Jesus Speaks of His Death and Resurrection for the First Time
+21 From then on Jesus began to tell his disciples plainly that he had to go to Jerusalem. There he would suffer many things from the elders, the chief priests, and the scribes. He would be killed, and on the third day he would be raised.
+22 Peter took him aside and tried to stop him. “God forbid, Lord!” he said. “This will never happen to you!”
+23 Jesus turned and said to Peter, “[[Get behind me, Satan|This does not mean that Peter was a demon. The idea of becoming king without suffering was the same temptation that Satan had offered in the desert. It also means ‘Do not block my way. Go behind me and follow.’]]! You are a stumbling block to me. You are thinking not about what God wants but about what people want.”
+### Following Jesus with a Cross
+24 Then Jesus said to his disciples, “If you want to come after me, you must give up yourself, take up [[your cross|In those days a cross was used to put people to death. This means not to run from the hardship and sacrifice that come with following Jesus. It does not mean to go looking for pain.]], and follow me.
+25 Whoever tries to save their life will lose it, and whoever loses their life because of me will find it.
+26 What good is it to gain the whole world but lose your own life? What could you give in exchange for your life?
+27 The Son of Man will come with his angels in his Father’s glory. Then he will pay back each person for what they have done.
+28 I tell you the truth: some who are standing here will see the Son of Man coming in his kingdom [[before they die|This probably points to the Transfiguration, which comes right after this, or to the resurrection of Jesus and the beginning of the Church.]].”
+## Chapter 17
+### Jesus Shines with Glory
+1 Six days later Jesus took Peter, James, and James’s brother John, and led them up a high mountain by themselves.
+2 There, in front of them, [[his appearance changed|The glory that Jesus has as God showed for a moment. He probably did this to give his disciples strength before the suffering that was coming soon. The Church celebrates this event, the Transfiguration, on August 6.]]. His face shone like the sun, and his clothes became as white as light.
+3 Then [[Moses and Elijah|Moses stands for the Law, and Elijah stands for the Prophets. This shows that the whole Old Testament points to Jesus.]] appeared to them, talking with Jesus.
+4 Peter said to Jesus, “Lord, it is good that we are here. If you want, I will put up three [[tents|Simple shelters made of branches. People built them at the Feast of Booths to remember life in the desert. Peter wanted to stay in this glorious moment.]], one for you, one for Moses, and one for Elijah.”
+5 While he was still speaking, a bright [[cloud|In the Bible, a cloud is a sign that God is there.]] covered them. A voice came from the cloud: “This is my Son, whom I love. I am very pleased with him. Listen to him.”
+6 When the disciples heard this, they fell face down on the ground, terrified.
+7 But Jesus came and touched them. “Get up,” he said. “Do not be afraid.”
+8 When they looked up, they saw no one but Jesus.
+9 As they were coming down the mountain, Jesus ordered them, “Do not tell anyone what you have seen until the Son of Man has been raised from the dead.”
+10 The disciples asked him, “Then why do the scribes say that [[Elijah must come first|The book of Malachi ends with a prophecy that God will send Elijah before the day of the Lord.]]?”
+11 He answered, “Elijah does come, and he will put everything right.
+12 But I tell you, Elijah has already come. People did not recognize him, and they did whatever they wanted to him. The Son of Man will suffer at their hands in the same way.”
+13 Then the disciples understood that he was talking about John the Baptist.
+### Jesus Drives a Demon Out of a Boy
+14 When they came back to the crowd, a man came up to Jesus, knelt down in front of him,
+15 and said, “Lord, have mercy on my son. He has [[seizures|An illness that makes a person suddenly shake and fall down. Today we call it epilepsy, and doctors treat it. It is not caused by demons. People long ago did not know the reason for it, so they connected it with evil spirits.]] and suffers terribly. He often falls into the fire or into the water.
+16 I brought him to your disciples, but they could not heal him.”
+17 Jesus answered, “You people have no faith, and your thinking is twisted! How long must I be with you? How long must I put up with you? Bring the boy here to me.”
+18 Jesus spoke sharply to the demon, and it came out of the boy. He was healed at that very hour.
+19 Then the disciples came to Jesus alone and asked, “Why could we not drive it out?”
+20 He said to them, “Because you have so little faith. I tell you the truth: if you have [[faith the size of a mustard seed|Even very small faith is enough if it is real. This is not about magic that moves mountains. It means that what looks impossible is possible for God.]], you can say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”
+### Jesus Speaks of His Death and Resurrection a Second Time
+22 As they were [[gathering in Galilee|Why there is no verse 21: it is not in the oldest copies. It said that this kind of demon can be driven out only by prayer and fasting, much like Mark 9:29. It was probably added later.]], Jesus said to them, “The Son of Man is going to be handed over to people.
+23 They will kill him, but on the third day he will be raised.” And the disciples were very sad.
+### Jesus Pays the Temple Tax
+24 When they came to Capernaum, the people who collected the [[Temple tax|Money that Jewish men paid every year to support the Temple. It was about two days’ pay.]] came to Peter and asked, “Does your teacher not pay the Temple tax?”
+25 “Yes, he does,” Peter said. When he went into the house, Jesus spoke first. “What do you think, Simon? From whom do the kings of this world collect taxes? From their own children or from others?”
+26 “From others,” Peter said. “Then [[the children do not have to pay|The Temple is God’s house. Jesus is the Son of God, so he had no reason to pay. He paid anyway, so that others would not misunderstand and be offended.]],” Jesus told him.
+27 “But we do not want to offend them. So go to the lake and throw in a hook. Take the first fish that comes up and open its mouth. You will find [[a silver coin|The Greek calls it a ‘stater.’ It was exactly enough to pay the Temple tax for two people.]]. Take it and give it to them for me and for you.”
+## Chapter 18
+### The Greatest in the Kingdom of Heaven
+1 At that time the disciples came to Jesus and asked, “Who is the greatest in the kingdom of heaven?”
+2 Jesus called a child over, had the child stand in the middle of them,
+3 and said, “I tell you the truth: unless you change and become [[like children|Children had no power or position in those days. This does not mean to act childish. It means to depend on God without putting yourself first.]], you will never enter the kingdom of heaven.
+4 So whoever becomes humble like this child is the greatest in the kingdom of heaven.
+5 Whoever welcomes a child like this in my name welcomes me.
+### Cut Off What Leads You to Sin
+6 Suppose someone leads one of these little ones who believe in me into sin. It would be better for that person to have a [[huge millstone|A very large grinding stone turned by a donkey or an ox. It was far too heavy for a person to lift.]] hung around the neck and be drowned in the deep sea.
+7 How terrible for the world, because it leads people into sin! Such things are bound to happen, but how terrible for the person who makes them happen!
+8 If your hand or foot makes you sin, [[cut it off and throw it away|This is not an order to cut your body. It is an exaggeration. It means to cut off firmly whatever leads you into sin, no matter how much you want to keep it.]]. It is better to enter life with a missing hand or foot than to have two hands or two feet and be thrown into the fire that never goes out.
+9 And if your eye makes you sin, take it out and throw it away. It is better to enter life with one eye than to have two eyes and be thrown into the fire of hell.
+### The Lost Sheep
+10 Be careful not to look down on any of these little ones. I tell you, [[their angels|From these words the Church believes that God gives each person a guardian angel. The feast of the Guardian Angels is October 2.]] in heaven always see the face of my Father in heaven.
+12 [[What do you think|Why there is no verse 11: it is not in the oldest copies. It said that the Son of Man came to save the lost. It was probably carried over from Luke 19:10.]]? If a man has a hundred sheep and one of them gets lost, will he not [[leave the ninety-nine on the hills|This does not mean that he does not care what happens to the ninety-nine. It means that every single person is that precious to God.]] and go look for the one that is lost?
+13 I tell you the truth: if he finds it, he is happier about that one than about the ninety-nine that did not get lost.
+14 In the same way, your Father in heaven does not want even one of these little ones to be lost.
+### When Someone Wrongs You
+15 If your brother does something wrong to you, go and [[point it out to him|The goal is to win the person back, not to spread gossip or shame anyone. That is why you start with the quietest way and go step by step.]] when the two of you are alone. If he listens to you, you have won your brother back.
+16 If he does not listen, take one or two others with you, so that ‘everything may be confirmed by the word of [[two or three witnesses|This rule is in Deuteronomy 19. It was meant to keep people from being blamed unfairly on the word of just one person.]].’
+17 If he will not listen to them, tell the church. And if he will not listen even to the church, treat him [[as you would a Gentile or a tax collector|This means to see him as someone outside the community. It does not mean to hate him. Jesus went looking for people like that and called them too.]].
+18 I tell you the truth: whatever you [[bind|‘Bind’ and ‘loose’ were words for forbidding and allowing. Jesus said this to Peter before, and here he says it to the disciples. From this the Church believes that bishops and priests carry on the work of forgiving sins.]] on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.
+19 Again, I tell you the truth: if two of you on earth agree about anything you ask for, my Father in heaven will do it for you.
+20 Where two or three people come together in my name, I am there with them.”
+### The Servant Who Would Not Forgive
+21 Then Peter came and asked Jesus, “Lord, if my brother keeps doing wrong to me, how many times must I forgive him? As many as seven times?”
+22 Jesus answered, “I tell you, not seven times but [[seventy-seven times|This means to forgive without end and without counting. Forgiving does not mean saying that wrong is not wrong. It means letting go of hatred. You can forgive someone dangerous and still stay away from them.]].
+23 So the kingdom of heaven is like a king who wanted to settle accounts with his servants.
+24 When he began, a man was brought in who owed him [[ten thousand talents|One talent was 6,000 denarii, about what a worker earned in nearly twenty years. Ten thousand talents could not be paid back even in thousands of lifetimes.]].
+25 The man had no way to pay. So the master ordered that he, his wife, his children, and everything he had be [[sold to pay the debt|Long ago, people who could not pay their debts were sometimes sold as slaves. The story shows a custom of that time. It does not mean that God approves of it.]].
+26 The servant fell to his knees and begged, ‘Be patient with me, and I will pay back everything.’
+27 The master felt sorry for him, let him go, and canceled the debt.
+28 But when that servant went out, he met another servant who owed him [[a hundred denarii|One denarius was a day’s pay, so this could be paid back with about three months of work. It was one six-hundred-thousandth of the debt he had just been forgiven.]]. He grabbed him by the throat and said, ‘Pay back what you owe me!’
+29 The other man fell down and begged, ‘Be patient with me, and I will pay you back.’
+30 But he refused. He had the man put in prison until he could pay the debt.
+31 When the other servants saw this, they were very upset. They went and told their master everything.
+32 Then the master called the man in and said, ‘You wicked servant! I canceled your whole debt because you begged me to.
+33 Should you not have had mercy on the other servant, just as I had mercy on you?’
+34 The master was angry, and he handed him over to the torturers until he paid back everything he owed.
+35 That is what my Father in heaven will do to you too, unless each of you [[forgives your brother from your heart|This is the point of the parable. People who have received God’s great forgiveness must forgive others. The Our Father says the same thing.]].”
+## Chapter 19
+### Marriage and Divorce
+1 When Jesus finished saying these things, he left Galilee and went to the part of Judea across the Jordan.
+2 Large crowds followed him, and he healed them there.
+3 Some Pharisees came to test him. “May a man divorce his wife [[for any reason at all|Teachers of that time argued about this. Some said it was allowed only if the wife had done something very wrong. Others said that even a small reason was enough.]]?” they asked.
+4 He answered, “Have you not read that in the beginning the Creator made them male and female?
+5 He said, ‘That is why a man leaves his father and mother and is joined to his wife, and the two become one body.’
+6 So they are no longer two but one body. [[No one must separate|This is why the Catholic Church teaches that a marriage cannot be ended whenever people want. These words also protected wives, who could be sent away so easily.]] what God has joined together.”
+7 They asked him, “Then why did Moses command that a man give his wife [[divorce papers|A document proving that the wife was free. In those days only the husband could decide on a divorce. Without this paper a woman could not marry again and make a new life.]] and send her away?”
+8 He said, “Moses allowed you to divorce your wives because your hearts were hard. But it was not like this in the beginning.
+9 I tell you, any man who divorces his wife, [[except when the union is against the law|Scholars do not agree on which cases this means. The Catholic Church does not read it as permission to end a valid marriage and marry someone else.]], and marries another woman commits adultery.”
+10 The disciples said, “If that is how it is between a husband and wife, it is better not to marry.”
+11 Jesus said, “Not everyone can accept this teaching. Only those to whom it is given can.
+12 Some people are [[eunuchs|Men who cannot father children. Here the word is a picture that includes people who live without marrying.]] from birth. Some were made that way by others. And some have chosen to live that way [[for the sake of the kingdom of heaven|This means choosing not to marry in order to serve God and others. The single life of priests, sisters, and brothers has its roots in these words. It does not mean harming one’s body.]]. Whoever can accept this should accept it.”
+### Jesus Blesses the Children
+13 Then people brought children to Jesus so that he would lay his hands on them and pray. But the disciples scolded them.
+14 Jesus said, “Let the children come to me, and do not stop them. [[The kingdom of heaven belongs to people like these|When children get a gift, they do not ask whether they deserve it. They just take it with joy. The kingdom of heaven is also a gift, not something we earn.]].”
+15 He laid his hands on them, and then he left that place.
+### The Rich Young Man
+16 A man came up to Jesus and asked, “Teacher, what good thing must I do to have eternal life?”
+17 He answered, “Why do you ask me about what is good? Only one is good. If you want to enter life, keep the commandments.”
+18 “Which ones?” the man asked. Jesus said, “Do not kill. Do not commit adultery. Do not steal. Do not lie about others.
+19 Honor your father and your mother. And love your neighbor as yourself.”
+20 The young man said, “I have kept all of these. What am I still missing?”
+21 Jesus said to him, “If you want to be perfect, go, [[sell what you have|This is not a command given to everyone in the same way. But these words have moved many saints to give away what they owned. The vow of poverty that religious sisters and brothers make also has its roots here.]], and give the money to the poor. Then you will have treasure in heaven. After that, come and follow me.”
+22 When the young man heard this, he went away sad, because he was very rich.
+### The Rich and the Kingdom of Heaven
+23 Jesus said to his disciples, “I tell you the truth: it is hard for a rich person to enter the kingdom of heaven.
+24 I will say it again: it is easier for [[a camel to go through the eye of a needle|An exaggeration that compares the biggest animal in the area with the smallest opening. It means that it is impossible by human power.]] than for a rich person to enter the kingdom of God.”
+25 The disciples were shocked when they heard this. “Then who can be saved?” they said.
+26 Jesus looked at them and said, “For people it is impossible, but for God everything is possible.”
+27 Then Peter said, “Look, we have left everything to follow you. What will there be for us?”
+28 Jesus said to them, “I tell you the truth: when [[everything is made new|This means the end of time, when God will make the whole world new.]] and the Son of Man sits on his glorious throne, you who have followed me will also sit on twelve thrones and judge the twelve tribes of Israel.
+29 And everyone who has left houses, or brothers or sisters, or father or mother, or children or fields because of my name will [[receive a hundred times as much|This means that believers become a family to each other and share their homes and their love. It is not a promise that they will get rich.]], and will also receive eternal life.
+30 But many who are first will be last, and many who are last will be first.”
+## Chapter 20
+### The Workers in the Vineyard
+1 “The kingdom of heaven is like the owner of a [[vineyard|In the Old Testament, a vineyard stands for Israel, the people of God. The owner is God.]] who went out early in the morning to hire workers for it.
+2 He agreed to pay them [[one denarius|A Roman silver coin. It was one day’s pay for a worker, enough for a family to live on for a day.]] for the day, and he sent them into his vineyard.
+3 Around nine o’clock he went out again and saw others standing in the marketplace with nothing to do.
+4 ‘You go to my vineyard too,’ he told them. ‘I will pay you what is fair.’
+5 So they went. He went out again around noon and around three o’clock and did the same thing.
+6 [[Around five o’clock|The Bible calls it ‘the eleventh hour.’ It was one hour before work ended.]] he went out and found still others standing around. ‘Why have you been standing here all day doing nothing?’ he asked.
+7 ‘Because no one hired us,’ they said. ‘You go to my vineyard too,’ he told them.
+8 When evening came, the owner of the vineyard said to his manager, ‘Call the workers and give them their pay. Begin with the last ones and end with the first.’
+9 Those who had started around five o’clock came, and each received one denarius.
+10 When those who came first stepped up, they expected to get more. But each of them also received one denarius.
+11 They took it and began to grumble at the owner.
+12 ‘Those last ones worked only one hour,’ they said, ‘and you have treated them the same as us. We worked hard all day in the burning heat!’
+13 He said to one of them, ‘My friend, I am not cheating you. Did you not agree with me on one denarius?
+14 Take what is yours and go home. I want to give this last one the same as you.
+15 Am I not free to do what I want with what is mine? Or [[are you jealous because I am generous|God’s grace is not pay for work we have done. It is a gift. God loves those who come to him late just as much. This does not mean that it is all right to pay workers unfairly.]]?’
+16 So the last will be first, and the first will be last.”
+### Jesus Speaks of His Death and Resurrection a Third Time
+17 As Jesus was going up to Jerusalem, he took the twelve disciples aside by themselves. On the way he told them,
+18 “Now we are going up to Jerusalem. There the Son of Man will be handed over to the chief priests and the scribes. They will sentence him to death
+19 and hand him over to the [[Gentiles|Here it means the Romans. The Jewish leaders of that time had no power to carry out a death sentence, so they had to hand him over to the Roman governor.]], who will make fun of him, whip him, and nail him to a cross. But on the third day he will be raised.”
+### He Came to Serve
+20 Then [[the mother of Zebedee’s sons|The mother of James and John. In the Gospel of Mark, the two disciples ask for themselves. Later this mother would stay near the cross of Jesus.]] came to Jesus with her sons. She bowed down to ask him for something.
+21 “What do you want?” he asked. She said, “Promise that in your kingdom these two sons of mine will sit next to you, one on your right and one on your left.”
+22 Jesus answered, “You do not know what you are asking. Can you drink from the [[cup|In the Bible, a cup stands for what a person must go through, especially suffering. James later became the first of the apostles to die for his faith.]] I am about to drink?” “We can,” they said.
+23 He said to them, “You will drink from my cup. But sitting on my right and on my left is not mine to give. Those places are for the ones my Father has chosen.”
+24 When the other ten heard about this, they were angry with the two brothers.
+25 But Jesus called them together and said, “You know that the rulers of the nations stand over their people and push them down, and their great ones throw their power around.
+26 It must not be like that with you. Whoever wants to be great among you must serve the others.
+27 Whoever wants to be first among you must be your [[slave|In those days slaves were used like property. Jesus is not praising this. He turns the order of the world upside down and tells the highest to serve in the lowest place.]].
+28 That is what the Son of Man did. He did not come to be served but to serve, and to give his life as a [[ransom|Money paid to set a slave or prisoner free. It means that Jesus gives his own life to free people from sin.]] for many.”
+### Jesus Heals Two Blind Men
+29 As they were leaving Jericho, a large crowd followed Jesus.
+30 Two blind men were sitting by the road. When they heard that Jesus was passing by, they shouted, “Lord, [[Son of David|People believed that the Savior Israel was waiting for would come from the family of King David. These men who could not see recognized Jesus as the Messiah. The Gospel of Mark mentions only one man, Bartimaeus.]], have mercy on us!”
+31 The people scolded them and told them to be quiet, but they shouted even louder, “Lord, Son of David, have mercy on us!”
+32 Jesus stopped and called them. “What do you want me to do for you?” he asked.
+33 “Lord, we want to see,” they said.
+34 Jesus felt deep pity for them and touched their eyes. Right away they could see, and they followed him.
+## Chapter 21
+### Jesus Enters Jerusalem
+1 They came near Jerusalem and reached Bethphage on the Mount of Olives. Then Jesus sent two disciples ahead
+2 and told them, “Go into the village in front of you. Right away you will find a donkey tied there with her colt beside her. Untie them and bring them to me.
+3 If anyone says anything to you, answer, ‘The Lord needs them.’ Then he will send them at once.”
+4 This happened so that what was said through the prophet would come true:
+5 “Tell the daughter of [[Zion|The name of the hill where Jerusalem stands. The prophet speaks warmly to Jerusalem and its people, calling them ‘daughter.’]], ‘Look, your king is coming to you. He is humble, and he is riding on [[a donkey, on a colt|A king at war rode a horse. A donkey is the sign of a king of peace. This is a prophecy from Zechariah 9.]], the young of a pack animal.’”
+6 The disciples went and did what Jesus had told them.
+7 They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on top.
+8 A very large crowd [[spread their cloaks on the road|This was how people welcomed a new king. At Mass we remember this day on Palm Sunday.]]. Others cut branches from the trees and laid them on the road.
+9 The people walking ahead of him and those following behind shouted, “[[Hosanna|In Hebrew it first meant ‘Save us, please!’ Later it became a shout of joy, like ‘Hooray!’ We also say it in the ‘Holy, Holy, Holy’ at Mass.]] to the Son of David! Blessed is the one who comes in the name of the Lord! Hosanna in the highest heaven!”
+10 When Jesus entered Jerusalem, the whole city was stirred up. “Who is this?” people asked.
+11 The crowds answered, “This is Jesus, the prophet from Nazareth in Galilee.”
+### Jesus Clears the Temple
+12 Jesus went into the [[Temple|The one great building in Jerusalem where sacrifices were offered to God. It was the center of Jewish faith and of the nation.]] and drove out everyone who was buying and selling there. He turned over the tables of the [[money changers|Only a special kind of money could be given in the Temple, so these merchants exchanged people’s coins. Doves were the offering that poor people brought.]] and the chairs of those who were selling doves.
+13 “Scripture says, ‘My house will be called a house of prayer,’” he told them. “But you are making it a hideout for robbers.”
+14 People who were blind and lame came to him in the Temple, and he healed them.
+15 The chief priests and the scribes saw the amazing things he did, and they saw the children shouting in the Temple, “Hosanna to the Son of David!” They were angry
+16 and said to him, “Do you hear what these children are saying?” “Yes,” Jesus said. “Have you never read the words, ‘[[From the mouths of children and babies|These words are from Psalm 8. The important leaders did not recognize Jesus, but the children knew who he was.]] you have brought out praise’?”
+17 Then he left them and went out of the city to Bethany, where he spent the night.
+### The Fig Tree That Dried Up
+18 Early the next morning, on his way back to the city, Jesus was hungry.
+19 He saw a fig tree by the road and went up to it, but he found nothing on it except leaves. He said to it, “[[May you never bear fruit again|Jesus was not taking out his anger on a tree. This was a parable in action, like the ones the prophets did. The tree had plenty of leaves but no fruit. He was warning about faith that only looks good on the outside.]]!” At once the tree dried up.
+20 When the disciples saw this, they were amazed. “How did the fig tree dry up so fast?” they asked.
+21 Jesus answered, “I tell you the truth: if you have faith and do not doubt, you will do what was done to the fig tree. And more than that, if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will happen.
+22 Whatever you ask for in prayer with faith, you will receive.”
+### What Right Do You Have to Do This?
+23 Jesus went into the Temple and was teaching there. The chief priests and the elders of the people came to him and asked, “What right do you have to do these things? Who gave you this authority?”
+24 Jesus said to them, “I will ask you one question too. If you answer me, I will tell you by what authority I do these things.
+25 Where did John’s baptism come from? Was it from heaven or from people?” They talked it over. “If we say, ‘From heaven,’ he will ask, ‘Then why did you not believe him?’
+26 But if we say, ‘From people,’ we have to worry about the crowd, because they all think that John was a prophet.”
+27 So they answered Jesus, “[[We do not know|They did know something. They avoided the question because either answer would hurt them. Jesus does not answer people who have no wish to be honest.]].” He said to them, “Then I will not tell you by what authority I do these things either.
+### The Two Sons
+28 What do you think about this? A man had two sons. He went to the first and said, ‘Son, go and work in the vineyard today.’
+29 ‘I do not want to,’ the son answered. But later he changed his mind and went.
+30 The father went to the other son and said the same thing. ‘Yes, sir, I will go,’ he answered, but he did not go.
+31 [[Which of the two|The son who first refused stands for people who lived in sin and then repented. The son who only said yes stands for the leaders, who talked but did not act.]] did what his father wanted?” “The first,” they said. Jesus said to them, “I tell you the truth: tax collectors and [[prostitutes|Women who were paid for sex. They were looked down on more than anyone. Many of them were forced into it by poverty and violence.]] are entering the kingdom of God ahead of you.
+32 John came and showed you the right way to live, and you did not believe him. But tax collectors and prostitutes did believe him. Even after you saw that, you did not change your minds and believe him.
+### The Wicked Farmers
+33 Listen to another parable. A landowner [[planted a vineyard|The vineyard is God’s people. The owner is God, the farmers are the leaders of the people, the servants are the prophets, and the son is Jesus.]]. He put a wall around it, dug a pit for pressing the grapes, and built a watchtower. Then he rented it to some farmers and went on a journey.
+34 When it was almost time to pick the grapes, he sent his servants to the farmers to get his share.
+35 But the farmers grabbed the servants. They beat one, killed another, and killed a third by throwing stones at him.
+36 The owner sent other servants, more than the first time, but the farmers treated them the same way.
+37 Finally he sent his son. ‘Surely they will respect my son,’ he said.
+38 But when the farmers saw the son, they said to each other, ‘This is the one who will own it all. Come on, let us kill him and take what would be his!’
+39 So they grabbed him, threw him out of the vineyard, and killed him.
+40 When the owner of the vineyard comes, what will he do to those farmers?”
+41 They answered, “He will put those evil men to a terrible death. Then he will rent the vineyard to other farmers who will give him his share on time.”
+42 Jesus said to them, “Have you never read this in the Scriptures? ‘[[The stone that the builders threw away|These words are from Psalm 118. A stone thrown away as useless became the most important stone in the building. It means that Jesus, rejected by people, rose again and became the center of the Church.]] has become the cornerstone. The Lord has done this, and it is wonderful to see.’
+43 So I tell you, [[the kingdom of God will be taken away from you|‘You’ means the leaders standing in front of him. It does not mean that the whole Jewish people was rejected. The Church teaches that God has not taken back the call he gave to the Jews.]] and given to a people who will bear its fruit.
+44 Anyone who falls on this stone will be broken to pieces, and it will crush anyone it falls on.”
+45 When the chief priests and the Pharisees heard his parables, they knew he was talking about them.
+46 They wanted to arrest him, but they were afraid of the crowds, because the people thought he was a prophet.
+## Chapter 22
+### The King’s Wedding Feast
+1 Jesus spoke to them again in parables.
+2 “The kingdom of heaven is like a king who gave a [[wedding feast|In the Bible, this is a picture of the joy of God’s kingdom. The king is God, the son is Jesus, and the servants are probably the prophets and apostles.]] for his son.
+3 He sent his servants to call the guests he had invited, but they did not want to come.
+4 So he sent other servants and told them, ‘Tell the guests that my feast is ready. My bulls and fattened animals have been prepared, and everything is set. Come to the wedding!’
+5 But they paid no attention and went off, one to his farm and another to his business.
+6 The rest grabbed the servants, beat them, and killed them.
+7 The king was furious. [[He sent his army|Many scholars think this brings to mind the Roman army destroying Jerusalem in AD 70. It does not mean that God likes violence. The story shows how serious it is to turn down his invitation.]], destroyed those murderers, and burned their town.
+8 Then he said to his servants, ‘The wedding feast is ready, but those I invited did not deserve to come.
+9 Go out to the main roads and invite everyone you find to the feast.’
+10 The servants went out into the streets and brought in everyone they met, both bad and good. The hall was full of guests.
+11 But when the king came in to see the guests, he noticed a man who was not wearing [[wedding clothes|Clean clothes that are right for a feast. Everyone is invited, but we need to live a new life that fits the invitation. This is not a story about throwing out a poor person who has nothing to wear.]].
+12 ‘My friend,’ he said, ‘how did you get in here without wedding clothes?’ The man had nothing to say.
+13 Then the king said to the servants, ‘Tie his hands and feet and throw him out into the darkness outside. There people will cry and grind their teeth.’
+14 [[Many are called, but few are chosen|This does not mean that God has picked out only a few people. It is a sad saying: God calls everyone, but only a few truly answer.]].”
+### Should We Pay Taxes to the Emperor?
+15 Then the Pharisees went off and planned how to trap Jesus with his own words.
+16 They sent their disciples to him, along with the [[supporters of Herod|People who were on the side of Herod’s family, which ruled Galilee. They usually did not get along with the Pharisees, but they worked together to get rid of Jesus.]]. “Teacher,” they said, “we know that you are honest and that you truly teach God’s way. You do not worry about what anyone thinks, because you do not judge people by how they look.
+17 So tell us what you think. Is it right to [[pay taxes to the emperor|This question is a trap. If he says yes, the people will turn against him for being on Rome’s side. If he says no, he can be accused of rebelling against Rome.]] or not?”
+18 Jesus knew that they meant harm. “You hypocrites!” he said. “Why are you testing me?
+19 Show me the coin you use to pay the tax.” They brought him a denarius.
+20 He asked them, “Whose face is this, and whose name?”
+21 “The emperor’s,” they said. “Then give the emperor what belongs to the emperor,” he told them, “and [[give God what belongs to God|The coin has the emperor’s image on it. People are made in the image of God. So the coin may go to the emperor, but we must give ourselves to God.]].”
+22 When they heard this, they were amazed. They left him and went away.
+### Is There Really a Resurrection?
+23 That same day some [[Sadducees|A group made up mostly of the rich priestly families who ran the Temple. They held only to the five books of Moses and did not believe in resurrection or angels.]], who say there is no resurrection, came to Jesus with a question.
+24 “Teacher,” they said, “Moses said that if a man dies without children, his brother must [[marry the widow|An old custom meant to keep the family line going and to protect the woman left alone.]] and have children for him.
+25 Now there were seven brothers among us. The first married and died. He had no children, so he left his wife to his brother.
+26 The same thing happened to the second and the third, all the way down to the seventh.
+27 Last of all, the woman died too.
+28 So at the resurrection, whose wife will she be? All seven of them had married her.”
+29 Jesus answered, “You are wrong, because you do not know the Scriptures or the power of God.
+30 At the resurrection people will not marry. They will be [[like the angels in heaven|This does not mean that people turn into angels. There will be no more death, so there is no need to carry on the family line, and people will live a new life different from this one.]].
+31 And about the resurrection of the dead, have you not read what God said to you?
+32 ‘I am the God of Abraham, the God of Isaac, and the God of Jacob.’ He is not the God of the dead but [[of the living|Abraham died hundreds of years before Moses. But God did not say ‘I was’ their God. He said ‘I am.’ This means that they are alive even now in front of God.]].”
+33 When the crowds heard this, they were amazed at his teaching.
+### The Greatest Commandment
+34 When the Pharisees heard that Jesus had left the Sadducees with nothing to say, they gathered together.
+35 One of them, a teacher of the law, asked a question to test him.
+36 “Teacher,” he said, “which is [[the greatest commandment|Jewish teachers counted 613 commandments in all. They had long discussed which one was the most important.]] in the law?”
+37 Jesus said to him, “‘Love the Lord your God with all your heart, with all your soul, and with all your mind.’
+38 This is the greatest and most important commandment.
+39 The second is like it: ‘Love your neighbor as yourself.’
+40 The whole law and the prophets [[hang on these two commandments|A door hangs and moves on its two hinges. In the same way, everything the Bible teaches comes from love of God and love of neighbor.]].”
+### Son of David and Lord of David
+41 While the Pharisees were gathered there, Jesus asked them a question.
+42 “What do you think about the Messiah? Whose son is he?” “David’s,” they answered.
+43 “Then how is it that David, guided by the Spirit, calls him Lord?” he asked. “David said,
+44 ‘The Lord said to [[my Lord|David called his own descendant ‘Lord.’ So the Messiah comes from David’s family and is also greater than David.]]: Sit at my right hand until I put your enemies under your feet.’
+45 If David calls the Messiah Lord, how can he be only David’s son?”
+46 No one could say a word in answer. From that day on, no one dared to ask him any more questions.
+## Chapter 23
+### People Who Talk but Do Not Act
+1 Then Jesus spoke to the crowds and to his disciples.
+2 “The scribes and the [[Pharisees|The scolding in this chapter is not aimed at all Jews or even at all Pharisees. Many Pharisees served God sincerely. Like the prophets, Jesus was scolding hypocrisy. Believers and Church leaders today need to hear these words too.]] sit in [[the chair of Moses|The seat in the synagogue for the person who taught the law. It stands for the authority to hand on the teaching of Moses.]].
+3 So do and follow everything they tell you. But do not copy what they do, because they talk but do not act.
+4 They tie up heavy loads that are hard to carry and put them on other people’s shoulders. But they will not lift a finger to help move them.
+5 Everything they do is for show. They make their [[boxes of Scripture verses|These are called phylacteries. They were small leather boxes with Bible verses inside, tied to the forehead and arm during prayer. It was a good custom to help people always remember God’s word. Jesus scolds those who made the boxes big on purpose to show off.]] wide and the tassels on their cloaks long.
+6 They love the best places at feasts and the front seats in the synagogues.
+7 They love to be greeted in the marketplace and to have people call them ‘Rabbi.’
+8 But do not let anyone call you ‘Rabbi.’ You have only one teacher, and you are all brothers.
+9 And [[do not call anyone on earth your father|Jesus is not banning the word itself. This is an exaggeration that means not to put any person in God’s place. Paul also called himself a father to believers. Priests are called ‘Father’ because they pass on the love of God the Father.]]. You have only one Father, the one in heaven.
+10 Do not let anyone call you ‘Master.’ You have only one master, the Christ.
+11 The greatest among you must serve the rest of you.
+12 Whoever tries to be great will be made humble, and whoever is humble will be made great.
+### Jesus Scolds Hypocrites
+13 [[How terrible for you|This is more a warning filled with sadness than a curse. The prophets of the Old Testament cried out like this too. It pairs with ‘Blessed are’ in chapter 5, and here it comes seven times.]], scribes and Pharisees, you hypocrites! You lock the door of the kingdom of heaven in people’s faces. You do not go in yourselves, and you do not let in those who want to enter.
+15 How terrible for you, scribes and Pharisees, you hypocrites! You travel over sea and land to win one [[convert|Someone from another religion who joined the Jewish faith. There is no verse 14 because it is not in the oldest copies. It spoke of taking the property of widows while saying long prayers, just as in Mark 12:40.]]. And when you have one, you make that person twice as fit for hell as you are.
+16 How terrible for you, blind guides! You say, ‘If you swear by the Temple, the [[oath|Some people of that time divided oaths into those you had to keep and those you did not, depending on what you swore by. They used word games to get out of their promises.]] means nothing. But if you swear by the gold of the Temple, you must keep it.’
+17 You blind fools! Which is greater, the gold or the Temple that makes the gold holy?
+18 You also say, ‘If you swear by the altar, it means nothing. But if you swear by the gift on it, you must keep your oath.’
+19 You blind people! Which is greater, the gift or the altar that makes the gift holy?
+20 Whoever swears by the altar swears by it and by everything on it.
+21 Whoever swears by the Temple swears by it and by the one who lives in it.
+22 Whoever swears by heaven swears by God’s throne and by the one who sits on it.
+23 How terrible for you, scribes and Pharisees, you hypocrites! You give God a tenth of your [[mint, dill, and cumin|Small herbs used to season food. People gave a tenth of their harvest to God, and these people were careful to count even the herbs.]], but you ignore the more important parts of the law: justice, mercy, and faithfulness. These are what you should have done, without forgetting the tenth.
+24 You blind guides! You strain out a tiny bug but [[swallow a camel|Some people strained their wine through cloth so they would not swallow a bug that the law said not to eat. Camels were not allowed as food either. This exaggeration is about people who fuss over small rules and miss big wrongs.]].
+25 How terrible for you, scribes and Pharisees, you hypocrites! You clean the outside of the cup and the dish, but inside they are full of greed and selfishness.
+26 You blind Pharisee! Clean the inside of the cup first. Then the outside will be clean too.
+27 How terrible for you, scribes and Pharisees, you hypocrites! You are like [[tombs painted white|People thought that touching a tomb made them unclean before God. So tombs were painted white to make them easy to see.]]. They look beautiful on the outside, but inside they are full of dead people’s bones and every kind of filth.
+28 You are the same. On the outside you look like good people, but inside you are full of hypocrisy and evil.
+29 How terrible for you, scribes and Pharisees, you hypocrites! You build tombs for the prophets and decorate the graves of good people.
+30 You say, ‘If we had lived in the days of our ancestors, we would not have helped them kill the prophets.’
+31 So you admit it yourselves: you are the children of those who murdered the prophets.
+32 Go on, then, and finish what your ancestors started!
+33 You snakes, you children of snakes! How will you escape being sentenced to hell?
+34 So now I am sending you prophets, wise people, and scribes. Some of them you will kill or nail to crosses. Others you will whip in your synagogues and chase from town to town.
+35 So you will be held responsible for all the innocent blood ever spilled on earth, from the blood of Abel, who did what was right, to the blood of [[Zechariah|Abel was the first person murdered in the Bible. Many think this Zechariah is the priest in 2 Chronicles 24 who was killed in the courtyard of the Temple. There he is called the son of Jehoiada, and people explain the different father’s name in different ways.]], the son of Barachiah. You murdered him between the holy place inside the Temple and the altar.
+36 I tell you the truth: the people of this time will be held responsible for all of this.
+### Jesus Is Sad for Jerusalem
+37 Jerusalem, Jerusalem! You kill the prophets and throw stones at those who are sent to you! How many times I wanted to gather your children together, like [[a hen gathering her chicks|Jesus compares God’s love to a mother bird holding her young. It shows that deep love and sadness were behind his scolding.]] under her wings! But you did not want it.
+38 Look, your house will be left empty and deserted.
+39 I tell you, you will not see me again until you say, ‘[[Blessed is the one who comes in the name of the Lord|The crowds shouted these same words when Jesus entered Jerusalem. Some see here a hope that one day these people too will welcome Jesus with joy.]].’”
+## Chapter 24
+### The Temple Will Be Destroyed
+1 As Jesus was walking away from the Temple, his disciples came up and pointed out its buildings to him.
+2 He said, “Do you see all this? I tell you the truth: [[not one stone here will be left on top of another|In AD 70 the Roman army really did capture Jerusalem and destroy the Temple. Today only part of the outer wall is left. It is called the Western Wall, or the Wailing Wall.]]. Everything will be torn down.”
+### The Beginning of Troubles
+3 While Jesus was sitting on the Mount of Olives, the disciples came to him alone. “Tell us,” they said, “when will this happen? And what will be the sign [[that you are coming back and that the world is ending|In this chapter, the destruction of the Temple and the end of the world overlap. So it is not easy to tell which words are about which event.]]?”
+4 Jesus answered, “Be careful that no one fools you.
+5 Many people will come using my name. ‘[[I am the Christ|Even today some people claim to be Jesus come back, or claim to know the date the world will end. Jesus warned us ahead of time not to be fooled.]],’ they will say, and they will fool many.
+6 You will hear about wars and rumors of wars. But do not be alarmed. These things must happen, but it is not the end yet.
+7 Nation will fight against nation, and kingdom against kingdom. There will be hunger and earthquakes in many places.
+8 All this is only the beginning of the [[birth pains|The pain of giving birth. It hurts, but it leads to new life. It means that this is not simply the end but the way to a new beginning.]].
+9 Then people will hand you over to be hurt and killed. Every nation will hate you because of my name.
+10 Many will give up their faith. They will betray each other and hate each other.
+11 Many false prophets will appear and fool many people.
+12 Because evil will spread, the love of many people will grow cold.
+13 But whoever holds on to the end will be saved.
+14 This gospel of the kingdom will be preached all over the world so that every nation can hear it. Only then will the end come.
+### The Great Trouble
+15 One day you will see [[the terrible thing that ruins everything|Words from the book of Daniel. They pointed to the time when a foreign king put an altar to another god in the Temple. Here they mean a time when the Temple will be made unclean like that again.]], which the prophet Daniel spoke about, standing in the holy place. Let the reader understand!
+16 Then those who are in Judea must run to the mountains.
+17 Anyone on the roof must not go down to get things out of the house.
+18 Anyone in the field must not go back to get a cloak.
+19 How terrible it will be in those days for women who are pregnant and for those nursing babies!
+20 Pray that you will not have to run away [[in winter or on the Sabbath|In winter there is a lot of rain, and roads get cut off. On the Sabbath the law made it hard to travel far. Matthew was thinking of Jewish believers, so he mentioned the Sabbath too.]].
+21 There will be great trouble then, worse than any since the world began, and nothing like it will ever happen again.
+22 If God did not make those days shorter, no one would survive. But for the sake of those he has chosen, he will make them shorter.
+23 If anyone says to you then, ‘Look, here is the Christ!’ or ‘There he is!’ do not believe it.
+24 False Christs and false prophets will appear. They will show great signs and wonders to fool even those God has chosen, if that were possible.
+25 Look, I have told you ahead of time.
+26 So if people tell you, ‘Look, he is in the desert,’ do not go out there. If they say, ‘Look, he is in the inner rooms,’ do not believe it.
+27 Lightning flashes in the east and lights up the sky all the way to the west. That is how the Son of Man will come.
+28 [[Wherever there is a dead body|This was probably a saying of that time. When vultures gather, you can tell even from far away. In the same way, everyone will clearly know it when Jesus comes again.]], the vultures will gather.
+### The Day the Son of Man Comes
+29 Right after the trouble of those days, [[the sun will grow dark|The prophets used words like these to describe great events that change the whole world. This is not a scientific forecast. It is a picture that means that God himself is acting.]], the moon will give no light, the stars will fall from the sky, and the powers of heaven will be shaken.
+30 Then the sign of the Son of Man will appear in the sky. All the peoples of the earth will beat their chests in sorrow. They will see the Son of Man coming on the clouds of heaven with great power and glory.
+31 He will send out his angels with a loud trumpet blast, and they will gather those he has chosen from every direction, from one end of the sky to the other.
+32 Learn a lesson from the fig tree. When its branches become soft and its leaves come out, you know that summer is near.
+33 In the same way, when you see all these things, know that he is near, right at the door.
+34 I tell you the truth: all these things will happen [[before the people of this time are gone|The people who heard these words really did live to see the Temple destroyed in AD 70. In the Bible, events that are close and events of the last day are often shown on top of each other.]].
+35 Heaven and earth will disappear, but my words will never disappear.
+### Stay Awake
+36 No one knows that day or hour. The angels in heaven do not know it, [[and neither does the Son|As a true human being, Jesus spoke only what the Father had given him to make known. This means that no one should try to work out the date.]]. Only the Father knows.
+37 When the Son of Man comes, it will be just as it was [[in the time of Noah|The story of the flood in Genesis 6–8. This does not mean that eating, drinking, and marrying were sins. It means that people had forgotten God and were not ready.]].
+38 Before the flood, people were eating and drinking and getting married, right up to the day Noah went into the great boat called the ark.
+39 They knew nothing until the flood came and swept them all away. That is how it will be when the Son of Man comes.
+40 Two men will be in the field. One will be taken, and the other will be left.
+41 Two women will be grinding grain together. One will be taken, and the other will be left.
+42 So stay awake! You do not know on what day your Lord is coming.
+43 Keep this in mind: if the owner of a house knew what time of night a thief was coming, he would stay awake and not let the thief break in.
+44 So you must be ready too. The Son of Man will come at an hour when you do not expect him.
+### The Faithful Servant and the Wicked Servant
+45 Who is the [[faithful and wise servant|This shows what it means to stay awake. It is not about working out dates. It means taking good care, day by day, of the work we are given and of the people around us.]] whose master puts him in charge of the household to give the others their food at the right time?
+46 It is the one whose master comes back and finds him doing just that! How happy that servant will be.
+47 I tell you the truth: the master will put him in charge of everything he owns.
+48 But suppose the servant is wicked and thinks to himself, ‘My master is taking a long time.’
+49 He begins to beat the other servants and to eat and drink with drunks.
+50 Then the master will come on a day he does not expect and at an hour he cannot guess.
+51 The master will [[punish him severely|The original words mean ‘cut him in two.’ It is an old way to describe a very heavy punishment.]] and make him share the fate of the hypocrites. There he will cry and grind his teeth.
+## Chapter 25
+### The Ten Bridesmaids
+1 Then the kingdom of heaven will be like ten bridesmaids who took their lamps and went out [[to meet the groom|Wedding feasts were held at night. The bride’s friends went out with lamps to lead the groom to the feast. The groom stands for Jesus, who will come again.]].
+2 Five of them were foolish, and five were wise.
+3 The foolish ones took their lamps but did not bring any oil.
+4 The wise ones brought jars of oil along with their lamps.
+5 The groom was late, so they all got sleepy and fell asleep.
+6 In the middle of the night there was a shout: ‘The groom is here! Come out and meet him!’
+7 All the bridesmaids got up and got their lamps ready.
+8 The foolish ones said to the wise ones, ‘Give us some of your oil. Our lamps are going out.’
+9 ‘No,’ the wise ones answered. ‘[[There may not be enough for both you and us|They were not being selfish. It means that we cannot borrow from someone else a life lived in faith and love.]]. Go to the shops and buy some for yourselves.’
+10 While they were gone to buy oil, the groom came. Those who were ready went in with him to the wedding feast, and the door was shut.
+11 Later the other bridesmaids came too. ‘Sir, sir!’ they said. ‘Open the door for us!’
+12 But he answered, ‘I tell you the truth: I do not know you.’
+13 So stay awake. You do not know the day or the hour.
+### The Talents
+14 The kingdom of heaven is like a man going on a long trip. He called his servants and put them in charge of his money.
+15 He gave them money according to what each one could do. To one he gave five [[talents|One talent was a great amount of money, about what a worker earned in nearly twenty years. The English word ‘talent,’ meaning a natural gift, comes from this parable. Even the one who got a single talent received a lot.]], to another two, and to another one. Then he left.
+16 The servant with five talents went right away, did business with the money, and made five more.
+17 The one with two talents did the same and made two more.
+18 But the one who had received one talent went off, dug a hole in the ground, and hid his master’s money.
+19 After a long time the master of those servants came back and settled accounts with them.
+20 The one who had received five talents came and brought five more. ‘Master,’ he said, ‘you trusted me with five talents. Look, I have made five more.’
+21 His master said, ‘Well done, good and faithful servant! You were faithful with small things, so I will put you in charge of many things. Come and share your master’s joy!’
+22 The one who had received two talents also came and said, ‘Master, you trusted me with two talents. Look, I have made two more.’
+23 His master said, ‘[[Well done, good and faithful servant|He gets exactly the same praise as the one who made five. God does not compare us with others to see who did more. He looks at whether we were faithful with what we were given.]]! You were faithful with small things, so I will put you in charge of many things. Come and share your master’s joy!’
+24 Then the one who had received one talent came and said, ‘Master, I knew that you are [[a hard man|This does not mean that God is really like that. The servant misunderstood his master. If we only think of God as scary, we become too afraid to do anything.]]. You harvest where you did not plant, and you gather where you did not scatter seed.
+25 I was afraid, so I went and hid your talent in the ground. Look, here is what belongs to you.’
+26 His master answered, ‘You wicked, lazy servant! So you knew that I harvest where I did not plant and gather where I did not scatter seed?
+27 Then you should have given my money to the bankers. When I came back, I would have gotten it back with interest.
+28 Take the talent away from him and give it to the one who has ten.
+29 [[Everyone who has will be given more|This is not about money or about making the rich richer. The grace we receive grows when we share it and use it, and we lose it when we bury it.]], and will have plenty. But those who do not have will lose even what they have.
+30 Now throw this useless servant out into the darkness outside. There he will cry and grind his teeth.’
+### The Last Judgment
+31 When the Son of Man comes in his glory with all the angels, he will sit on his glorious throne.
+32 All the nations will be gathered in front of him. He will separate them from each other [[as a shepherd separates sheep from goats|Sheep and goats grazed together during the day and were separated in the evening. It does not mean that goats are bad animals.]].
+33 He will put the sheep on his right and the goats on his left.
+34 Then the king will say to those on his right, ‘Come, you who are blessed by my Father. Receive the kingdom that has been prepared for you since the world was made.
+35 [[I was hungry|The Church adds burying the dead to the things listed here and teaches them as the seven corporal works of mercy.]], and you gave me food. I was thirsty, and you gave me a drink. I was a stranger, and you welcomed me.
+36 I had no clothes, and you gave me something to wear. I was sick, and you took care of me. I was in prison, and you visited me.’
+37 Then the good people will ask, ‘Lord, when did we see you hungry and feed you, or thirsty and give you a drink?
+38 When did we see you as a stranger and welcome you, or without clothes and give you something to wear?
+39 When did we see you sick or in prison and visit you?’
+40 The king will answer, ‘I tell you the truth: whatever you did for one of [[the least of these brothers and sisters of mine|The Church teaches that this means everyone who needs help. Jesus is present in the poor and the weak. Saint Teresa of Calcutta held on to these words all her life.]], you did for me.’
+41 Then the king will say to those on his left, ‘Get away from me, you who are cursed! Go into the eternal fire that was prepared for the devil and his angels.
+42 I was hungry, and you gave me no food. I was thirsty, and you gave me no drink.
+43 I was a stranger, and you did not welcome me. I had no clothes, and you gave me nothing to wear. I was sick and in prison, and you did not take care of me.’
+44 Then they too will ask, ‘Lord, when did we see you hungry or thirsty, or a stranger, or without clothes, or sick, or in prison, and not help you?’
+45 The king will answer, ‘I tell you the truth: [[whatever you did not do|It is a sin not only to do bad things but also to ignore good things we could do. This is why, in the prayer at Mass called the Confiteor, we say we are sorry for ‘what I have failed to do.’]] for one of the least of these, you did not do for me.’
+46 These people will go away to [[eternal punishment|This does not mean that God punishes someone out of hatred. The Church teaches that hell is being separated from God forever, because a person has refused his love to the very end.]], but the good will go to eternal life.”
+## Chapter 26
+### The Plan to Kill Jesus
+1 When Jesus had finished saying all these things, he said to his disciples,
+2 “As you know, in two days it will be [[Passover|The greatest feast of Israel. It celebrates being set free from slavery in Egypt. It remembers the night when the people killed lambs, put the blood on their doors, and were saved from death.]]. Then the Son of Man will be handed over to be nailed to a cross.”
+3 At that time the chief priests and the elders of the people met at the house of Caiaphas, the high priest.
+4 They planned to arrest Jesus by a trick and kill him.
+5 “But not during the feast,” they said, “or the people may riot.”
+### A Woman Pours Perfume on Jesus’ Head
+6 Jesus was in Bethany, at the house of Simon, who had once had leprosy.
+7 A woman came to him with a fine stone jar of very expensive [[perfumed oil|Pouring oil on someone’s head was also done when a person was made king.]]. She poured it on his head as he sat at the table.
+8 When the disciples saw this, they were angry. “Why this waste?” they said.
+9 “It could have been sold for a lot of money, and the money could have gone to the poor.”
+10 Jesus knew this and said to them, “Why are you bothering her? She has done a good thing for me.
+11 [[You will always have the poor with you|This does not mean that we need not help the poor. The words come from Deuteronomy 15, which goes right on to say that we should always open our hands to help.]], but you will not always have me.
+12 She poured this oil on my body to get me ready to be buried.
+13 I tell you the truth: wherever this gospel is preached in the whole world, people will also tell what she did, and they will remember her.”
+### Judas Agrees to Betray Jesus
+14 Then one of the twelve, the one named Judas Iscariot, went to the chief priests.
+15 “What will you give me if I hand him over to you?” he asked. They paid him [[thirty silver coins|In the Old Testament, this was the amount paid for a slave killed by an ox. In Zechariah 11, it is the tiny pay that the people gave to God’s shepherd.]].
+16 From then on, Judas watched for a good chance to hand Jesus over.
+### The Last Supper
+17 On the first day of the [[Feast of Unleavened Bread|This feast was joined to Passover. People ate bread made without yeast to remember that Israel left Egypt in a hurry, with no time to let the bread rise.]], the disciples came to Jesus and asked, “Where do you want us to prepare the Passover meal for you?”
+18 He said, “Go to a certain man in the city and tell him, ‘The Teacher says: My time is near. I will celebrate the Passover with my disciples at your house.’”
+19 The disciples did as Jesus told them and prepared the Passover meal.
+20 When evening came, he sat down at the table with the twelve.
+21 While they were eating, he said, “I tell you the truth: one of you will betray me.”
+22 They were very sad, and one after another they asked him, “It is not me, is it, Lord?”
+23 He answered, “The one who has dipped his hand into the dish with me will betray me.
+24 The Son of Man is going away, just as Scripture says about him. But [[how terrible|Judas was not forced to betray Jesus. He chose it himself. The Church has declared many people saints, but it has never declared that any particular person is in hell.]] for the man who betrays the Son of Man! It would be better for him if he had never been born.”
+25 Judas, the one who was going to betray him, asked, “It is not me, is it, [[Rabbi|The word means ‘teacher.’ The other disciples said ‘Lord,’ and only Judas said ‘Rabbi.’ This is probably Matthew’s way of showing that his heart had moved far away.]]?” Jesus answered, “You have said so.”
+26 While they were eating, Jesus took bread, said the blessing, broke it, and gave it to his disciples. “Take this and eat it,” he said. “[[This is my body|Catholics believe these words just as they are. In the Eucharist, the bread and wine at Mass truly become the body and blood of Jesus.]].”
+27 Then he took a cup, gave thanks, and gave it to them. “All of you, drink from it,” he said.
+28 “This is [[my blood of the covenant|Long ago at Mount Sinai, the blood of animals was sprinkled when God and Israel made their covenant, a solemn promise. Now, through the blood of Jesus, a new covenant is made between God and people.]], poured out for many [[so that sins may be forgiven|Only Matthew has these words. They make it clear that Jesus died so that our sins would be forgiven.]].
+29 I tell you, I will not drink wine made from grapes again until the day I drink new wine with you in my Father’s kingdom.”
+30 After singing a hymn, they went out to the Mount of Olives.
+### Jesus Says That Peter Will Deny Him
+31 Then Jesus told them, “Tonight all of you will fall away from me. Scripture says, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’
+32 But after I have been raised, I will go to Galilee ahead of you.”
+33 Peter said, “Even if everyone else falls away from you, I never will.”
+34 “I tell you the truth,” Jesus said to him, “tonight, before the rooster crows, you will say three times that you do not know me.”
+35 Peter said, “Even if I have to die with you, I will never say that I do not know you.” All the other disciples said the same thing.
+### Jesus Prays in Gethsemane
+36 Then Jesus went with them to a place called [[Gethsemane|The name means ‘oil press.’ It was an olive grove at the foot of the Mount of Olives.]]. He said to his disciples, “Sit here while I go over there and pray.”
+37 He took Peter and the two sons of Zebedee with him, and he began to feel sad and troubled.
+38 “My heart is so full of sorrow that I feel I could die,” he told them. “Stay here and keep awake with me.”
+39 He went a little farther, bowed with his face to the ground, and prayed, “My Father, if it is possible, let [[this cup|In the Bible, a cup stands for what a person must go through, especially suffering.]] pass me by. But let it be [[not as I want|As a human being, Jesus was afraid of pain and death. He did not hide his fear, and still he trusted his Father and obeyed him to the end.]] but as you want.”
+40 When he came back to the disciples, he found them asleep. “So you could not keep awake with me for even one hour?” he said to Peter.
+41 “Stay awake and pray, so that you will not fall into temptation. The spirit is eager, but the body is weak.”
+42 He went away a second time and prayed, “My Father, if this cup cannot pass by unless I drink it, let your will be done.”
+43 He came back and found them asleep again. They could not keep their eyes open.
+44 He left them, went away again, and prayed a third time, saying the same thing.
+45 Then he came back to the disciples and said, “Are you still sleeping? Are you still resting? The time has come. The Son of Man is being handed over to sinners.
+46 Get up, let us go. Look, the one who betrays me is near.”
+### Jesus Is Arrested
+47 While he was still speaking, Judas, one of the twelve, arrived. With him was a large crowd with swords and clubs, sent by the chief priests and the elders of the people.
+48 Judas had set up a signal with them: “The man I [[kiss|This was how a disciple greeted his teacher with respect. Judas turned a sign of love into a signal for betrayal.]] is the one. Arrest him.”
+49 He went straight up to Jesus and said, “Hello, Rabbi!” Then he kissed him.
+50 Jesus said to him, “Friend, do what you came to do.” Then they came up, took hold of Jesus, and arrested him.
+51 One of those who were with Jesus pulled out his sword, struck the high priest’s servant, and cut off his ear.
+52 Jesus said to him, “Put your sword back where it belongs. [[All who take up the sword will die by the sword|This means that violence brings more violence. Jesus stopped even the violence that was meant to protect him.]].
+53 Do you think I cannot ask my Father for help? He would send me more than [[twelve legions|One legion had several thousand soldiers. It means that Jesus was not caught because he was weak. He accepted it by his own choice.]] of angels right now.
+54 But then how would the Scriptures come true, which say that it must happen this way?”
+55 Then Jesus said to the crowd, “Did you come out with swords and clubs to arrest me, as if I were a robber? Every day I sat teaching in the Temple, and you did not arrest me.
+56 But all this has happened so that what the prophets wrote would come true.” Then all the disciples left him and ran away.
+### Jesus Before the High Council
+57 Those who had arrested Jesus took him to Caiaphas, the high priest. The scribes and the elders were gathered there.
+58 Peter followed him from far behind, all the way to the high priest’s courtyard. He went in and sat down with the servants to see how it would end.
+59 The chief priests and the whole [[high council|Also called the Sanhedrin. It had 71 members, including the high priest, and it was the highest Jewish body for deciding religious matters and court cases.]] were looking for false evidence against Jesus so that they could put him to death.
+60 Many false witnesses came forward, but the council found nothing they could use. Finally two men came forward
+61 and said, “This man said, ‘[[I can tear down the Temple of God|The Gospel of John explains that these words were about the body of Jesus. They mean that he would die and rise in three days.]] and build it again in three days.’”
+62 The high priest stood up and said to Jesus, “Do you have no answer? What about all this that they are saying against you?”
+63 But Jesus said nothing. The high priest said to him, “I order you, in the name of the living God, to tell us under oath whether you are the Messiah, the Son of God.”
+64 Jesus said, “You have said so. But I tell you, from now on you will see the Son of Man sitting [[at the right hand of the Almighty|The right side is the place of highest glory. This brings together words from Daniel 7 and Psalm 110. Jesus is saying that he is on trial now, but one day he will come as the judge.]] and coming on the clouds of heaven.”
+65 Then the high priest [[tore his clothes|Jews did this to show great sadness or anger. They also did it when they heard someone insult God.]] and said, “He has insulted God! Why do we need any more witnesses? You have just heard him insult God.
+66 What do you think?” “He deserves to die,” they answered.
+67 Then they spat in his face and hit him with their fists. Some slapped him
+68 and said, “Prophesy for us, Messiah! Who hit you?”
+### Peter Says He Does Not Know Jesus
+69 Peter was sitting outside in the courtyard. One of the servant girls came up to him and said, “You were with Jesus the Galilean too.”
+70 But he denied it in front of everyone. “I do not know what you are talking about,” he said.
+71 When he went out to the gate, another servant girl saw him and said to the people there, “This man was with Jesus of Nazareth.”
+72 Again he denied it, and this time he swore an oath: “I do not know the man!”
+73 A little later the people standing there came up to Peter and said, “You must be one of them. We can tell by [[the way you talk|People from Galilee had an accent that others noticed right away.]].”
+74 Then he began to call down curses on himself and to swear, “I do not know the man!” Just then a rooster crowed.
+75 Peter remembered what Jesus had said: “Before the rooster crows, you will say three times that you do not know me.” He went outside and [[cried bitterly|Peter also betrayed Jesus, but he was sorry and came back. Later Jesus made him a leader of the Church. It means that failing is not the end.]].
+## Chapter 27
+### Jesus Is Handed Over to Pilate
+1 When morning came, all the chief priests and the elders of the people decided to have Jesus put to death.
+2 They tied him up, led him away, and handed him over to [[Pilate, the governor|The Roman governor who was ruling Judea at that time. He had the power to order a death sentence.]].
+### The Death of Judas
+3 When Judas, who had betrayed Jesus, saw that he had been sentenced to death, he was filled with regret. He took the thirty silver coins back to the chief priests and the elders.
+4 “I have sinned,” he said. “I have betrayed an innocent man to his death.” “What is that to us?” they answered. “That is your problem.”
+5 Judas threw the silver coins into the Temple, went away, and [[hanged himself|Peter also betrayed Jesus, but he wept and came back. Judas lost hope that he could be forgiven. The Church prays for people who have taken their own lives and trusts them to God’s mercy. If things feel too hard, do not face it alone. Be sure to tell someone.]].
+6 The chief priests picked up the coins and said, “It is not right to put this in the Temple treasury. It is [[blood money|Money received for handing over a person’s life. They thought it could not be put in the holy Temple.]].”
+7 After talking it over, they used the money to buy the potter’s field as a place to bury foreigners.
+8 That is why the field is still called the Field of Blood today.
+9 So what was said through [[the prophet Jeremiah|The words are really closer to Zechariah 11. Matthew probably combined them with the stories of a potter and a field in Jeremiah and gave the name of the better-known prophet.]] came true: “They took the thirty silver coins, the price that the people of Israel had set on him,
+10 and they used them to buy the potter’s field, just as the Lord had ordered me.”
+### Jesus Before Pilate
+11 Jesus stood in front of the governor, and the governor asked him, “Are you [[the king of the Jews|To Rome, this title meant that someone was starting a revolt. The leaders had turned a religious matter into a political charge.]]?” “You say so,” Jesus said.
+12 But when the chief priests and the elders accused him, he gave no answer.
+13 Then Pilate asked him, “Do you not hear how many things they are saying against you?”
+14 Jesus did not answer even one of the charges, and the governor was very surprised.
+### Jesus Is Sentenced to Death
+15 At every feast the governor used to set free one prisoner, whoever the people wanted.
+16 At that time they had a well-known prisoner called [[Jesus Barabbas|Some copies have only ‘Barabbas.’ Jesus was a common name then, and Barabbas means ‘son of the father.’ The true Son of God the Father was going to die in place of a guilty ‘son of the father.’]].
+17 When the people had gathered, Pilate asked them, “Which one do you want me to set free, Jesus Barabbas or Jesus who is called the Messiah?”
+18 He knew that they had handed Jesus over because they were jealous.
+19 While Pilate was sitting on the judge’s seat, his wife sent him a message: “Have nothing to do with that innocent man. I suffered a lot last night [[in a dream|In the Gospel of Matthew, God makes his will known through dreams several times. Here even the Gentile governor’s wife says that Jesus has done nothing wrong.]] because of him.”
+20 But the chief priests and the elders stirred up the crowd to ask for Barabbas and to have Jesus killed.
+21 The governor asked them, “Which of the two do you want me to set free?” “Barabbas!” they answered.
+22 “Then what should I do with Jesus, who is called the Messiah?” Pilate asked. They all said, “[[Crucify him|Crucifixion was the most painful and shameful Roman death penalty. It was used for rebels and slaves.]]!”
+23 “Why? What crime has he committed?” he asked. But they shouted even louder, “Crucify him!”
+24 Pilate saw that he was getting nowhere and that a riot was about to start. So he took water and [[washed his hands|He meant that he was not responsible. But he knew that Jesus was innocent and still allowed him to be put to death. Washing his hands could not take away that responsibility.]] in front of the crowd. “I am not responsible for this man’s blood,” he said. “It is your doing.”
+25 All the people answered, “[[His blood be on us and on our children|For a long time this verse was wrongly used as an excuse to hate and persecute Jews. At the Second Vatican Council, the Church clearly taught that the death of Jesus must not be blamed on all the Jews of that time or on the Jews of today. Jesus died because of everyone’s sins, and for everyone.]]!”
+26 Then Pilate set Barabbas free for them. He had Jesus whipped and handed him over to be crucified.
+### The Soldiers Make Fun of Jesus
+27 The governor’s soldiers took Jesus into the governor’s headquarters and gathered the whole unit around him.
+28 They took off his clothes and put [[a dark red cloak|This was probably a Roman soldier’s red cape. They were making fun of him by dressing him like a king, but the reader knows that he really is a king.]] on him.
+29 They twisted thorns into a crown and put it on his head, and they put a reed in his right hand. They knelt in front of him and made fun of him, saying, “Long live the king of the Jews!”
+30 They spat on him, took the reed, and kept hitting him on the head with it.
+31 When they had finished making fun of him, they took off the cloak, put his own clothes back on him, and led him away to be crucified.
+### Jesus Is Nailed to the Cross
+32 On the way out they met [[a man from Cyrene named Simon|Cyrene was a city in what is now Libya. He just happened to be passing by, and he ended up carrying the cross with Jesus. The Church remembers him at the fifth station of the Way of the Cross.]], and they forced him to carry the cross.
+33 They came to a place called Golgotha, which means ‘the place of the skull.’
+34 They gave Jesus [[wine mixed with gall|Gall is something very bitter. This brings to mind Psalm 69, where a good man who is being treated badly is given bitter food. The Gospel of Mark says that the wine was mixed with myrrh.]] to drink. But when he tasted it, he would not drink it.
+35 After they had nailed him to the cross, they divided his clothes by throwing dice.
+36 Then they sat down there and kept watch over him.
+37 Above his head they put up the charge against him: ‘This is Jesus, the king of the Jews.’
+38 Two robbers were crucified with him, one on his right and one on his left.
+39 People passing by shook their heads and insulted him.
+40 “You who were going to tear down the Temple and build it again in three days,” they said, “save yourself! [[If you are the Son of God|These are exactly the words the devil used in the desert. To the very end, Jesus did not give in to the temptation to use his power for himself.]], come down from the cross!”
+41 The chief priests, with the scribes and the elders, made fun of him in the same way.
+42 “He saved others, but he cannot save himself,” they said. “So he is the king of Israel! Let him come down from the cross now, and we will believe in him.
+43 He trusts in God. Let God save him now, if he wants him. After all, he said, ‘I am the Son of God.’”
+44 The robbers who were crucified with him insulted him in the same way.
+### Jesus Dies
+45 From noon until three in the afternoon, [[darkness|The prophet Amos said that on the day of the Lord the sun would go down at noon. This shows a moment of judgment when the whole world is in mourning.]] covered the whole land.
+46 About three o’clock Jesus cried out in a loud voice, “Eli, Eli, lema sabachthani?” This means, “[[My God, my God, why have you left me|This is the first line of Psalm 22. The psalm begins in deep pain but ends by trusting and praising God. Jesus shared even the deepest pain of people who feel abandoned.]]?”
+47 Some of the people standing there heard this and said, “He is calling Elijah.”
+48 Right away one of them ran and got a sponge, soaked it in sour wine, put it on a reed, and gave it to Jesus to drink.
+49 But the others said, “Wait, let us see if Elijah comes to save him.”
+50 Jesus cried out again in a loud voice and [[gave up his spirit|These words mean that he let his spirit go. Some explain it to mean that his life was not taken from him but that he gave it himself.]].
+51 Just then [[the great curtain of the Temple|A thick cloth that hid the holiest room in the Temple, where God was present. Only the high priest went in, once a year. When it tore, the way to God was opened to everyone.]] was torn in two from top to bottom. The earth shook, and rocks split apart.
+52 Tombs opened, and [[the bodies of many holy people who had died were raised|Only Matthew tells this. It is a sign that the death of Jesus broke the power of death. People explain in different ways how it happened.]].
+53 After Jesus rose, they came out of the tombs, went into the holy city, and appeared to many people.
+54 [[The centurion|A Roman officer who led about a hundred soldiers. In Matthew, the soldiers with him say the same thing. It points ahead to the day when all nations will believe in Jesus.]] and those who were guarding Jesus with him saw the earthquake and everything that happened. They were terrified and said, “He really was the Son of God!”
+55 Many women were there too, watching from far away. They had followed Jesus from Galilee and taken care of him.
+56 Among them were Mary Magdalene, Mary the mother of James and Joseph, and the mother of Zebedee’s sons.
+### Jesus Is Buried
+57 When evening came, a rich man from Arimathea named Joseph arrived. He too was a disciple of Jesus.
+58 He went to Pilate and asked for the body of Jesus, and Pilate ordered that it be given to him.
+59 Joseph took the body, wrapped it in a clean linen cloth,
+60 and laid it in [[his own new tomb|Only rich people could have a tomb cut into the rock. Joseph gave Jesus the place where he himself was going to be buried.]], which he had cut out of the rock. He rolled a big stone across the entrance of the tomb and went away.
+61 Mary Magdalene and the other Mary were there, sitting across from the tomb.
+### Guarding the Tomb
+62 The next day, the one after the [[day of preparation|This was Friday. No one could work on the Sabbath, so people got everything ready the day before.]], the chief priests and the Pharisees went to Pilate together.
+63 “Sir,” they said, “we remember that while that liar was still alive, he said, ‘After three days I will be raised.’
+64 So order the tomb to be guarded until the third day. His disciples might come and steal the body and then tell the people, ‘He has been raised from the dead.’ This last trick would be worse than the first.”
+65 Pilate said to them, “You have guards. Go and make it as safe as you can.”
+66 So they went and [[sealed the stone|They put a mark on it so that no one could open it in secret. Because they closed and guarded the tomb so carefully, it became harder to believe that someone stole the body.]] and set guards to watch the tomb.
+## Chapter 28
+### Jesus Rises from the Dead
+1 After the Sabbath, as [[the first day of the week|This is Sunday. Jesus rose on this day, so Christians keep Sunday, not Saturday, as the Lord’s Day.]] was dawning, Mary Magdalene and the other Mary went to see the tomb.
+2 Suddenly there was a great earthquake. An angel of the Lord came down from heaven, rolled the stone aside, and sat on it.
+3 He looked like lightning, and his clothes were as white as snow.
+4 The guards were so afraid of him that they shook and passed out.
+5 The angel said to the women, “Do not be afraid. I know that you are looking for Jesus, who was crucified.
+6 He is not here. [[He has been raised|Jesus did not just come back to his old life for a while. He rose to a new life in which he will never die again. This is the center of the Christian faith.]], just as he said. Come and see the place where he was lying.
+7 Then go quickly and tell his disciples, ‘He has been raised from the dead. Now he is going to Galilee ahead of you. You will see him there.’ This is the message I have for you.”
+8 The women were afraid but also full of joy. They hurried away from the tomb and ran to tell the disciples.
+9 Then Jesus [[met the women|In those days courts often did not accept what a woman said as evidence. Yet the first people to see the risen Jesus and tell others were women.]] and said, “Peace be with you!” They went up to him, took hold of his feet, and worshiped him.
+10 Jesus said to them, “Do not be afraid. Go and tell [[my brothers|Jesus still calls the disciples his brothers, even though they left him and ran away. It means that he has forgiven them.]] to go to Galilee. They will see me there.”
+### The Guards Are Paid
+11 While the women were on their way, some of the guards went into the city and told the chief priests everything that had happened.
+12 The chief priests met with the elders and made a plan. They gave the soldiers a lot of money
+13 and said, “You are to say, ‘His disciples came at night and stole the body [[while we were asleep|This story does not make sense. If they were asleep, they could not know who took the body. Even the people who were against Jesus could not say that the tomb was not empty.]].’
+14 If the governor hears about this, we will calm him down and keep you out of trouble.”
+15 The guards took the money and did as they were told. This story is still told [[among the Jews|This means a rumor that was going around when Matthew wrote his Gospel. The mother of Jesus, his disciples, and the first people who told others about the resurrection were all Jews. These words do not blame all Jews.]] to this day.
+### Go to All Nations
+16 The eleven disciples went to Galilee, to the mountain Jesus had told them about.
+17 When they saw him, they bowed down and worshiped him. But [[some of them doubted|Matthew does not hide the fact that some disciples hesitated even when they saw the risen Jesus. Jesus did not send them away. He gave them the same work as the others.]].
+18 Jesus came up to them and said, “I have been given all authority in heaven and on earth.
+19 So go and make disciples of [[all nations|In chapter 10 he told them to go only to Israel. Now he sends them to the whole world. Faith is not something to force on people. We share it with love.]]. Baptize them [[in the name of the Father and of the Son and of the Holy Spirit|God is one, and yet he is three distinct persons: the Father, the Son, and the Holy Spirit. This is called the Trinity. We still use these words at baptism and when we make the sign of the cross.]],
+20 and teach them to obey everything I have commanded you. Look, [[I am with you always|This matches the name ‘Emmanuel’ in chapter 1, which means ‘God is with us.’ Jesus is present in his word and in the sacraments, above all in the Eucharist, and wherever we gather together.]], until the end of the world.”
+`);

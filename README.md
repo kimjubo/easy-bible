@@ -6,4 +6,8 @@
 - 점선 밑줄을 누르면 말풍선으로 뜻풀이가 나온다.
 - 「성경」(한국천주교주교회의)의 책 차례, 장절, 이름을 따르되 문장은 새로 썼다. 공식 번역이 아니다.
 
-본문은 `data/`, 작성 규칙은 `GUIDE.md`, 형식 검사는 `node check.mjs`.
+- 한국어, 영어, 일본어 가운데 고를 수 있다.
+
+읽기: https://kimjubo.github.io/easy-bible/
+
+본문은 `data/`, 작성 규칙은 `GUIDE.md`, 형식 검사는 `node check.mjs`. 삽화는 `python3 tools/paint.py`로 그린다.
