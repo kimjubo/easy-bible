@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>쉬운 성경</title>
+<meta name="claude:search" content="천주교 성경 73권을 중학생도 읽을 수 있는 쉬운 한국어로 풀어쓴 읽기 페이지. 왼쪽 목록에서 책과 장을 고르면 가운데 흰 종이에 본문이 나온다. 점선 밑줄을 누르면 말풍선으로 뜻풀이가 뜬다. 노트 앱 Jubonote를 닮은 연한 초록 회색 화면이며 찾기와 책갈피가 있다.">
+<meta name="description" content="천주교 성경 73권을 쉬운 말로 풀어썼다. 점선 밑줄을 누르면 뜻풀이가 나온다.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d7355'/%3E%3Cpath d='M16 7v18M10 13h12' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;
+--ground:light-dark(#e7ece8,#101512);--sheet:light-dark(#fbfcfb,#181e1b);--raise:light-dark(#fff,#212925);--ink:light-dark(#1b2420,#dde6e1);--muted:light-dark(#5f6d66,#8d9b94);--line:light-dark(#d6ded9,#28312c);--line2:light-dark(#b4c1ba,#475550);--hover:light-dark(#dbe3de,#1f2723);--sel:light-dark(#cfe5db,#23493a);--accent:light-dark(#0d7355,#62cba2);--mark:light-dark(#ffe899,#6b5715);--shadow:0 8px 32px light-dark(#1b242030,#0009);--fs:17px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--ground);color:var(--ink);font:15px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow:hidden;display:grid;grid-template-columns:272px minmax(0,1fr);word-break:keep-all;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:4px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
+.ib{width:40px;height:40px;display:grid;place-items:center;border-radius:8px;color:var(--muted);flex:none}
+.ib:hover:not(:disabled){background:var(--hover);color:var(--ink)}
+.ib[aria-pressed=true]{color:var(--accent)}.ib[aria-pressed=true] svg{fill:currentColor}
+
+#side{display:flex;flex-direction:column;height:100%;min-height:0}
+#side h1{font-size:17px;margin:0;padding:14px 16px 4px;font-weight:700}
+.seg{display:flex;gap:16px;padding:0 16px;border-bottom:1px solid var(--line)}
+.seg button{padding:9px 0;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
+.seg [aria-selected=true]{color:var(--ink);font-weight:650;border-color:var(--accent)}
+.panel{flex:1;overflow:auto;padding:8px 8px 24px;min-height:0}
+.part{margin:12px 10px 2px;color:var(--muted);font-size:13px;font-weight:400}.part:first-child{margin-top:2px}
+.row{display:flex;align-items:center;gap:6px;width:100%;min-height:34px;padding:4px 10px;border-radius:7px}
+.row:hover{background:var(--hover)}.row.on{background:var(--sel);font-weight:650}
+.row span{flex:1}.row small{color:var(--muted);font-size:13px;font-weight:400}
+.dir svg{width:11px;height:11px;color:var(--muted)}.dir[aria-expanded=true] svg{transform:rotate(90deg)}
+.book{padding-left:27px}.sec{padding-left:42px;color:var(--muted)}.sec.on{color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:2px;padding:2px 8px 8px 27px}
+.nums button{min-height:36px;text-align:center;border-radius:7px;color:var(--muted);font-variant-numeric:tabular-nums}
+.nums button:hover{background:var(--hover)}.nums .on{background:var(--sel);color:var(--ink);font-weight:650}
+#q{width:100%;height:40px;font-size:16px;background:var(--sheet);border:1px solid var(--line2);border-radius:8px;padding:0 12px}
+.note{color:var(--muted);margin:10px;font-size:14px}
+.hit{display:block;width:100%;padding:7px 10px;border-radius:7px;color:var(--muted);font-size:14px}.hit b{display:block;color:var(--ink);font-weight:650}.hit:hover{background:var(--hover)}
+mark{background:var(--mark);color:inherit;border-radius:2px}
+
+main{display:flex;flex-direction:column;height:100%;min-height:0;padding:8px 8px 8px 0}
+#sheet{flex:1;min-height:0;background:var(--sheet);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
+.bar{display:flex;align-items:center;gap:2px;padding:5px 8px;border-bottom:1px solid var(--line)}
+#crumb{flex:1;text-align:center;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#menu{display:none}
+.fs{font-weight:600}.fs.s{font-size:13px}.fs.l{font-size:19px}
+#scroll{flex:1;overflow-y:auto;position:relative;outline:none}
+#page{max-width:calc(var(--fs)*38 + 64px);margin:0 auto;padding:28px 32px 40px;font-size:var(--fs);line-height:1.85}
+#page h2{font-size:1.9em;line-height:1.25;margin:0 0 .25em;letter-spacing:-.01em;text-wrap:balance}
+#page h3{font-size:1.22em;line-height:1.4;margin:1.9em 0 .45em;scroll-margin-top:12px}
+#page h3 small{font-weight:400;font-size:.72em;color:var(--muted);margin-left:.5em;white-space:nowrap}
+#page p{margin:0 0 .85em}
+.intro{color:var(--muted);font-size:.94em}
+.kind{display:inline-block;font-size:14px;line-height:1.5;color:var(--accent);background:light-dark(#e4f0ea,#1f3029);border-radius:6px;padding:2px 9px;margin-bottom:1em}
+.v sup{color:var(--accent);font-size:.68em;line-height:0;margin-right:.3em;font-variant-numeric:tabular-nums;user-select:none}
+.v.flash,.flash{background:var(--mark);border-radius:3px}
+.t{cursor:pointer;text-decoration:underline dotted var(--accent);text-decoration-thickness:2px;text-underline-offset:5px;border-radius:3px}
+.t:hover,.t[aria-expanded=true]{background:var(--sel)}
+#bub{position:absolute;z-index:5;width:min(340px,calc(100% - 24px));background:var(--raise);border:1px solid var(--line2);border-radius:12px;box-shadow:var(--shadow);padding:12px 16px 14px;font-size:15.5px;line-height:1.65}
+#bub::after{content:"";position:absolute;left:var(--tail);width:12px;height:12px;margin-left:-6px;background:inherit;border:solid var(--line2);rotate:45deg}
+#bub.up::after{bottom:-7px;border-width:0 1px 1px 0}#bub.down::after{top:-7px;border-width:1px 0 0 1px}
+#bub b{display:block;color:var(--accent);margin-bottom:2px}
+nav.next{display:flex;justify-content:space-between;gap:10px;margin-top:3em;flex-wrap:wrap}
+nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px;font-size:15px;line-height:1.4}nav.next button:hover{background:var(--hover)}
+.legal{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--line);color:var(--muted);font-size:14px;line-height:1.65}.legal a{color:var(--accent)}
+#veil{display:none}
+@media(max-width:640px){
+ body{grid-template-columns:minmax(0,1fr)}
+ main{padding:0}#sheet{border-radius:0}#menu{display:grid}
+ #side{position:fixed;inset:0 auto 0 0;width:min(310px,86vw);background:var(--ground);z-index:20;visibility:hidden;translate:-100% 0;transition:translate .18s,visibility .18s}
+ .open #side{visibility:visible;translate:0 0;box-shadow:var(--shadow)}.open #veil{display:block;position:fixed;inset:0;background:#0006;z-index:10}
+ #page{padding:22px 18px 40px}.row{min-height:42px}.nums button{min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{body,#side,main,#sheet,#scroll{display:block;height:auto;overflow:visible}#side,.bar,nav.next{display:none}}
+</style>
+</head>
+<body>
+<div id="side">
+  <h1>쉬운 성경</h1>
+  <div class="seg" role="tablist" aria-label="왼쪽 칸">
+    <button role="tab" id="t-toc" aria-controls="p-toc">차례</button><button role="tab" id="t-find" aria-controls="p-find">찾기</button><button role="tab" id="t-keep" aria-controls="p-keep">책갈피</button>
+  </div>
+  <div class="panel" role="tabpanel" id="p-toc" aria-labelledby="t-toc"></div>
+  <div class="panel" role="tabpanel" id="p-find" aria-labelledby="t-find"><input type="search" id="q" placeholder="낱말 찾기" aria-label="본문에서 낱말 찾기"><div id="hits" aria-live="polite"></div></div>
+  <div class="panel" role="tabpanel" id="p-keep" aria-labelledby="t-keep"></div>
+</div>
+<div id="veil"></div>
+<main><div id="sheet">
+  <div class="bar">
+    <button class="ib" id="menu" aria-label="차례 열기"><svg viewBox="0 0 18 18"><path d="M3 5h12M3 9h12M3 13h12"/></svg></button>
+    <button class="ib" id="prev" aria-label="앞으로 넘기기"><svg viewBox="0 0 18 18"><path d="M11 4 6 9l5 5"/></svg></button>
+    <button class="ib" id="next" aria-label="뒤로 넘기기"><svg viewBox="0 0 18 18"><path d="m7 4 5 5-5 5"/></svg></button>
+    <div id="crumb"></div>
+    <button class="ib fs s" id="small" aria-label="글자 작게">가</button><button class="ib fs l" id="big" aria-label="글자 크게">가</button>
+    <button class="ib" id="keep" aria-label="책갈피" aria-pressed="false"><svg viewBox="0 0 18 18"><path d="M5 3h8v12l-4-3-4 3z"/></svg></button>
+  </div>
+  <div id="scroll" tabindex="-1"><article id="page"></article><div id="bub" role="status" hidden></div></div>
+</div></main>
+<script>var BIBLE=[];</script>
+<script src="data/old1.js"></script>
+<script src="data/old2.js"></script>
+<script src="data/new1.js"></script>
+<script src="data/mark.js"></script>
+<!-- full -->
+<script src="app.js"></script>
+</body>
+</html>
