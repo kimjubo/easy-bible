@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>쉬운 성경</title>
-<meta name="claude:search" content="천주교 성경 73권을 중학생도 읽을 수 있는 쉬운 한국어로 풀어쓴 읽기 페이지. 왼쪽 목록에서 책과 장을 고르면 가운데 흰 종이에 본문이 나온다. 점선 밑줄을 누르면 말풍선으로 뜻풀이가 뜬다. 노트 앱 Jubonote를 닮은 연한 초록 회색 화면이며 찾기와 책갈피가 있다.">
+<meta name="claude:search" content="천주교 성경 73권을 중학생도 읽을 수 있는 쉬운 한국어로 풀어쓴 읽기 페이지. 왼쪽 목록에서 책과 장을 고르면 가운데 흰 종이에 본문이 나온다. 점선 밑줄을 누르면 말풍선으로 뜻풀이가 뜬다. 노트 앱 Jubonote를 닮은 연한 초록 회색 화면이며 찾기와 책갈피가 있고 한국어, 영어, 일본어 가운데 고를 수 있다.">
 <meta name="description" content="천주교 성경 73권을 쉬운 말로 풀어썼다. 점선 밑줄을 누르면 뜻풀이가 나온다.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d7355'/%3E%3Cpath d='M16 7v18M10 13h12' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -26,7 +26,12 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke
 .ib[aria-pressed=true]{color:var(--accent)}.ib[aria-pressed=true] svg{fill:currentColor}
 
 #side{display:flex;flex-direction:column;height:100%;min-height:0}
-#side h1{font-size:17px;margin:0;padding:14px 16px 4px;font-weight:700}
+#cover{display:block;width:100%;height:300px;object-fit:cover;flex:none}@media(max-height:640px){#cover{height:130px}}
+.top{display:flex;align-items:center;gap:8px;padding:10px 12px 2px 16px}
+#side h1{flex:1;font-size:17px;margin:0;font-weight:700}
+#lang{font:inherit;font-size:14px;color:inherit;background:var(--sheet);border:1px solid var(--line2);border-radius:7px;height:34px;padding:0 6px;cursor:pointer}
+:lang(ja) body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",Meiryo,sans-serif;word-break:normal;line-break:strict}
+:lang(en) body{word-break:normal}
 .seg{display:flex;gap:16px;padding:0 16px;border-bottom:1px solid var(--line)}
 .seg button{padding:9px 0;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
 .seg [aria-selected=true]{color:var(--ink);font-weight:650;border-color:var(--accent)}
@@ -48,7 +53,7 @@ mark{background:var(--mark);color:inherit;border-radius:2px}
 main{display:flex;flex-direction:column;height:100%;min-height:0;padding:8px 8px 8px 0}
 #sheet{flex:1;min-height:0;background:var(--sheet);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
 .bar{display:flex;align-items:center;gap:2px;padding:5px 8px;border-bottom:1px solid var(--line)}
-#crumb{flex:1;text-align:center;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#crumb{flex:1;display:flex;justify-content:center;gap:7px;color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden}#crumb span{overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}#crumb span:last-child{color:var(--ink);flex-shrink:0;max-width:100%}#crumb i{font-style:normal;opacity:.6;flex:none}
 #menu{display:none}
 .fs{font-weight:600}.fs.s{font-size:13px}.fs.l{font-size:19px}
 #scroll{flex:1;overflow-y:auto;position:relative;outline:none}
@@ -56,6 +61,7 @@ main{display:flex;flex-direction:column;height:100%;min-height:0;padding:8px 8px
 #page h2{font-size:1.9em;line-height:1.25;margin:0 0 .25em;letter-spacing:-.01em;text-wrap:balance}
 #page h3{font-size:1.22em;line-height:1.4;margin:1.9em 0 .45em;scroll-margin-top:12px}
 #page h3 small{font-weight:400;font-size:.72em;color:var(--muted);margin-left:.5em;white-space:nowrap}
+#page .art{display:block;width:100%;height:auto;border-radius:8px;margin:.5em 0 1.1em;background:var(--hover)}
 #page p{margin:0 0 .85em}
 .intro{color:var(--muted);font-size:.94em}
 .kind{display:inline-block;font-size:14px;line-height:1.5;color:var(--accent);background:light-dark(#e4f0ea,#1f3029);border-radius:6px;padding:2px 9px;margin-bottom:1em}
@@ -72,11 +78,12 @@ nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px
 .legal{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--line);color:var(--muted);font-size:14px;line-height:1.65}.legal a{color:var(--accent)}
 #veil{display:none}
 @media(max-width:640px){
+ #lang,#q{font-size:16px;height:42px}
  body{grid-template-columns:minmax(0,1fr)}
  main{padding:0}#sheet{border-radius:0}#menu{display:grid}
  #side{position:fixed;inset:0 auto 0 0;width:min(310px,86vw);background:var(--ground);z-index:20;visibility:hidden;translate:-100% 0;transition:translate .18s,visibility .18s}
  .open #side{visibility:visible;translate:0 0;box-shadow:var(--shadow)}.open #veil{display:block;position:fixed;inset:0;background:#0006;z-index:10}
- #page{padding:22px 18px 40px}.row{min-height:42px}.nums button{min-height:42px}
+ #page{padding:22px 18px 40px}#crumb{order:9;flex:0 0 100%;justify-content:flex-start;gap:5px;font-size:13px;padding:0 16px 6px}#crumb span:first-child{flex-shrink:50}.bar{flex-wrap:wrap}#next{margin-right:auto}.bar{padding:5px 2px}.bar .ib{width:38px}.row{min-height:42px}.nums button{min-height:42px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{body,#side,main,#sheet,#scroll{display:block;height:auto;overflow:visible}#side,.bar,nav.next{display:none}}
@@ -84,7 +91,8 @@ nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px
 </head>
 <body>
 <div id="side">
-  <h1>쉬운 성경</h1>
+  <img id="cover" src="img/cover.webp" width="816" height="900" alt="">
+  <div class="top"><h1 id="brand">쉬운 성경</h1><select id="lang" aria-label="언어 Language 言語"><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option></select></div>
   <div class="seg" role="tablist" aria-label="왼쪽 칸">
     <button role="tab" id="t-toc" aria-controls="p-toc">차례</button><button role="tab" id="t-find" aria-controls="p-find">찾기</button><button role="tab" id="t-keep" aria-controls="p-keep">책갈피</button>
   </div>
@@ -104,12 +112,6 @@ nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px
   </div>
   <div id="scroll" tabindex="-1"><article id="page"></article><div id="bub" role="status" hidden></div></div>
 </div></main>
-<script>var BIBLE=[];</script>
-<script src="data/old1.js"></script>
-<script src="data/old2.js"></script>
-<script src="data/new1.js"></script>
-<script src="data/mark.js"></script>
-<!-- full -->
 <script src="app.js"></script>
 </body>
 </html>
