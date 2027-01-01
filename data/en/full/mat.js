@@ -33,9 +33,9 @@ BIBLE.push(String.raw`
 1 Jesus was born in Bethlehem in Judea when [[King Herod|Herod the Great, who ruled Judea with Rome’s permission. He put up many great buildings, but he was so cruel and so afraid of losing his throne that he even killed members of his own family.]] was ruling. Then some [[wise men|They were probably scholars from the East who studied the stars. They weren’t Jews. The Bible doesn’t say how many there were, but since there were three gifts, they are usually shown as three people. The Church remembers this event on the feast of the Epiphany.]] came to Jerusalem from the East.
 2 They asked, “Where is the baby who was born to be king of the Jews? We saw his star in the East, and we have come to worship him.”
 3 When King Herod heard this, he was alarmed. All Jerusalem was stirred up too.
-4 Herod called together all the chief priests and scribes of the people and asked them where the Messiah was to be born.
+4 Herod called together all the chief priests, who led the other priests, and the scribes, who were experts in God’s law. He asked them where the Messiah, the savior God had promised, was to be born.
 5 “In Bethlehem in Judea,” they answered. “This is what the prophet wrote:
-6 ‘[[Bethlehem|A small town south of Jerusalem, the hometown of David. This prophecy is in Micah, chapter 5.]], in the land of Judah, you are by no means the smallest of Judah’s important towns. From you will come a ruler who will care for my people Israel.’”
+6 ‘[[Bethlehem|A small town south of Jerusalem, the hometown of David. This prophecy is in Micah, chapter 5.]], in the land of Judah, you are not at all the smallest of Judah’s important towns. From you will come a ruler who will care for my people Israel.’”
 7 Then Herod secretly called in the wise men and found out exactly when the star had appeared.
 8 He sent them to Bethlehem and said, “Go and search carefully for the child. When you find him, let me know, so that I can go and worship him too.”
 9 After listening to the king, they set out. The star they had seen in the East went ahead of them until it stopped over the place where the child was.
@@ -67,9 +67,9 @@ BIBLE.push(String.raw`
 7 John saw many [[Pharisees and Sadducees|Two Jewish groups. The Pharisees worked hard to keep God’s law carefully in daily life. The Sadducees were mostly from the priestly families who ran the Temple. What John scolds here is faith that is only for show.]] coming to be baptized. He said to them, “You children of snakes! Who told you to run from the punishment that is coming?
 8 If you have really repented, show it by the fruit you bear.
 9 Don’t think you can tell yourselves, ‘Abraham is our ancestor.’ I tell you, [[God can take these stones|He means that being born into a certain family or nation doesn’t guarantee that you are saved. What matters is a changed life.]] and turn them into children of Abraham.
-10 The ax is already touching the roots of the trees. Every tree that doesn’t bear good fruit will be cut down and thrown into the fire.
+10 The ax is already touching the roots of the trees. Any tree that gives no good fruit will be chopped down and thrown into the fire.
 11 I baptize you with water so that you will repent. But the one coming after me is more powerful than I am. I’m not even good enough to carry his sandals. He will baptize you with [[the Holy Spirit and fire|Fire burns away what is dirty and makes things clean. This means that he makes people new all the way through, and that he separates good from evil.]].
-12 He has his [[winnowing fork|A farm tool used to toss grain into the air, so that the wind blows the chaff away. Chaff is the empty husk with no grain in it.]] in his hand, and he will clear his threshing floor. He will gather the grain into his barn, but he will burn the chaff in a fire that never goes out.”
+12 He has his [[winnowing fork|A farm tool used to toss grain into the air, so that the wind blows the chaff away. Chaff is the empty husk with no grain in it.]] in his hand, and he will clean up the ground where the grain is beaten loose from the stalks. He will gather the grain into his barn, but he will burn the chaff in a fire that never goes out.”
 ### Jesus is baptized
 13 Then Jesus came from Galilee to the Jordan to be baptized by John.
 14 John tried to stop him. “I need to be baptized by you,” he said, “and you come to me?”
@@ -104,7 +104,7 @@ BIBLE.push(String.raw`
 22 At once they left the boat and their father and followed him.
 ### Teaching and healing
 23 Jesus went all over Galilee. He taught in the [[synagogues|Local meeting places where Jews gathered on the Sabbath to pray and learn the Scriptures.]], preached the [[good news|This is what the word “gospel” means. It is the news that God is saving us.]] of the kingdom, and healed every kind of sickness and weakness among the people.
-24 News about him spread through all of Syria. People brought him those who were suffering from all kinds of sickness and pain, those who had demons, those who had seizures, and those who couldn’t move. He healed them.
+24 News about him spread through all of Syria. People brought him those who were suffering from all kinds of sickness and pain, those who had demons, those who had seizures, and those who were paralyzed. He healed them.
 25 Huge crowds followed him from Galilee, the [[Decapolis|The name means “ten cities.” These cities were east and south of the Sea of Galilee, and their people lived in the Greek way.]], Jerusalem, Judea, and from across the Jordan.
 ## Chapter 5
 ### True happiness
@@ -122,7 +122,7 @@ BIBLE.push(String.raw`
 12 Be glad and celebrate! Your reward in heaven is great. The prophets who came before you were treated the same way.
 ### Salt and light
 13 You are the [[salt|Salt gives flavor and keeps food from going bad. The disciples are to do the same for the world.]] of the earth. But if salt loses its taste, how can it be made salty again? It is good for nothing. It gets thrown out, and people walk on it.
-14 You are the light of the world. A town on top of a hill can’t be hidden.
+14 You are the light of the world. Everyone can see a town on top of a hill. It can’t hide.
 15 No one lights a lamp and puts it under a tub. They put it on a stand, and it gives light to everyone in the house.
 16 In the same way, let your light shine in front of people. Then they will see the good you do and praise your Father in heaven.
 ### Jesus came to complete the Law
@@ -143,7 +143,7 @@ BIBLE.push(String.raw`
 29 If your right eye makes you sin, [[take it out and throw it away|This is not an order to hurt your body. It is an exaggeration. It means to cut off firmly whatever leads you into sin, no matter how much you want to keep it.]]. It is better to lose one part of your body than to have your whole body thrown into hell.
 30 If your right hand makes you sin, cut it off and throw it away. It is better to lose one part of your body than to have your whole body go to hell.
 31 It was also said, ‘If a man sends his wife away, he must give her divorce papers.’
-32 But I say to you, any man who sends his wife away, [[except when the union is against the law|Scholars don’t agree on which cases this means. The Catholic Church doesn’t read it as permission to end a valid marriage and marry someone else.]], makes her commit adultery. And a man who marries a woman who has been sent away also commits adultery.
+32 But I say to you, any man who sends his wife away, [[except in a case of sexual sin|Scholars don’t agree on which cases this means. The Catholic Church doesn’t read it as permission to end a valid marriage and marry someone else.]], makes her commit adultery. And a man who marries a woman who has been sent away also commits adultery.
 ### Don’t swear oaths
 33 You have also heard that people long ago were told, ‘Do not break an [[oath|A solemn promise made in God’s name. In those days some people swore by heaven or earth instead of by God, and then used that as an excuse not to keep their word.]]. Do what you have sworn to the Lord to do.’
 34 But I say to you, don’t swear oaths at all. Don’t swear by heaven, because it is God’s throne.
@@ -161,12 +161,12 @@ BIBLE.push(String.raw`
 45 Then you will be children of your Father in heaven. He makes his sun rise on bad people and good people alike, and he sends rain on those who do right and those who do wrong.
 46 If you love only those who love you, why should you get a reward? Don’t even [[tax collectors|They collected taxes for Rome, and many took more than they should. People hated them for it.]] do that?
 47 And if you greet only your own brothers, what is so special about that? Don’t even people of other nations do the same?
-48 So be perfect, [[just as your heavenly Father is perfect|This doesn’t mean being someone who never makes a mistake. It means growing more like the Father, who loves everyone and leaves no one out.]].
+48 So you must be perfect, [[the way your Father in heaven is perfect|This doesn’t mean being someone who never makes a mistake. It means growing more like the Father, who loves everyone and leaves no one out.]].
 ## Chapter 6
 ### Giving in secret
 1 Be careful not to do good things in front of people just so they will see you. If you do, you will have no reward from your Father in heaven.
 2 So when you [[give to the poor|Helping people in need. Giving, prayer, and fasting were three practices that Jews treasured. The Church also practices these three in a special way during Lent.]], don’t blow a trumpet about it, as the [[hypocrites|People who only pretend to be good. The word first meant an actor who wore a mask on stage.]] do in the synagogues and streets so that people will praise them. I tell you the truth: they have already been paid in full.
-3 When you give, [[don’t let your left hand know what your right hand is doing|This means not only to avoid bragging to others, but also not to keep count and feel proud of yourself.]].
+3 When you give, [[don’t even tell your left hand what your right hand does|This means not only to avoid bragging to others, but also not to keep count and feel proud of yourself.]].
 4 Keep your giving secret. Then your Father, who sees what is done in secret, will reward you.
 ### How to pray
 5 When you pray, don’t be like the hypocrites. They love to stand and pray in the synagogues and on street corners so that people will see them. I tell you the truth: they have already been paid in full.
@@ -187,21 +187,21 @@ BIBLE.push(String.raw`
 ### Save up treasure in heaven
 19 Don’t pile up treasure for yourselves on earth. Here moths and rust ruin it, and thieves break in and steal it.
 20 Pile up treasure in heaven. There no moth or rust can ruin it, and no thief can break in and steal it.
-21 Where your treasure is, there your heart will be too.
+21 Your heart will always be where your treasure is.
 22 [[The eye is the lamp of the body|What we keep our eyes on can make our whole life bright or dark. In those days a “clear eye” could also mean being generous, and a “bad eye” could mean being greedy and jealous.]]. So if your eye is clear, your whole body will be full of light.
 23 But if your eye is bad, your whole body will be dark. If the light inside you is darkness, how deep that darkness must be!
-24 No one can serve two masters. You will hate one and love the other, or you will be loyal to one and look down on the other. You can’t serve both God and [[money|The original word is “mammon.” It means money and property, but Jesus speaks of it as if it were a master giving orders to people.]].
+24 No one can serve two masters. You will hate one and love the other, or you will be loyal to one and look down on the other. You can’t serve God and serve [[money|The original word is “mammon.” It means money and property, but Jesus speaks of it as if it were a master giving orders to people.]] at the same time.
 ### Don’t worry
 25 So I tell you, [[don’t worry|This doesn’t mean that we should not work or plan. It means not to let worry take over our hearts. We do our part and trust God with the rest.]] about what you will eat to stay alive or what clothes you will wear. Isn’t life more than food, and the body more than clothes?
 26 Look at the birds in the sky. They don’t plant or harvest or store food in barns. Yet your Father in heaven feeds them. Aren’t you worth more than they are?
 27 Can any of you make your life even a little longer by worrying?
 28 Why worry about clothes? Look at how the lilies grow in the fields. They don’t work hard or make cloth.
-29 But I tell you, not even [[Solomon|A son of David and the richest, most splendid king of Israel.]] in all his glory was dressed like one of these.
+29 But I tell you, even [[Solomon|A son of David and the richest, most splendid king of Israel.]], with all his riches, never had clothes as beautiful as one of these.
 30 The grass of the field is here today and thrown into the oven tomorrow. If God dresses even that so well, won’t he do much more for you? How little faith you have!
 31 So don’t worry and say, ‘What will we eat?’ or ‘What will we drink?’ or ‘What will we wear?’
 32 Those are the things that people of other nations chase after. Your Father in heaven knows that you need them all.
 33 Look first for God’s kingdom and for what he sees as right. Then all these things will be given to you too.
-34 So don’t worry about tomorrow. Tomorrow will do its own worrying. Each day has enough trouble of its own.
+34 So don’t worry about tomorrow. Tomorrow will do its own worrying. The troubles of one day are enough for that day.
 ## Chapter 7
 ### Don’t be quick to judge
 1 [[Don’t judge others|This doesn’t mean that we should not tell right from wrong. It means not to act as if we know everything and label someone a bad person.]]. Then you won’t be judged.
@@ -224,17 +224,17 @@ BIBLE.push(String.raw`
 15 Watch out for false prophets. They come to you [[dressed like sheep|This means that they look gentle and holy on the outside. Jesus tells us to judge not by fine words or looks but by their fruit, which is the way they live.]], but inside they are hungry wolves.
 16 You will know them by the fruit they bear. Do people pick grapes from thornbushes, or figs from thistles?
 17 In the same way, every good tree bears good fruit, and a bad tree bears bad fruit.
-18 A good tree can’t bear bad fruit, and a bad tree can’t bear good fruit.
-19 Every tree that doesn’t bear good fruit is cut down and thrown into the fire.
+18 Bad fruit can’t grow on a good tree, and good fruit can’t grow on a bad tree.
+19 If a tree gives no good fruit, people cut it down and throw it into the fire.
 20 So you will know them by the fruit they bear.
-21 Not everyone who says to me, ‘[[Lord, Lord|This doesn’t mean that saying we believe is useless. It means that what we say must lead to what we do.]],’ will enter the kingdom of heaven. Only those who do what my Father in heaven wants will enter.
+21 Calling me ‘[[Lord, Lord|This doesn’t mean that saying we believe is useless. It means that what we say must lead to what we do.]]’ doesn’t mean that you will enter the kingdom of heaven. You must do what my Father in heaven wants.
 22 On that day many people will say to me, ‘Lord, Lord! Didn’t we prophesy in your name? Didn’t we drive out demons in your name and do many miracles in your name?’
 23 Then I will tell them plainly, ‘I never knew you. Get away from me, you who do wrong!’
 ### A house built on rock
-24 So everyone who hears these words of mine and acts on them is like a wise man who built his house on [[rock|A wide, hard, solid base. The rain and wind stand for the troubles we meet in life, or for the last judgment.]].
-25 The rain poured down, the floods came, and the winds blew and beat against the house. But it didn’t fall, because it was built on rock.
-26 Everyone who hears these words of mine and doesn’t act on them is like a foolish man who built his house on sand.
-27 The rain poured down, the floods came, and the winds blew and slammed against the house. It fell down, and it was completely ruined.”
+24 So if you hear what I have said and do it, you are like a wise man who built his house on [[rock|A wide, hard, solid base. The rain and wind stand for the troubles we meet in life, or for the last judgment.]].
+25 Heavy rain fell, water rushed in, and strong winds hit the house. But it stayed standing, because it was built on rock.
+26 But if you hear what I have said and don’t do it, you are like a foolish man who built his house on sand.
+27 Heavy rain fell, water rushed in, and strong winds hit the house. It came down with a terrible crash.”
 28 When Jesus finished saying this, the people were amazed at his teaching.
 29 He taught like someone who had authority of his own, not like their [[scribes|Experts who studied and taught God’s law. They usually explained things by quoting the teachers who came before them.]].
 ## Chapter 8
@@ -245,13 +245,13 @@ BIBLE.push(String.raw`
 4 Jesus told him, “Be careful not to tell anyone. Just go and show yourself to the [[priest|Priests offered the sacrifices in the Temple. They also checked whether leprosy was healed and declared that the person could live in the town again.]], and offer the gift that Moses commanded. That will prove to them that you are healed.”
 ### The faith of a centurion
 5 When Jesus entered Capernaum, a [[centurion|An army officer in charge of about a hundred soldiers. He was a Gentile, not a Jew.]] came and asked him for help.
-6 “Lord,” he said, “my servant is lying at home. He can’t move, and he is suffering terribly.”
+6 “Lord,” he said, “my servant is lying at home. He is paralyzed and in terrible pain.”
 7 Jesus said, “I will go and heal him.”
-8 The centurion answered, “Lord, [[I’m not worthy to have you come under my roof|Jews thought that going into a Gentile’s house made them unclean. He said this with that in mind. The prayer we say at Mass before Communion comes from these words.]]. Just say one word, and my servant will be healed.
+8 The centurion answered, “Lord, [[I don’t deserve to have you under my roof|Jews thought that going into a Gentile’s house made them unclean. He said this with that in mind. The prayer we say at Mass before Communion comes from these words.]]. Just say one word, and my servant will be healed.
 9 I also take orders from those above me, and I have soldiers under me. I tell one, ‘Go,’ and he goes. I tell another, ‘Come,’ and he comes. I tell my servant, ‘Do this,’ and he does it.”
 10 Jesus was amazed when he heard this. He said to those who were following him, “I tell you the truth: I haven’t found faith like this in anyone in Israel.
 11 I tell you, many people will come from the east and the west and [[sit down at the feast|The Bible pictures the joy of God’s kingdom as a great feast. This means that salvation is open to every nation.]] with Abraham, Isaac, and Jacob in the kingdom of heaven.
-12 But [[the heirs of the kingdom|The people of Israel, who received the promise first. This doesn’t mean that all Jews are rejected. It is a warning to those who feel safe because they have the promise but don’t believe, and it is meant for believers today too.]] will be thrown out into the darkness outside. There they will cry and grind their teeth.”
+12 But [[the people who were meant to receive the kingdom|The people of Israel, who received the promise first. This doesn’t mean that all Jews are rejected. It is a warning to those who feel safe because they have the promise but don’t believe, and it is meant for believers today too.]] will be thrown out into the darkness outside. There they will cry and grind their teeth.”
 13 Then Jesus said to the centurion, “Go home. It will be done for you just as you believed.” At that very hour the servant was healed.
 ### Jesus heals many sick people
 14 Jesus went to Peter’s house and saw Peter’s mother-in-law lying in bed with a fever.
@@ -261,7 +261,7 @@ BIBLE.push(String.raw`
 ### What it takes to follow Jesus
 18 When Jesus saw the crowd around him, he told his disciples to go over to the other side of the lake.
 19 Then a scribe came up and said, “Teacher, I will follow you wherever you go.”
-20 Jesus said to him, “Foxes have dens, and birds of the sky have nests. But the [[Son of Man|The name Jesus used for himself. It calls to mind the one in Daniel 7 who receives from God the power to rule.]] has nowhere to lay his head.”
+20 Jesus said to him, “Foxes have holes to live in, and wild birds have their nests. But the [[Son of Man|The name Jesus used for himself. It calls to mind the one in Daniel 7 who receives from God the power to rule.]] doesn’t even have a place to lie down and sleep.”
 21 Another of the disciples said, “Lord, let me first go home and bury my father.”
 22 But Jesus said, “Follow me, and [[let the dead bury their dead|This doesn’t mean that we should not care for our parents. Jesus taught that honoring parents is important. He is saying very strongly that following him can’t be put off until later.]].”
 ### Jesus calms the storm
@@ -279,9 +279,9 @@ BIBLE.push(String.raw`
 33 The men who took care of the pigs ran away to the town and told everyone what had happened, including the story of the men with demons.
 34 Then the whole town came out to meet Jesus. When they saw him, they begged him to [[leave their area|They felt the loss of the pigs and the fear of a strange power more than joy that two people had been saved.]].
 ## Chapter 9
-### Jesus heals a man who couldn’t move
+### Jesus heals a paralyzed man
 1 Jesus got into a boat, crossed the lake, and came to [[his own town|This means Capernaum.]].
-2 Some people brought him a man who couldn’t move, lying on a mat. When Jesus saw their faith, he said to the man, “Take heart, my child. Your sins are forgiven.”
+2 Some people brought him a paralyzed man lying on a mat. When Jesus saw their faith, he said to the man, “Take heart, my child. Your sins are forgiven.”
 3 Some of the scribes thought to themselves, “This man is [[insulting God|This sin is called blasphemy. It means making light of God or claiming to do what only God can do. A person could be put to death for it.]].”
 4 Jesus knew what they were thinking. “Why do you have evil thoughts in your hearts?” he said.
 5 “[[Which is easier|Saying “you are forgiven” looks easy, because no one can check it. So Jesus does a healing that people can see, to show that the forgiveness they can’t see is real too.]], to say, ‘Your sins are forgiven,’ or to say, ‘Get up and walk’?
@@ -316,7 +316,7 @@ BIBLE.push(String.raw`
 30 And they could see. Jesus warned them firmly, “Make sure that no one finds out about this.”
 31 But they went out and spread the news about him all over that area.
 32 As they were leaving, people brought to Jesus a man who couldn’t speak because of a demon.
-33 When the demon was driven out, the man began to talk. The crowds were amazed. “Nothing like this has ever been seen in Israel,” they said.
+33 When the demon was driven out, the man began to talk. The crowds were amazed. “We have never seen anything like this in Israel!” they said.
 34 But the Pharisees said, “He drives out demons by the power of the chief of demons.”
 ### A big harvest but few workers
 35 Jesus went around to all the towns and villages. He taught in the synagogues, preached the good news of the kingdom, and healed every kind of sickness and weakness.
@@ -341,15 +341,15 @@ BIBLE.push(String.raw`
 13 If the people in it are ready for peace, your peace will come to rest on them. If they are not, your peace will come back to you.
 14 If anyone won’t welcome you or listen to you, leave that house or town and [[shake the dust off your feet|A sign that meant “We have done our part, and now it is up to you.” Jews used to do this when they came back from the lands of other nations.]].
 15 I tell you the truth: on the day of judgment, things will be easier for the land of [[Sodom and Gomorrah|Cities in Genesis 19 that were destroyed by fire because of their great sins.]] than for that town.
-### Don’t be afraid of persecution
-16 Now I am sending you out like sheep among wolves. So be [[as wise as snakes and as innocent as doves|This means to be smart enough to notice danger, but also to keep a clean heart that doesn’t trick or hurt others.]].
+### Don’t be afraid when people hurt you
+16 Now I am sending you out, and you will be like sheep in the middle of a wolf pack. So be [[as wise as snakes and as innocent as doves|This means to be smart enough to notice danger, but also to keep a clean heart that doesn’t trick or hurt others.]].
 17 Watch out for people. They will hand you over to the courts and whip you in their synagogues.
 18 You will be dragged in front of governors and kings because of me, and you will be witnesses to them and to the other nations.
 19 When they hand you over, don’t worry about how to speak or what to say. You will be given the words when the time comes.
 20 It won’t be you speaking. It will be the Spirit of your Father speaking through you.
 21 Brothers will hand over their own brothers to be killed, and fathers will do the same to their children. Children will turn against their parents and have them put to death.
 22 Everyone will hate you because of my name. But whoever holds on to the end will be saved.
-23 When they persecute you in one town, escape to another. I tell you the truth: [[the Son of Man will come|People explain this in different ways. It may mean the resurrection of Jesus, the fall of Jerusalem in AD 70, or his return at the end of the world.]] before you have gone through all the towns of Israel.
+23 When people in one town treat you cruelly, escape to another town. I tell you the truth: [[the Son of Man will come|People explain this in different ways. It may mean the resurrection of Jesus, the fall of Jerusalem in AD 70, or his return at the end of the world.]] before you have gone through all the towns of Israel.
 24 A disciple is not above the teacher, and a servant is not above the master.
 25 It is enough for a disciple to become like the teacher, and for a servant to become like the master. If people have called the head of the house [[Beelzebul|A name for the chief of the demons. Jesus himself was insulted with this name.]], how much worse will they call those who live in his house!
 26 So don’t be afraid of them. Whatever is covered up will be uncovered, and whatever is hidden will be made known.
@@ -357,33 +357,33 @@ BIBLE.push(String.raw`
 28 Don’t be afraid of those who kill the body but can’t kill the soul. Instead, be afraid of the one who can destroy both soul and body in hell.
 29 Aren’t two sparrows sold for [[a small coin|A small Roman copper coin, worth about one-sixteenth of a day’s pay. God takes care even of something as cheap as a sparrow.]]? Yet not one of them falls to the ground without your Father’s permission.
 30 God has counted even the hairs on your head.
-31 So don’t be afraid. You are worth more than many sparrows.
+31 So there is no need to fear. You matter much more than a whole flock of sparrows.
 32 If you say in front of people that you know me, I will say in front of my Father in heaven that I know you.
 33 But if you say in front of people that you don’t know me, I will say in front of my Father in heaven that I don’t know you.
 ### Not peace but a sword
-34 Don’t think that I came to bring peace to the earth. I didn’t come to bring peace [[but a sword|This doesn’t mean starting a fight. It means that even people who are close may split over whether to follow Jesus. Jesus taught people not to use violence.]].
+34 Don’t think that I came to give peace to the world. What I came to give is [[a sword, not peace|This doesn’t mean starting a fight. It means that even people who are close may split over whether to follow Jesus. Jesus taught people not to use violence.]].
 35 I came to set a son against his father, a daughter against her mother, and a daughter-in-law against her mother-in-law.
 36 A person’s enemies will be the members of their own family.
-37 [[Anyone who loves father or mother more than me|This doesn’t mean that we should not love our parents. It means that when we put God first, we can love our family in the right way too.]] is not worthy of me. Anyone who loves son or daughter more than me is not worthy of me.
-38 Anyone who doesn’t take up [[their cross|In those days a cross was used to put people to death. This means not to run from the hardship and sacrifice that come with following Jesus. It doesn’t mean to go looking for pain.]] and follow me is not worthy of me.
-39 Whoever tries to hold on to their life will lose it, and whoever loses their life because of me will find it.
-40 Whoever welcomes you welcomes me, and whoever welcomes me welcomes the one who sent me.
+37 [[If you love your father or mother more than you love me|This doesn’t mean that we should not love our parents. It means that when we put God first, we can love our family in the right way too.]], you are not ready to be mine. And if you love your son or daughter more than you love me, you are not ready to be mine.
+38 If you don’t take up [[your cross|In those days a cross was used to put people to death. This means not to run from the hardship and sacrifice that come with following Jesus. It doesn’t mean to go looking for pain.]] and follow me, you are not ready to be mine.
+39 If you try to hold on to your life, you will lose it. But if you lose your life because of me, you will find it.
+40 When people welcome you, they are welcoming me. And when they welcome me, they are welcoming the one who sent me.
 41 Whoever welcomes a prophet for being a prophet will receive a prophet’s reward. Whoever welcomes a good person for being good will receive a good person’s reward.
-42 I tell you the truth: whoever gives even a cup of cold water to one of these [[little ones|Here it means the disciples of Jesus, who don’t look important.]] because he is my disciple won’t lose the reward.”
+42 I tell you the truth: whoever gives even a cup of cold water to one of these [[little ones|Here it means the disciples of Jesus, who don’t look important.]] because that person is my disciple will surely be rewarded.”
 ## Chapter 11
 ### A question from John the Baptist
 1 After Jesus finished giving these orders to his twelve disciples, he left there to teach and preach in the towns.
 2 John was in prison when he heard what [[the Christ|This is a title, not a name. It means “the anointed one,” and in Hebrew it is “Messiah.” It is the king and savior sent by God.]] had been doing. He sent his disciples
 3 to ask him, “[[Are you the one who is to come|John had preached that the Messiah would judge people with ax and fire. But Jesus was caring for the sick and for sinners. So John probably asked in order to be sure.]], or should we wait for someone else?”
 4 Jesus answered, “Go and tell John what you hear and see:
-5 [[the blind can see and the lame can walk|Isaiah said that these things would happen on the day of salvation. Instead of saying “Yes, I am the one,” Jesus lets them look at what he has done and decide.]], those with leprosy are made clean and the deaf can hear, the dead are raised and the poor hear the good news.
+5 [[People who were blind can see, and people who couldn’t walk are walking|Isaiah said that these things would happen on the day of salvation. Instead of saying “Yes, I am the one,” Jesus lets them look at what he has done and decide.]]. Those with leprosy are made clean, and the deaf can hear. The dead are raised, and the poor hear the good news.
 6 Happy is the person who is not put off by me.”
-7 As they were leaving, Jesus began to talk to the crowds about John. “What did you go out to the desert to see? [[A reed shaking in the wind|A picture of someone with no backbone who is blown this way and that. John was a strong man who spoke up even in front of a king.]]?
+7 As they were leaving, Jesus began to talk to the crowds about John. “What did you go out to the desert to see? [[A reed shaking in the wind|A picture of someone with no mind of their own who just follows whoever pushes them. John was a strong man who spoke up even in front of a king.]]?
 8 What did you go out to see, then? Someone in fine clothes? People who wear fine clothes are in royal palaces.
 9 Then why did you go out? To see a prophet? Yes, and I tell you, he is more than a prophet.
 10 He is the one Scripture is talking about: ‘Look, I am sending my messenger ahead of you. He will get your road ready for you.’
 11 I tell you the truth: no one ever born has been greater than John the Baptist. Yet [[even the least person in the kingdom of heaven|This doesn’t make John smaller. John stood at the end of the time of promise. It means that the grace of living in the kingdom that began with Jesus is that great.]] is greater than he is.
-12 From the time of John the Baptist until now, [[the kingdom of heaven has been suffering violence|This is a hard verse, and scholars explain it in different ways. It may mean that those who preach the kingdom are persecuted, or that people who try with all their strength take hold of it.]], and violent people are trying to seize it.
+12 From the time of John the Baptist until now, [[the kingdom of heaven has been suffering violence|This is a hard verse, and scholars explain it in different ways. It may mean that those who preach the kingdom are attacked, or that people who try with all their strength take hold of it.]], and violent people are trying to seize it.
 13 All the prophets and the law spoke about what was to come, until John.
 14 And if you are willing to accept it, John is [[the Elijah who was to come|The book of Malachi ends with a prophecy that God will send Elijah before the day of the Lord. This doesn’t mean that Elijah was born again. It means that John was given Elijah’s work.]].
 15 If you have ears, listen!
@@ -402,8 +402,8 @@ BIBLE.push(String.raw`
 26 Yes, Father, this is what you in your goodness wanted.
 27 My Father has handed everything over to me. No one knows the Son except the Father. And no one knows the Father except the Son and those to whom the Son chooses to show him.
 28 Come to me, all of you who are tired and carrying heavy loads, and I will give you rest.
-29 Put on my [[yoke|A wooden frame placed on the necks of oxen so they can pull a cart or plow. Sometimes two animals wore it side by side. Here it means living by the teaching of Jesus.]] and learn from me, because I am gentle and humble in heart. Then your souls will find rest.
-30 My yoke is easy, and my load is light.”
+29 Put on my [[yoke|A wooden frame placed on the necks of oxen so they can pull a cart or plow. Sometimes two animals wore it side by side. Here it means living by the teaching of Jesus.]] and learn from me, because I am gentle and not proud. Then your souls will find rest.
+30 My yoke is comfortable, and the load I give you is light.”
 ## Chapter 12
 ### Lord of the Sabbath
 1 Around that time Jesus was walking through some wheat fields on the [[Sabbath|The seventh day of the week. Jews stopped all work and rested on this day, remembering that God rested after making the world.]]. His disciples were hungry, so they began to pick heads of grain and eat them.
@@ -416,7 +416,7 @@ BIBLE.push(String.raw`
 8 The Son of Man is Lord of the Sabbath.”
 ### Jesus heals a hand on the Sabbath
 9 Jesus left there and went into their synagogue.
-10 There was a man there with a withered hand. Some people wanted a reason to accuse Jesus, so they asked him, “Is it allowed to heal on the Sabbath?”
+10 There was a man there with a shriveled hand. Some people wanted a reason to accuse Jesus, so they asked him, “Is it allowed to heal on the Sabbath?”
 11 He said to them, “Suppose one of you has a sheep and it falls into a pit on the Sabbath. Won’t you grab it and pull it out?
 12 A person is worth so much more than a sheep! So it is allowed to do good on the Sabbath.”
 13 Then he said to the man, “Stretch out your hand.” He stretched it out, and it became as healthy as the other one.
@@ -427,7 +427,7 @@ BIBLE.push(String.raw`
 17 This happened so that the words of the prophet Isaiah would come true:
 18 “[[Here is my servant, the one I have chosen|This is the song of the Servant of the Lord in Isaiah 42. He doesn’t shout or push people down by force. He cares for the weak and brings justice. Matthew tells us that Jesus is this Servant.]]. I love him, and my heart delights in him. I will put my Spirit on him, and he will announce justice to the nations.
 19 He won’t argue or shout. No one will hear his voice in the streets.
-20 He won’t break a [[bent reed|The reed and the wick are things people would throw away as useless. They stand for people who are tired and hurt. Jesus doesn’t throw such people away.]] or put out a smoking wick, until he leads justice to victory.
+20 He won’t break a [[bent reed|The reed and the wick are things people would throw away as useless. They stand for people who are tired and hurt. Jesus doesn’t throw such people away.]] or put out the smoking wick of a lamp, until he leads justice to victory.
 21 The nations will put their hope in his name.”
 ### Jesus and Beelzebul
 22 Then people brought Jesus a man who was blind and couldn’t speak because of a demon. Jesus healed him, and the man could both speak and see.
@@ -438,7 +438,7 @@ BIBLE.push(String.raw`
 27 If I drive out demons by the power of Beelzebul, by whose power do [[your own people|In those days there were also other Jews who drove out demons by prayer.]] drive them out? They themselves will be your judges.
 28 But if I drive out demons by the Spirit of God, then the kingdom of God has already come to you.
 29 How can anyone go into a strong man’s house and take his things without first [[tying up the strong man|The strong man is Satan, and the stronger one who ties him up is Jesus. Jesus drives out demons not because he is on Satan’s side but because he has beaten Satan.]]? Only then can the house be robbed.
-30 Whoever is not with me is against me, and whoever doesn’t gather with me scatters.
+30 If you are not on my side, you are against me. If you don’t help me gather, you are scattering.
 31 So I tell you, people can be forgiven for every sin and every insult against God. But [[insulting the Holy Spirit|This means clearly seeing the good that God does, still insisting that it is evil, and refusing forgiveness itself to the very end. It is not that God won’t forgive. It is that the person won’t accept forgiveness.]] won’t be forgiven.
 32 Anyone who speaks against the Son of Man can be forgiven. But anyone who speaks against the Holy Spirit won’t be forgiven, either in this world or in the world to come.
 33 If a tree is good, its fruit will be good. If a tree is bad, its fruit will be bad. You can tell what a tree is like by its fruit.
@@ -450,8 +450,8 @@ BIBLE.push(String.raw`
 38 Then some of the scribes and Pharisees said to Jesus, “Teacher, we want to see a [[sign|Proof that someone was sent by God. They had already seen many things he did, but they kept asking for more proof without wanting to believe.]] from you.”
 39 He answered, “The evil and unfaithful people of this time ask for a sign! But the only sign they will be given is the sign of [[the prophet Jonah|A prophet who ran away from God’s command and spent three days in the belly of a big fish. Later he went to the Gentile city of Nineveh and told the people to repent, and they did.]].
 40 Jonah was in the belly of the big fish for three days and three nights. In the same way, the Son of Man will be in the heart of the earth for [[three days and three nights|Jews counted even part of a day as a whole day. Jesus was buried on Friday and rose on Sunday, so this counts as three days.]].
-41 At the judgment the people of Nineveh will stand up with the people of this time and show that they are guilty, because Nineveh repented when Jonah preached. But look, someone greater than Jonah is here.
-42 At the judgment the [[queen of the South|The queen of Sheba in 1 Kings 10. She heard how wise Solomon was and made a long journey to see him.]] will stand up with the people of this time and show that they are guilty, because she came from the ends of the earth to hear Solomon’s wisdom. But look, someone greater than Solomon is here.
+41 At the judgment the people of Nineveh will stand up next to the people of this time and prove them guilty. Nineveh repented when Jonah preached. But look, someone greater than Jonah is here.
+42 At the judgment the [[queen of the South|The queen of Sheba in 1 Kings 10. She heard how wise Solomon was and made a long journey to see him.]] will stand up next to the people of this time and prove them guilty. She came from the ends of the earth to hear Solomon’s wisdom. But look, someone greater than Solomon is here.
 ### The unclean spirit that comes back
 43 When an unclean spirit goes out of a person, it wanders through dry places looking for somewhere to rest. If it doesn’t find any,
 44 it says, ‘I will go back to the house I left.’ When it gets there, it finds the house [[empty|If we only drive out what is bad and leave our heart empty, something worse can move in. It means that we need to fill that place with God.]], swept clean, and put in order.
@@ -486,12 +486,12 @@ BIBLE.push(String.raw`
 18 So listen to what the parable of the sower means.
 19 When someone hears the word about the kingdom and doesn’t understand it, the evil one comes and snatches away what was planted in that person’s heart. This is the seed on the path.
 20 The seed on rocky ground is someone who hears the word and accepts it right away with joy.
-21 But this person has no roots and doesn’t last long. When trouble or persecution comes because of the word, this person quickly falls.
+21 But this person has no roots and doesn’t last long. When trouble comes, or people are cruel because of the word, this person quickly gives up.
 22 The seed among thorns is someone who hears the word, but the worries of this world and the pull of money choke it, and it bears no fruit.
 23 The seed on good soil is someone who hears the word and understands it. Such people bear fruit, some a hundred times, some sixty, and some thirty.”
 ### The wheat and the weeds
 24 Jesus told them another parable. “The kingdom of heaven is like a man who planted good seed in his field.
-25 While everyone was asleep, his enemy came, scattered [[weeds|This was a poisonous weed that looks very much like wheat. It is hard to tell them apart before the heads appear. Their roots also get tangled together, so the weeds are hard to pull out.]] among the wheat, and went away.
+25 While everyone was asleep, his enemy came, planted [[weeds|This was a poisonous weed that looks very much like wheat. It is hard to tell them apart before the heads appear. Their roots also get tangled together, so the weeds are hard to pull out.]] among the wheat, and went away.
 26 When the plants grew and the grain appeared, the weeds showed up too.
 27 The servants went to the owner and said, ‘Sir, didn’t you plant good seed in your field? Where did the weeds come from?’
 28 ‘An enemy did this,’ he said. The servants asked, ‘Do you want us to go and pull them out?’
@@ -510,7 +510,7 @@ BIBLE.push(String.raw`
 39 The enemy who planted the weeds is the devil. The harvest is the end of the world, and the workers are angels.
 40 Just as the weeds are gathered and burned in the fire, so it will be at the end of the world.
 41 The Son of Man will send his angels. They will gather out of his kingdom everyone who leads others into sin and everyone who does evil,
-42 and they will throw them into the blazing furnace. There they will cry and grind their teeth.
+42 and they will throw them into a pit of fire. There they will cry and grind their teeth.
 43 Then those who did what is right will shine like the sun in their Father’s kingdom. If you have ears, listen!
 ### The treasure, the pearl, and the net
 44 The kingdom of heaven is like [[treasure hidden in a field|There were no banks in those days, so people often buried valuable things in the ground. God’s kingdom is so precious and brings such joy that it is worth giving up everything for it.]]. Someone finds it, hides it again, and happily goes and sells everything he has to buy that field.
@@ -519,7 +519,7 @@ BIBLE.push(String.raw`
 47 The kingdom of heaven is also like a net that was thrown into the sea and caught all kinds of fish.
 48 When it was full, they pulled it onto the shore. Then they sat down, put the good fish into baskets, and threw the bad ones away.
 49 That is how it will be at the end of the world. The angels will go out and separate the evil people from the good
-50 and throw them into the blazing furnace. There they will cry and grind their teeth.
+50 and throw them into a pit of fire. There they will cry and grind their teeth.
 51 Do you understand all this?” “Yes!” they answered.
 52 He said to them, “So every scribe who has become a disciple of the kingdom of heaven is like the owner of a house who [[brings out both new things and old things|This means treasuring the teaching of the Old Testament and also handing on the new teaching of Jesus. It may also be a picture of Matthew himself.]] from his storeroom.”
 ### Jesus is rejected in his hometown
@@ -579,7 +579,7 @@ BIBLE.push(String.raw`
 5 But you say that a person can tell father or mother, ‘What I should have given you is now [[a gift to God|People said that property declared this way didn’t have to be used for one’s parents. God was being used as an excuse to avoid taking care of them.]].’
 6 Then, you say, that person doesn’t have to honor his father. So you have made God’s word useless for the sake of your tradition.
 7 You hypocrites! Isaiah was right when he prophesied about you:
-8 ‘These people honor me with their lips, but their hearts are far away from me.
+8 ‘These people honor me with what they say, but in their hearts they are far away from me.
 9 Their worship of me is empty. They teach human rules as if they were the teachings of God.’”
 10 Jesus called the people to him and said, “Listen and understand.
 11 What goes into your mouth doesn’t make you unclean. What comes out of your mouth is what makes you unclean.”
@@ -587,10 +587,10 @@ BIBLE.push(String.raw`
 13 He answered, “Every plant that my Father in heaven didn’t plant will be pulled up by the roots.
 14 Leave them alone. They are [[blind guides of the blind|A picture of leaders who teach others but can’t see what matters themselves. It is not meant to blame people who have lost their sight.]]. If one blind person leads another, both will fall into a pit.”
 15 Peter said, “Explain this parable to us.”
-16 “Do you still not understand either?” Jesus said.
+16 “Don’t even you understand yet?” Jesus said.
 17 “Don’t you see that whatever goes into the mouth goes into the stomach and then out into the toilet?
 18 But what comes out of the mouth comes from the heart. That is what makes a person unclean.
-19 Out of the heart come evil thoughts, murder, adultery, sexual sin, stealing, lies, and hurtful talk about others.
+19 Out of the heart come evil thoughts, murder, adultery, sexual sin, stealing, telling lies in court, and hurtful talk about others.
 20 These are the things that make a person unclean. Eating with unwashed hands doesn’t make a person unclean.”
 ### The faith of a Canaanite mother
 21 Jesus left there and went to the area of Tyre and Sidon.
@@ -604,7 +604,7 @@ BIBLE.push(String.raw`
 ### Jesus heals many people
 29 Jesus left there and walked along the Sea of Galilee. Then he went up a mountain and sat down.
 30 Large crowds came to him, bringing people who couldn’t walk, people who couldn’t see, people with disabilities, people who couldn’t speak, and many others. They laid them at his feet, and he healed them.
-31 Those who couldn’t speak were talking, those with disabilities were made well, the lame were walking, and the blind could see. The people were amazed when they saw this, and they [[praised the God of Israel|Many think this means that Gentiles came to know the God of Israel and praised him.]].
+31 Those who couldn’t speak were talking, those with disabilities were made well, people who couldn’t walk were walking, and the blind could see. The people were amazed when they saw this, and they [[praised the God of Israel|Many think this means that Gentiles came to know the God of Israel and praised him.]].
 ### Jesus feeds four thousand
 32 Jesus called his disciples and said, “I feel sorry for these people. They have been with me for three days now, and they have nothing to eat. I don’t want to send them away hungry. They might faint on the way.”
 33 The disciples said, “Where could we get enough bread out here to feed such a crowd?”
@@ -618,7 +618,7 @@ BIBLE.push(String.raw`
 ### People who ask for a sign
 1 The Pharisees and [[Sadducees|A group made up mostly of the rich priestly families who ran the Temple. They held only to the five books of Moses and didn’t believe in resurrection or angels. They disagreed with the Pharisees about many things.]] came to test Jesus. They asked him to show them a [[sign|Proof that someone was sent by God.]] from heaven.
 2 He answered, “In the evening, when the sky is red, you say, ‘The weather will be good.’
-3 In the morning, when the sky is red and cloudy, you say, ‘It will be stormy today.’ [[You know how to read the sky|They could read the weather well, but they missed a much more important signal: with Jesus, God’s kingdom had come.]]. Can you not read the signs of the times?
+3 In the morning, when the sky is red and cloudy, you say, ‘It will be stormy today.’ [[You know how to read the sky|They could read the weather well, but they missed a much more important signal: with Jesus, God’s kingdom had come.]]. So why can’t you read the signs of your own time?
 4 The evil and unfaithful people of this time ask for a sign! But the only sign they will be given is [[the sign of Jonah|Jonah was inside the fish for three days and then came out. In the same way, Jesus would die and rise on the third day.]].” Then he left them and went away.
 ### The yeast of the Pharisees and Sadducees
 5 When the disciples crossed to the other side of the lake, they had forgotten to bring bread.
@@ -640,20 +640,20 @@ BIBLE.push(String.raw`
 20 Then he strictly ordered his disciples not to tell anyone that he was the Christ.
 ### Jesus speaks of his death and resurrection for the first time
 21 From then on Jesus began to tell his disciples plainly that he had to go to Jerusalem. There he would suffer many things from the elders, the chief priests, and the scribes. He would be killed, and on the third day he would be raised.
-22 Peter took him aside and tried to stop him. “God forbid, Lord!” he said. “This will never happen to you!”
-23 Jesus turned and said to Peter, “[[Get behind me, Satan|This doesn’t mean that Peter was a demon. The idea of becoming king without suffering was the same temptation that Satan had offered in the desert. It also means “Don’t block my way. Go behind me and follow.”]]! You are a stumbling block to me. You are thinking not about what God wants but about what people want.”
+22 Peter took him aside and tried to stop him. “Oh no, Lord!” he said. “Nothing like that will ever happen to you.”
+23 Jesus turned and said to Peter, “[[Get behind me, Satan|This doesn’t mean that Peter was a demon. The idea of becoming king without suffering was the same temptation that Satan had offered in the desert. It also means “Don’t block my way. Go behind me and follow.”]]! You are like a stone that makes me trip. You are thinking not about what God wants but about what people want.”
 ### Following Jesus with a cross
-24 Then Jesus said to his disciples, “If you want to come after me, you must give up yourself, take up [[your cross|In those days a cross was used to put people to death. This means not to run from the hardship and sacrifice that come with following Jesus. It doesn’t mean to go looking for pain.]], and follow me.
-25 Whoever tries to save their life will lose it, and whoever loses their life because of me will find it.
+24 Then Jesus said to his disciples, “If you want to come with me, you must say no to yourself, take up [[your cross|In those days a cross was used to put people to death. This means not to run from the hardship and sacrifice that come with following Jesus. It doesn’t mean to go looking for pain.]], and follow me.
+25 If you try to save your life, you will lose it. But if you lose your life because of me, you will find it.
 26 What good is it to gain the whole world but lose your own life? What could you give in exchange for your life?
 27 The Son of Man will come with his angels in his Father’s glory. Then he will pay back each person for what they have done.
 28 I tell you the truth: some who are standing here will see the Son of Man coming in his kingdom [[before they die|This probably points to the Transfiguration, which comes right after this, or to the resurrection of Jesus and the beginning of the Church.]].”
 ## Chapter 17
 ### Jesus shines with glory
-1 Six days later Jesus took Peter, James, and James’s brother John, and led them up a high mountain by themselves.
+1 Six days later Jesus took Peter, James, and James’s brother John, and led them up a high mountain, just the four of them.
 2 There, in front of them, [[his appearance changed|The glory that Jesus has as God showed for a moment. He probably did this to give his disciples strength before the suffering that was coming soon. The Church celebrates this event, the Transfiguration, on August 6.]]. His face shone like the sun, and his clothes became as white as light.
 3 Then [[Moses and Elijah|Moses stands for the Law, and Elijah stands for the Prophets. This shows that the whole Old Testament points to Jesus.]] appeared to them, talking with Jesus.
-4 Peter said to Jesus, “Lord, it is good that we are here. If you want, I will put up three [[tents|Simple shelters made of branches. People built them at the Feast of Booths to remember life in the desert. Peter wanted to stay in this glorious moment.]], one for you, one for Moses, and one for Elijah.”
+4 Peter said to Jesus, “Lord, I’m so glad we are here! If you want, I will put up three [[tents|Simple shelters made of branches. People built them at the Feast of Booths to remember life in the desert. Peter wanted to stay in this glorious moment.]], one for you, one for Moses, and one for Elijah.”
 5 While he was still speaking, a bright [[cloud|In the Bible, a cloud is a sign that God is there.]] covered them. A voice came from the cloud: “This is my Son, whom I love. I am very pleased with him. Listen to him.”
 6 When the disciples heard this, they fell face down on the ground, terrified.
 7 But Jesus came and touched them. “Get up,” he said. “Don’t be afraid.”
@@ -670,20 +670,20 @@ BIBLE.push(String.raw`
 17 Jesus answered, “You people have no faith, and your thinking is twisted! How long must I be with you? How long must I put up with you? Bring the boy here to me.”
 18 Jesus spoke sharply to the demon, and it came out of the boy. He was healed at that very hour.
 19 Then the disciples came to Jesus alone and asked, “Why couldn’t we drive it out?”
-20 He said to them, “Because you have so little faith. I tell you the truth: if you have [[faith the size of a mustard seed|Even very small faith is enough if it is real. This is not about magic that moves mountains. It means that what looks impossible is possible for God.]], you can say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”
+20 He said to them, “Because your faith is weak. I tell you the truth: if you have [[faith the size of a mustard seed|Even very small faith is enough if it is real. This is not about magic that moves mountains. It means that what looks impossible is possible for God.]], you can say to this mountain, ‘Move from here to there,’ and it will move. There will be nothing you can’t do.”
 ### Jesus speaks of his death and resurrection a second time
 22 As they were [[gathering in Galilee|Why there is no verse 21: it is not in the oldest copies. It said that this kind of demon can be driven out only by prayer and fasting, much like Mark 9:29. It was probably added later.]], Jesus said to them, “The Son of Man is going to be handed over to people.
 23 They will kill him, but on the third day he will be raised.” And the disciples were very sad.
 ### Jesus pays the Temple tax
 24 When they came to Capernaum, the people who collected the [[Temple tax|Money that Jewish men paid every year to support the Temple. It was about two days’ pay.]] came to Peter and asked, “Doesn’t your teacher pay the Temple tax?”
-25 “Yes, he does,” Peter said. When he went into the house, Jesus spoke first. “What do you think, Simon? From whom do the kings of this world collect taxes? From their own children or from others?”
-26 “From others,” Peter said. “Then [[the children don’t have to pay|The Temple is God’s house. Jesus is the Son of God, so he had no reason to pay. He paid anyway, so that others wouldn’t misunderstand and be offended.]],” Jesus told him.
+25 “Yes, he does,” Peter said. When he went into the house, Jesus spoke first. “What do you think, Simon? Who pays taxes to the kings of this world? Their own children or other people?”
+26 “Other people,” Peter said. “Then [[the children don’t have to pay|The Temple is God’s house. Jesus is the Son of God, so he had no reason to pay. He paid anyway, so that others wouldn’t misunderstand and be offended.]],” Jesus told him.
 27 “But we don’t want to offend them. So go to the lake and throw in a hook. Take the first fish that comes up and open its mouth. You will find [[a silver coin|The Greek calls it a “stater.” It was exactly enough to pay the Temple tax for two people.]]. Take it and give it to them for me and for you.”
 ## Chapter 18
 ### The greatest in the kingdom of heaven
 1 At that time the disciples came to Jesus and asked, “Who is the greatest in the kingdom of heaven?”
 2 Jesus called a child over, had the child stand in the middle of them,
-3 and said, “I tell you the truth: unless you change and become [[like children|Children had no power or position in those days. This doesn’t mean to act childish. It means to depend on God without putting yourself first.]], you will never enter the kingdom of heaven.
+3 and said, “I tell you the truth: you must change and become [[like children|Children had no power or position in those days. This doesn’t mean to act childish. It means to depend on God without putting yourself first.]]. If you don’t, you will never enter the kingdom of heaven.
 4 So whoever becomes humble like this child is the greatest in the kingdom of heaven.
 5 Whoever welcomes a child like this in my name welcomes me.
 ### Cut off what leads you to sin
@@ -702,34 +702,34 @@ BIBLE.push(String.raw`
 17 If he won’t listen to them, tell the church. And if he won’t listen even to the church, treat him [[as you would a Gentile or a tax collector|This means to see him as someone outside the community. It doesn’t mean to hate him. Jesus went looking for people like that and called them too.]].
 18 I tell you the truth: whatever you [[bind|“Bind” and “loose” were words for forbidding and allowing. Jesus said this to Peter before, and here he says it to the disciples. From this the Church believes that bishops and priests carry on the work of forgiving sins.]] on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.
 19 Again, I tell you the truth: if two of you on earth agree about anything you ask for, my Father in heaven will do it for you.
-20 Where two or three people come together in my name, I am there with them.”
+20 Even if only two or three people meet in my name, I am right there with them.”
 ### The servant who wouldn’t forgive
 21 Then Peter came and asked Jesus, “Lord, if my brother keeps doing wrong to me, how many times must I forgive him? As many as seven times?”
 22 Jesus answered, “I tell you, not seven times but [[seventy-seven times|This means to forgive without end and without counting. Forgiving doesn’t mean saying that wrong is not wrong. It means letting go of hatred. You can forgive someone dangerous and still stay away from them.]].
-23 So the kingdom of heaven is like a king who wanted to settle accounts with his servants.
-24 When he began, a man was brought in who owed him [[ten thousand talents|One talent was 6,000 denarii, about what a worker earned in nearly twenty years. Ten thousand talents couldn’t be paid back even in thousands of lifetimes.]].
+23 So the kingdom of heaven is like a king who wanted his servants to pay back what they owed him.
+24 When he began to go over the debts, a man was brought in who owed him [[ten thousand talents|One talent was 6,000 denarii, about what a worker earned in nearly twenty years. Ten thousand talents couldn’t be paid back even in thousands of lifetimes.]].
 25 The man had no way to pay. So the master ordered that he, his wife, his children, and everything he had be [[sold to pay the debt|Long ago, people who couldn’t pay their debts were sometimes sold as slaves. The story shows a custom of that time. It doesn’t mean that God approves of it.]].
-26 The servant fell to his knees and begged, ‘Be patient with me, and I will pay back everything.’
+26 The servant fell to his knees and begged, ‘Please give me a little time! I will pay it all back.’
 27 The master felt sorry for him, let him go, and canceled the debt.
 28 But when that servant went out, he met another servant who owed him [[a hundred denarii|One denarius was a day’s pay, so this could be paid back with about three months of work. It was one six-hundred-thousandth of the debt he had just been forgiven.]]. He grabbed him by the throat and said, ‘Pay back what you owe me!’
-29 The other man fell down and begged, ‘Be patient with me, and I will pay you back.’
+29 The other man fell down and begged, ‘Please give me a little time! I will pay you back.’
 30 But he refused. He had the man put in prison until he could pay the debt.
 31 When the other servants saw this, they were very upset. They went and told their master everything.
-32 Then the master called the man in and said, ‘You wicked servant! I canceled your whole debt because you begged me to.
-33 Shouldn’t you have had mercy on the other servant, just as I had mercy on you?’
-34 The master was angry, and he handed him over to the torturers until he paid back everything he owed.
+32 Then the master called the man in and said, ‘You evil servant! You begged me, so I wiped out everything you owed.
+33 I felt sorry for you. Shouldn’t you have felt sorry for the other servant in the same way?’
+34 The master was angry, and he handed the man over to be tortured until he paid back everything he owed.
 35 That is what my Father in heaven will do to you too, unless each of you [[forgives your brother from your heart|This is the point of the parable. People who have received God’s great forgiveness must forgive others. The Our Father says the same thing.]].”
 ## Chapter 19
 ### Marriage and divorce
 1 When Jesus finished saying these things, he left Galilee and went to the part of Judea across the Jordan.
 2 Large crowds followed him, and he healed them there.
 3 Some Pharisees came to test him. “May a man divorce his wife [[for any reason at all|Teachers of that time argued about this. Some said it was allowed only if the wife had done something very wrong. Others said that even a small reason was enough.]]?” they asked.
-4 He answered, “Haven’t you read that in the beginning the Creator made them male and female?
-5 He said, ‘That is why a man leaves his father and mother and is joined to his wife, and the two become one body.’
+4 He answered, “Haven’t you read this? From the very beginning, the one who created people made them man and woman.
+5 And he said, ‘That is why a man leaves his father and mother and is joined to his wife, and the two become one body.’
 6 So they are no longer two but one body. [[No one must separate|This is why the Catholic Church teaches that a marriage can’t be ended whenever people want. These words also protected wives, who could be sent away so easily.]] what God has joined together.”
 7 They asked him, “Then why did Moses command that a man give his wife [[divorce papers|A document proving that the wife was free. In those days only the husband could decide on a divorce. Without this paper a woman couldn’t marry again and make a new life.]] and send her away?”
-8 He said, “Moses allowed you to divorce your wives because your hearts were hard. But it wasn’t like this in the beginning.
-9 I tell you, any man who divorces his wife, [[except when the union is against the law|Scholars don’t agree on which cases this means. The Catholic Church doesn’t read it as permission to end a valid marriage and marry someone else.]], and marries another woman commits adultery.”
+8 He said, “Your hearts were hard. That is why Moses let you send your wives away. But it wasn’t like that at the start.
+9 I tell you, any man who divorces his wife, [[except in a case of sexual sin|Scholars don’t agree on which cases this means. The Catholic Church doesn’t read it as permission to end a valid marriage and marry someone else.]], and marries another woman commits adultery.”
 10 The disciples said, “If that is how it is between a husband and wife, it is better not to marry.”
 11 Jesus said, “Not everyone can accept this teaching. Only those to whom it is given can.
 12 Some people are [[eunuchs|Men who can’t father children. Here the word is a picture that includes people who live without marrying.]] from birth. Some were made that way by others. And some have chosen to live that way [[for the sake of the kingdom of heaven|This means choosing not to marry in order to serve God and others. The single life of priests, sisters, and brothers has its roots in these words. It doesn’t mean harming one’s body.]]. Whoever can accept this should accept it.”
@@ -750,7 +750,7 @@ BIBLE.push(String.raw`
 24 I will say it again: it is easier for [[a camel to go through the eye of a needle|An exaggeration that compares the biggest animal in the area with the smallest opening. It means that it is impossible by human power.]] than for a rich person to enter the kingdom of God.”
 25 The disciples were shocked when they heard this. “Then who can be saved?” they said.
 26 Jesus looked at them and said, “For people it is impossible, but for God everything is possible.”
-27 Then Peter said, “Look, we have left everything to follow you. What will there be for us?”
+27 Then Peter said, “Look, we have left everything to follow you. What will we get?”
 28 Jesus said to them, “I tell you the truth: when [[everything is made new|This means the end of time, when God will make the whole world new.]] and the Son of Man sits on his glorious throne, you who have followed me will also sit on twelve thrones and judge the twelve tribes of Israel.
 29 And everyone who has left houses, or brothers or sisters, or father or mother, or children or fields because of my name will [[receive a hundred times as much|This means that believers become a family to each other and share their homes and their love. It is not a promise that they will get rich.]], and will also receive eternal life.
 30 But many who are first will be last, and many who are last will be first.”
@@ -768,10 +768,10 @@ BIBLE.push(String.raw`
 10 When those who came first stepped up, they expected to get more. But each of them also received one denarius.
 11 They took it and began to grumble at the owner.
 12 ‘Those last ones worked only one hour,’ they said, ‘and you have treated them the same as us. We worked hard all day in the burning heat!’
-13 He said to one of them, ‘My friend, I’m not cheating you. Didn’t you agree with me on one denarius?
+13 He said to one of them, ‘Friend, I have done nothing wrong to you. We agreed on one denarius, didn’t we?
 14 Take what is yours and go home. I want to give this last one the same as you.
-15 Am I not free to do what I want with what is mine? Or [[are you jealous because I am generous|God’s grace is not pay for work we have done. It is a gift. God loves those who come to him late just as much. This doesn’t mean that it is all right to pay workers unfairly.]]?’
-16 So the last will be first, and the first will be last.”
+15 It is my money. Can’t I use it the way I want? Or [[are you jealous because I am kind to others|God’s grace is not pay for work we have done. It is a gift. God loves those who come to him late just as much. This doesn’t mean that it is all right to pay workers unfairly.]]?’
+16 In this way, those who are last will become first, and those who are first will become last.”
 ### Jesus speaks of his death and resurrection a third time
 17 As Jesus was going up to Jerusalem, he took the twelve disciples aside by themselves. On the way he told them,
 18 “Now we are going up to Jerusalem. There the Son of Man will be handed over to the chief priests and the scribes. They will sentence him to death
@@ -782,10 +782,10 @@ BIBLE.push(String.raw`
 22 Jesus answered, “You don’t know what you are asking. Can you drink from the [[cup|In the Bible, a cup stands for what a person must go through, especially suffering. James later became the first of the apostles to die for his faith.]] I am about to drink?” “We can,” they said.
 23 He said to them, “You will drink from my cup. But sitting on my right and on my left is not mine to give. Those places are for the ones my Father has chosen.”
 24 When the other ten heard about this, they were angry with the two brothers.
-25 But Jesus called them together and said, “You know that the rulers of the nations stand over their people and push them down, and their great ones throw their power around.
+25 But Jesus called them together and said, “You know that the rulers of other nations push their people around, and their important men show off their power.
 26 It must not be like that with you. Whoever wants to be great among you must serve the others.
 27 Whoever wants to be first among you must be your [[slave|In those days slaves were used like property. Jesus is not praising this. He turns the order of the world upside down and tells the highest to serve in the lowest place.]].
-28 That is what the Son of Man did. He didn’t come to be served but to serve, and to give his life as a [[ransom|Money paid to set a slave or prisoner free. It means that Jesus gives his own life to free people from sin.]] for many.”
+28 That is what the Son of Man did. He didn’t come to be served. He came to serve, and to give his life as a [[ransom|Money paid to set a slave or prisoner free. It means that Jesus gives his own life to free people from sin.]] for many.”
 ### Jesus heals two blind men
 29 As they were leaving Jericho, a large crowd followed Jesus.
 30 Two blind men were sitting by the road. When they heard that Jesus was passing by, they shouted, “Lord, [[Son of David|People believed that the Savior Israel was waiting for would come from the family of King David. These men who couldn’t see recognized Jesus as the Messiah. The Gospel of Mark mentions only one man, Bartimaeus.]], have mercy on us!”
@@ -799,7 +799,7 @@ BIBLE.push(String.raw`
 2 and told them, “Go into the village in front of you. Right away you will find a donkey tied there with her colt beside her. Untie them and bring them to me.
 3 If anyone says anything to you, answer, ‘The Lord needs them.’ Then he will send them at once.”
 4 This happened so that what was said through the prophet would come true:
-5 “Tell the daughter of [[Zion|The name of the hill where Jerusalem stands. The prophet speaks warmly to Jerusalem and its people, calling them “daughter.”]], ‘Look, your king is coming to you. He is humble, and he is riding on [[a donkey, on a colt|A king at war rode a horse. A donkey is the sign of a king of peace. This is a prophecy from Zechariah 9.]], the young of a pack animal.’”
+5 “Tell the daughter of [[Zion|The name of the hill where Jerusalem stands. The prophet speaks warmly to Jerusalem and its people, calling them “daughter.”]], ‘Look, your king is coming to you. He is humble, and he is riding on [[a donkey, on a colt|A king at war rode a horse. A donkey is the sign of a king of peace. This is a prophecy from Zechariah 9.]], the young of an animal that carries loads.’”
 6 The disciples went and did what Jesus had told them.
 7 They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on top.
 8 A very large crowd [[spread their cloaks on the road|This was how people welcomed a new king. At Mass we remember this day on Palm Sunday.]]. Others cut branches from the trees and laid them on the road.
@@ -809,13 +809,13 @@ BIBLE.push(String.raw`
 ### Jesus clears the Temple
 12 Jesus went into the [[Temple|The one great building in Jerusalem where sacrifices were offered to God. It was the center of Jewish faith and of the nation.]] and drove out everyone who was buying and selling there. He turned over the tables of the [[money changers|Only a special kind of money could be given in the Temple, so these merchants exchanged people’s coins. Doves were the offering that poor people brought.]] and the chairs of those who were selling doves.
 13 “Scripture says, ‘My house will be called a house of prayer,’” he told them. “But you are making it a hideout for robbers.”
-14 People who were blind and lame came to him in the Temple, and he healed them.
+14 People who were blind and people who had trouble walking came to him in the Temple, and he healed them.
 15 The chief priests and the scribes saw the amazing things he did, and they saw the children shouting in the Temple, “Hosanna to the Son of David!” They were angry
 16 and said to him, “Do you hear what these children are saying?” “Yes,” Jesus said. “Have you never read the words, ‘[[From the mouths of children and babies|These words are from Psalm 8. The important leaders didn’t recognize Jesus, but the children knew who he was.]] you have brought out praise’?”
 17 Then he left them and went out of the city to Bethany, where he spent the night.
 ### The fig tree that dried up
 18 Early the next morning, on his way back to the city, Jesus was hungry.
-19 He saw a fig tree by the road and went up to it, but he found nothing on it except leaves. He said to it, “[[May you never bear fruit again|Jesus wasn’t taking out his anger on a tree. This was a parable in action, like the ones the prophets did. The tree had plenty of leaves but no fruit. He was warning about faith that only looks good on the outside.]]!” At once the tree dried up.
+19 He saw a fig tree by the road and went up to it, but he found nothing on it except leaves. He said to it, “[[You will never grow fruit again|Jesus wasn’t taking out his anger on a tree. This was a parable in action, like the ones the prophets did. The tree had plenty of leaves but no fruit. He was warning about faith that only looks good on the outside.]]!” At once the tree dried up.
 20 When the disciples saw this, they were amazed. “How did the fig tree dry up so fast?” they asked.
 21 Jesus answered, “I tell you the truth: if you have faith and don’t doubt, you will do what was done to the fig tree. And more than that, if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will happen.
 22 Whatever you ask for in prayer with faith, you will receive.”
@@ -841,7 +841,7 @@ BIBLE.push(String.raw`
 39 So they grabbed him, threw him out of the vineyard, and killed him.
 40 When the owner of the vineyard comes, what will he do to those farmers?”
 41 They answered, “He will put those evil men to a terrible death. Then he will rent the vineyard to other farmers who will give him his share on time.”
-42 Jesus said to them, “Have you never read this in the Scriptures? ‘[[The stone that the builders threw away|These words are from Psalm 118. A stone thrown away as useless became the most important stone in the building. It means that Jesus, rejected by people, rose again and became the center of the Church.]] has become the cornerstone. The Lord has done this, and it is wonderful to see.’
+42 Jesus said to them, “Have you never read this in the Scriptures? ‘[[The stone that the builders threw away|These words are from Psalm 118. A stone thrown away as useless became the most important stone in the building. It means that Jesus, rejected by people, rose again and became the center of the Church.]] has become the cornerstone, the most important stone of all. The Lord has done this, and it is wonderful to see.’
 43 So I tell you, [[the kingdom of God will be taken away from you|“You” means the leaders standing in front of him. It doesn’t mean that the whole Jewish people was rejected. The Church teaches that God hasn’t taken back the call he gave to the Jews.]] and given to a people who will bear its fruit.
 44 Anyone who falls on this stone will be broken to pieces, and it will crush anyone it falls on.”
 45 When the chief priests and the Pharisees heard his parables, they knew he was talking about them.
@@ -881,7 +881,7 @@ BIBLE.push(String.raw`
 29 Jesus answered, “You are wrong, because you don’t know the Scriptures or the power of God.
 30 At the resurrection people won’t marry. They will be [[like the angels in heaven|This doesn’t mean that people turn into angels. There will be no more death, so there is no need to carry on the family line, and people will live a new life different from this one.]].
 31 And about the resurrection of the dead, haven’t you read what God said to you?
-32 ‘I am the God of Abraham, the God of Isaac, and the God of Jacob.’ He is not the God of the dead but [[of the living|Abraham died hundreds of years before Moses. But God didn’t say “I was” their God. He said “I am.” This means that they are alive even now in front of God.]].”
+32 ‘I am the God of Abraham, the God of Isaac, and the God of Jacob.’ So he is the God [[of the living|Abraham died hundreds of years before Moses. But God didn’t say “I was” their God. He said “I am.” This means that they are alive even now in front of God.]], not of the dead.”
 33 When the crowds heard this, they were amazed at his teaching.
 ### The greatest commandment
 34 When the Pharisees heard that Jesus had left the Sadducees with nothing to say, they gathered together.
@@ -914,7 +914,7 @@ BIBLE.push(String.raw`
 12 Whoever tries to be great will be made humble, and whoever is humble will be made great.
 ### Jesus scolds hypocrites
 13 [[How terrible for you|This is more a warning filled with sadness than a curse. The prophets of the Old Testament cried out like this too. It pairs with “Blessed are” in chapter 5, and here it comes seven times.]], scribes and Pharisees, you hypocrites! You lock the door of the kingdom of heaven in people’s faces. You don’t go in yourselves, and you don’t let in those who want to enter.
-15 How terrible for you, scribes and Pharisees, you hypocrites! You travel over sea and land to win one [[convert|Someone from another religion who joined the Jewish faith. There is no verse 14 because it is not in the oldest copies. It spoke of taking the property of widows while saying long prayers, just as in Mark 12:40.]]. And when you have one, you make that person twice as fit for hell as you are.
+15 How terrible for you, scribes and Pharisees, you hypocrites! You cross the sea and go all over the land to win just one [[convert|Someone from another religion who joined the Jewish faith. There is no verse 14 because it is not in the oldest copies. It spoke of taking the property of widows while saying long prayers, just as in Mark 12:40.]]. And when you have one, you make that person twice as fit for hell as you are.
 16 How terrible for you, blind guides! You say, ‘If you swear by the Temple, the [[oath|Some people of that time divided oaths into those you had to keep and those you didn’t, depending on what you swore by. They used word games to get out of their promises.]] means nothing. But if you swear by the gold of the Temple, you must keep it.’
 17 You blind fools! Which is greater, the gold or the Temple that makes the gold holy?
 18 You also say, ‘If you swear by the altar, it means nothing. But if you swear by the gift on it, you must keep your oath.’
@@ -948,7 +948,7 @@ BIBLE.push(String.raw`
 3 While Jesus was sitting on the Mount of Olives, the disciples came to him alone. “Tell us,” they said, “when will this happen? And what will be the sign [[that you are coming back and that the world is ending|In this chapter, the destruction of the Temple and the end of the world overlap. So it is not easy to tell which words are about which event.]]?”
 4 Jesus answered, “Be careful that no one fools you.
 5 Many people will come using my name. ‘[[I am the Christ|Even today some people claim to be Jesus come back, or claim to know the date the world will end. Jesus warned us ahead of time not to be fooled.]],’ they will say, and they will fool many.
-6 You will hear about wars and rumors of wars. But don’t be alarmed. These things must happen, but it is not the end yet.
+6 You will hear that wars have started, and you will hear rumors of more wars. But don’t be alarmed. These things must happen, but it is not the end yet.
 7 Nation will fight against nation, and kingdom against kingdom. There will be hunger and earthquakes in many places.
 8 All this is only the beginning of the [[birth pains|The pain of giving birth. It hurts, but it leads to new life. It means that this is not simply the end but the way to a new beginning.]].
 9 Then people will hand you over to be hurt and killed. Every nation will hate you because of my name.
@@ -989,7 +989,7 @@ BIBLE.push(String.raw`
 41 Two women will be grinding grain together. One will be taken, and the other will be left.
 42 So stay awake! You don’t know on what day your Lord is coming.
 43 Keep this in mind: if the owner of a house knew what time of night a thief was coming, he would stay awake and not let the thief break in.
-44 So you must be ready too. The Son of Man will come at an hour when you don’t expect him.
+44 So you must be ready too. The Son of Man will come at a time you would never guess.
 ### The faithful servant and the wicked servant
 45 Who is the [[faithful and wise servant|This shows what it means to stay awake. It is not about working out dates. It means taking good care, day by day, of the work we are given and of the people around us.]] whose master puts him in charge of the household to give the others their food at the right time?
 46 It is the one whose master comes back and finds him doing just that! How happy that servant will be.
@@ -997,7 +997,7 @@ BIBLE.push(String.raw`
 48 But suppose the servant is wicked and thinks to himself, ‘My master is taking a long time.’
 49 He begins to beat the other servants and to eat and drink with drunks.
 50 Then the master will come on a day he doesn’t expect and at an hour he can’t guess.
-51 The master will [[punish him severely|The original words mean “cut him in two.” It is an old way to describe a very heavy punishment.]] and make him share the fate of the hypocrites. There he will cry and grind his teeth.
+51 The master will [[punish him severely|The original words mean “cut him in two.” It is an old way to describe a very heavy punishment.]] and make him end up like the hypocrites. There he will cry and grind his teeth.
 ## Chapter 25
 ### The ten bridesmaids
 1 Then the kingdom of heaven will be like ten bridesmaids who took their lamps and went out [[to meet the groom|Wedding feasts were held at night. The bride’s friends went out with lamps to lead the groom to the feast. The groom stands for Jesus, who will come again.]].
@@ -1019,11 +1019,11 @@ BIBLE.push(String.raw`
 16 The servant with five talents went right away, did business with the money, and made five more.
 17 The one with two talents did the same and made two more.
 18 But the one who had received one talent went off, dug a hole in the ground, and hid his master’s money.
-19 After a long time the master of those servants came back and settled accounts with them.
+19 After a long time the master of those servants came back and went over the money with them.
 20 The one who had received five talents came and brought five more. ‘Master,’ he said, ‘you trusted me with five talents. Look, I have made five more.’
-21 His master said, ‘Well done, good and faithful servant! You were faithful with small things, so I will put you in charge of many things. Come and share your master’s joy!’
+21 His master said, ‘Well done! You are a good and faithful servant. You took good care of something small, so now I will trust you with much more. Come and be happy together with me!’
 22 The one who had received two talents also came and said, ‘Master, you trusted me with two talents. Look, I have made two more.’
-23 His master said, ‘[[Well done, good and faithful servant|He gets exactly the same praise as the one who made five. God doesn’t compare us with others to see who did more. He looks at whether we were faithful with what we were given.]]! You were faithful with small things, so I will put you in charge of many things. Come and share your master’s joy!’
+23 His master said, ‘[[Well done! You are a good and faithful servant|He gets exactly the same praise as the one who made five. God doesn’t compare us with others to see who did more. He looks at whether we were faithful with what we were given.]]. You took good care of something small, so now I will trust you with much more. Come and be happy together with me!’
 24 Then the one who had received one talent came and said, ‘Master, I knew that you are [[a hard man|This doesn’t mean that God is really like that. The servant misunderstood his master. If we only think of God as scary, we become too afraid to do anything.]]. You harvest where you didn’t plant, and you gather where you didn’t scatter seed.
 25 I was afraid, so I went and hid your talent in the ground. Look, here is what belongs to you.’
 26 His master answered, ‘You wicked, lazy servant! So you knew that I harvest where I didn’t plant and gather where I didn’t scatter seed?
@@ -1036,7 +1036,7 @@ BIBLE.push(String.raw`
 32 All the nations will be gathered in front of him. He will separate them from each other [[as a shepherd separates sheep from goats|Sheep and goats grazed together during the day and were separated in the evening. It doesn’t mean that goats are bad animals.]].
 33 He will put the sheep on his right and the goats on his left.
 34 Then the king will say to those on his right, ‘Come, you who are blessed by my Father. Receive the kingdom that has been prepared for you since the world was made.
-35 [[I was hungry|The Church adds burying the dead to the things listed here and teaches them as the seven corporal works of mercy.]], and you gave me food. I was thirsty, and you gave me a drink. I was a stranger, and you welcomed me.
+35 [[I was hungry|The Church adds burying the dead to the things listed here and teaches them as the seven corporal works of mercy, which means seven ways to take care of people’s bodily needs.]], and you gave me food. I was thirsty, and you gave me a drink. I was a stranger, and you welcomed me.
 36 I had no clothes, and you gave me something to wear. I was sick, and you took care of me. I was in prison, and you visited me.’
 37 Then the good people will ask, ‘Lord, when did we see you hungry and feed you, or thirsty and give you a drink?
 38 When did we see you as a stranger and welcome you, or without clothes and give you something to wear?
@@ -1124,14 +1124,14 @@ BIBLE.push(String.raw`
 65 Then the high priest [[tore his clothes|Jews did this to show great sadness or anger. They also did it when they heard someone insult God.]] and said, “He has insulted God! Why do we need any more witnesses? You have just heard him insult God.
 66 What do you think?” “He deserves to die,” they answered.
 67 Then they spat in his face and hit him with their fists. Some slapped him
-68 and said, “Prophesy for us, Messiah! Who hit you?”
+68 and said, “Hey, Messiah, take a guess! Who hit you?”
 ### Peter says he doesn’t know Jesus
 69 Peter was sitting outside in the courtyard. One of the servant girls came up to him and said, “You were with Jesus the Galilean too.”
 70 But he denied it in front of everyone. “I don’t know what you are talking about,” he said.
 71 When he went out to the gate, another servant girl saw him and said to the people there, “This man was with Jesus of Nazareth.”
 72 Again he denied it, and this time he swore an oath: “I don’t know the man!”
 73 A little later the people standing there came up to Peter and said, “You must be one of them. We can tell by [[the way you talk|People from Galilee had an accent that others noticed right away.]].”
-74 Then he began to call down curses on himself and to swear, “I don’t know the man!” Just then a rooster crowed.
+74 Then Peter began to swear that God should punish him if he was lying. “I don’t know the man!” he said. Just then a rooster crowed.
 75 Peter remembered what Jesus had said: “Before the rooster crows, you will say three times that you don’t know me.” He went outside and [[cried bitterly|Peter also betrayed Jesus, but he was sorry and came back. Later Jesus made him a leader of the Church. It means that failing is not the end.]].
 ## Chapter 27
 ### Jesus is handed over to Pilate
@@ -1147,7 +1147,7 @@ BIBLE.push(String.raw`
 9 So what was said through [[the prophet Jeremiah|The words are really closer to Zechariah 11. Matthew probably combined them with the stories of a potter and a field in Jeremiah and gave the name of the better-known prophet.]] came true: “They took the thirty silver coins, the price that the people of Israel had set on him,
 10 and they used them to buy the potter’s field, just as the Lord had ordered me.”
 ### Jesus before Pilate
-11 Jesus stood in front of the governor, and the governor asked him, “Are you [[the king of the Jews|To Rome, this title meant that someone was starting a revolt. The leaders had turned a religious matter into a political charge.]]?” “You say so,” Jesus said.
+11 Jesus stood in front of the governor, and the governor asked him, “Are you [[the king of the Jews|To Rome, this title meant that someone was starting a revolt. The leaders had turned a religious matter into a political charge.]]?” “You are the one saying it,” Jesus said.
 12 But when the chief priests and the elders accused him, he gave no answer.
 13 Then Pilate asked him, “Don’t you hear how many things they are saying against you?”
 14 Jesus didn’t answer even one of the charges, and the governor was very surprised.
@@ -1162,7 +1162,7 @@ BIBLE.push(String.raw`
 22 “Then what should I do with Jesus, who is called the Messiah?” Pilate asked. They all said, “[[Crucify him|Crucifixion was the most painful and shameful Roman death penalty. It was used for rebels and slaves.]]!”
 23 “Why? What crime has he committed?” he asked. But they shouted even louder, “Crucify him!”
 24 Pilate saw that he was getting nowhere and that a riot was about to start. So he took water and [[washed his hands|He meant that he wasn’t responsible. But he knew that Jesus was innocent and still allowed him to be put to death. Washing his hands couldn’t take away that responsibility.]] in front of the crowd. “I’m not responsible for this man’s blood,” he said. “It is your doing.”
-25 All the people answered, “[[His blood be on us and on our children|For a long time this verse was wrongly used as an excuse to hate and persecute Jews. At the Second Vatican Council, the Church clearly taught that the death of Jesus must not be blamed on all the Jews of that time or on the Jews of today. Jesus died because of everyone’s sins, and for everyone.]]!”
+25 All the people answered, “[[We and our children will take the blame for his blood|For a long time this verse was wrongly used as an excuse to hate and persecute Jews. At the Second Vatican Council, the Church clearly taught that the death of Jesus must not be blamed on all the Jews of that time or on the Jews of today. Jesus died because of everyone’s sins, and for everyone.]]!”
 26 Then Pilate set Barabbas free for them. He had Jesus whipped and handed him over to be crucified.
 ### The soldiers make fun of Jesus
 27 The governor’s soldiers took Jesus into the governor’s headquarters and gathered the whole unit around him.
@@ -1215,8 +1215,8 @@ BIBLE.push(String.raw`
 2 Suddenly there was a great earthquake. An angel of the Lord came down from heaven, rolled the stone aside, and sat on it.
 3 He looked like lightning, and his clothes were as white as snow.
 4 The guards were so afraid of him that they shook and passed out.
-5 The angel said to the women, “Don’t be afraid. I know that you are looking for Jesus, who was crucified.
-6 He is not here. [[He has been raised|Jesus didn’t just come back to his old life for a while. He rose to a new life in which he will never die again. This is the center of the Christian faith.]], just as he said. Come and see the place where he was lying.
+5 The angel said to the women, “There is no need to be afraid. I know you came to find Jesus, who was nailed to the cross.
+6 He is not here. [[He has been raised|Jesus didn’t just come back to his old life for a while. He rose to a new life in which he will never die again. This is the center of the Christian faith.]], just as he said he would be. Come and look at the place where his body was.
 7 Then go quickly and tell his disciples, ‘He has been raised from the dead. Now he is going to Galilee ahead of you. You will see him there.’ This is the message I have for you.”
 8 The women were afraid but also full of joy. They hurried away from the tomb and ran to tell the disciples.
 9 Then Jesus [[met the women|In those days courts often didn’t accept what a woman said as evidence. Yet the first people to see the risen Jesus and tell others were women.]] and said, “Peace be with you!” They went up to him, took hold of his feet, and worshiped him.
@@ -1231,6 +1231,6 @@ BIBLE.push(String.raw`
 16 The eleven disciples went to Galilee, to the mountain Jesus had told them about.
 17 When they saw him, they bowed down and worshiped him. But [[some of them doubted|Matthew doesn’t hide the fact that some disciples hesitated even when they saw the risen Jesus. Jesus didn’t send them away. He gave them the same work as the others.]].
 18 Jesus came up to them and said, “I have been given all authority in heaven and on earth.
-19 So go and make disciples of [[all nations|In chapter 10 he told them to go only to Israel. Now he sends them to the whole world. Faith is not something to force on people. We share it with love.]]. Baptize them [[in the name of the Father and of the Son and of the Holy Spirit|God is one, and yet he is three distinct persons: the Father, the Son, and the Holy Spirit. This is called the Trinity. We still use these words at baptism and when we make the sign of the cross.]],
-20 and teach them to obey everything I have commanded you. Look, [[I am with you always|This matches the name “Emmanuel” in chapter 1, which means “God is with us.” Jesus is present in his word and in the sacraments, above all in the Eucharist, and wherever we gather together.]], until the end of the world.”
+19 So go and make disciples of [[all nations|In chapter 10 he told them to go only to Israel. Now he sends them to the whole world. Faith is not something to force on people. We share it with love.]]. Baptize them [[in the name of the Father and of the Son and of the Holy Spirit|God is one, and yet he is three distinct persons: the Father, the Son, and the Holy Spirit. This is called the Trinity. We still use these words at baptism and when we make the sign of the cross.]].
+20 Teach them to do everything I told you to do. Look, [[I am with you always|This matches the name “Emmanuel” in chapter 1, which means “God is with us.” Jesus is present in his word and in the sacraments, above all in the Eucharist, and wherever we gather together.]], until the end of the world.”
 `);
