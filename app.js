@@ -87,7 +87,7 @@ function trail(){
   const last=b.full?hs[k]?.textContent:b.secs[k]?.title,parts=[b.group,b.name,...(b.full?[b.secs[i].ref]:[]),last].filter(Boolean);
   const html=parts.map(x=>`<span${b.full&&x===b.secs[i].ref?' class="ch"':''}>${esc(x)}</span>`).join('<i>&gt;</i>');
   if($('crumb').innerHTML!==html)$('crumb').innerHTML=html;
-  document.querySelectorAll('#p-toc .sec').forEach((r,n)=>r.classList.toggle('on',n===k));
+  if(!b.full)document.querySelectorAll('#p-toc .sec').forEach((r,n)=>r.classList.toggle('on',n===k));
 }
 function toc(){
   let o='',part='',grp='';
@@ -99,8 +99,9 @@ function toc(){
     const on=b===cur.b;
     o+=`<button class="row book ${on?'on':''}" data-go="${b.full?b.id+'-1':b.id}" ${on?'aria-current="true"':''}><span>${esc(b.name)}</span><small>${W.ch(b.n,b.id==='psa')}</small></button>`;
     if(!on)return;
-    o+=b.full?`<div class="nums">${b.secs.map((s,i)=>`<button class="${i===cur.i?'on':''}" data-go="${b.id}-${i+1}" aria-label="${s.ref}">${i+1}</button>`).join('')}</div>`
-      :b.secs.length>1?b.secs.map((s,i)=>`<button class="row sec" data-go="${b.id}-${i+1}"><span>${esc(s.title)}</span>${/\d/.test(s.ref)?`<small>${esc(s.ref.replace(/^(Chapters?|Ch\.|Psalm) */,''))}</small>`:''}</button>`).join(''):'';
+    // 전체 풀이 책은 장마다 첫 소제목을 제목으로 쓴다
+    if(b.full)o+=b.secs.map((s,i)=>`<button class="row sec ${i===cur.i?'on':''}" data-go="${b.id}-${i+1}"><span>${esc(plain(s.body.find(l=>l.startsWith('### '))?.slice(4)||s.ref))}</span><small>${esc(s.ref.replace(/^Chapter /,''))}</small></button>`).join('');
+    else o+=b.secs.length>1?b.secs.map((s,i)=>`<button class="row sec" data-go="${b.id}-${i+1}"><span>${esc(s.title)}</span>${/\d/.test(s.ref)?`<small>${esc(s.ref.replace(/^(Chapters?|Ch\.|Psalm) */,''))}</small>`:''}</button>`).join(''):'';
   });
   $('p-toc').innerHTML=o;
 }
@@ -119,7 +120,7 @@ function go(key,{verse,push=true}={}){
   const el=verse?$('v'+verse):!b.full&&m[2]?$('s'+sec):null;
   if(el){el.scrollIntoView({block:verse?'center':'start'});if(verse){el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1800)}}
   else $('scroll').scrollTop=0;
-  $('p-toc').querySelector('.book.on')?.scrollIntoView({block:'nearest'});
+  $('p-toc').querySelector(b.full?'.sec.on':'.book.on')?.scrollIntoView({block:'nearest'});
   trail();return true;
 }
 function tab(n){for(const t of ['toc','find','keep']){const on=t===n;$('t-'+t).setAttribute('aria-selected',on);$('p-'+t).hidden=!on} if(n==='keep'&&W)keepList();store.set('tab',n)}

@@ -42,9 +42,6 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke
 .row span{flex:1}.row small{color:var(--muted);font-size:13px;font-weight:400}
 .dir svg{width:11px;height:11px;color:var(--muted)}.dir[aria-expanded=true] svg{transform:rotate(90deg)}
 .book{padding-left:27px}.sec{padding-left:42px;color:var(--muted)}.sec.on{color:var(--ink)}
-.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:2px;padding:2px 8px 8px 27px}
-.nums button{min-height:36px;text-align:center;border-radius:7px;color:var(--muted);font-variant-numeric:tabular-nums}
-.nums button:hover{background:var(--hover)}.nums .on{background:var(--sel);color:var(--ink);font-weight:650}
 #q{width:100%;height:40px;font-size:16px;background:var(--sheet);border:1px solid var(--line2);border-radius:8px;padding:0 12px}
 .note{color:var(--muted);margin:10px;font-size:14px}
 .hit{display:block;width:100%;padding:7px 10px;border-radius:7px;color:var(--muted);font-size:14px}.hit b{display:block;color:var(--ink);font-weight:650}.hit:hover{background:var(--hover)}
@@ -83,7 +80,7 @@ nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px
  main{padding:0}#sheet{border-radius:0}#menu{display:grid}
  #side{position:fixed;inset:0 auto 0 0;width:min(310px,86vw);background:var(--ground);z-index:20;visibility:hidden;translate:-100% 0;transition:translate .18s,visibility .18s}
  .open #side{visibility:visible;translate:0 0;box-shadow:var(--shadow)}.open #veil{display:block;position:fixed;inset:0;background:#0006;z-index:10}
- #page{padding:22px 18px 40px}#crumb{order:9;flex:0 0 100%;justify-content:flex-start;gap:5px;font-size:13px;padding:0 16px 6px}#crumb span:first-child{flex-shrink:90;min-width:2.2em}#crumb .ch{flex-shrink:0}.bar{flex-wrap:wrap}#next{margin-right:auto}.bar{padding:5px 2px}.bar .ib{width:38px}.row{min-height:42px}.nums button{min-height:42px}
+ #page{padding:22px 18px 40px}#crumb{order:9;flex:0 0 100%;justify-content:flex-start;gap:5px;font-size:13px;padding:0 16px 6px}#crumb span:first-child{flex-shrink:90;min-width:2.2em}#crumb .ch{flex-shrink:0}.bar{flex-wrap:wrap}#next{margin-right:auto}.bar{padding:5px 2px}.bar .ib{width:38px}.row{min-height:42px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{body,#side,main,#sheet,#scroll{display:block;height:auto;overflow:visible}#side,.bar,nav.next{display:none}}
