@@ -59,7 +59,6 @@ main{display:flex;flex-direction:column;height:100%;min-height:0;padding:8px 8px
 #sheet{flex:1;min-height:0;background:var(--sheet);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
 .bar{display:flex;align-items:center;gap:2px;padding:5px 8px;border-bottom:1px solid var(--line)}
 #crumb{flex:1;display:flex;justify-content:center;gap:7px;color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden}#crumb span{overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}#crumb span:last-child{color:var(--ink);flex-shrink:0;max-width:100%}#crumb i{font-style:normal;opacity:.6;flex:none}
-#menu{display:none}
 .fs{font-weight:600}.fs.s{font-size:13px}.fs.l{font-size:19px}
 #scroll{flex:1;overflow-y:auto;position:relative;outline:none}
 #page{max-width:calc(var(--fs)*38 + 64px);margin:0 auto;padding:28px 32px 40px;font-size:var(--fs);line-height:1.85}
@@ -82,10 +81,11 @@ nav.next{display:flex;justify-content:space-between;gap:10px;margin-top:3em;flex
 nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px;font-size:15px;line-height:1.4}nav.next button:hover{background:var(--hover)}
 .legal{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--line);color:var(--muted);font-size:14px;line-height:1.65}.legal a{color:var(--accent)}
 #veil{display:none}
+@media(min-width:641px){.shut #side{display:none}.shut body{grid-template-columns:minmax(0,1fr)}.shut main{padding-left:8px}}
 @media(max-width:640px){
  #lang,#q{font-size:16px;height:42px}
  body{grid-template-columns:minmax(0,1fr)}
- main{padding:0}#sheet{border-radius:0}#menu{display:grid}
+ main{padding:0}#sheet{border-radius:0}
  #side{position:fixed;inset:0 auto 0 0;width:min(310px,86vw);background:var(--ground);z-index:20;visibility:hidden;translate:-100% 0;transition:translate .18s,visibility .18s}
  .open #side{visibility:visible;translate:0 0;box-shadow:var(--shadow)}.open #veil{display:block;position:fixed;inset:0;background:#0006;z-index:10}
  #page{padding:22px 18px 40px}#crumb{order:9;flex:0 0 100%;justify-content:flex-start;gap:5px;font-size:13px;padding:0 16px 6px}#crumb span:first-child{flex-shrink:90;min-width:2.2em}#crumb .ch{flex-shrink:0}.bar{flex-wrap:wrap}#next{margin-right:auto}.bar{padding:5px 2px}.bar .ib{width:38px}.row{min-height:42px}
@@ -108,7 +108,7 @@ nav.next button{border:1px solid var(--line2);border-radius:8px;padding:9px 16px
 <div id="veil"></div>
 <main><div id="sheet">
   <div class="bar">
-    <button class="ib" id="menu" aria-label="차례 열기"><svg viewBox="0 0 18 18"><path d="M3 5h12M3 9h12M3 13h12"/></svg></button>
+    <button class="ib" id="menu" aria-controls="side" aria-label="왼쪽 메뉴 숨기기와 펴기"><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="M7 3v12"/></svg></button>
     <button class="ib" id="prev" aria-label="앞으로 넘기기"><svg viewBox="0 0 18 18"><path d="M11 4 6 9l5 5"/></svg></button>
     <button class="ib" id="next" aria-label="뒤로 넘기기"><svg viewBox="0 0 18 18"><path d="m7 4 5 5-5 5"/></svg></button>
     <div id="crumb"></div>

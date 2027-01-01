@@ -11,15 +11,15 @@ const PARTS=['old1','old2','new1','mark','full/gen','full/mat','full/luk','full/
 const WORDS={
  ko:{brand:'쉬운 성경',toc:'차례',find:'찾기',keep:'책갈피',old:'구약',new:'신약',full:'전체 본문 풀이',all:'전체',short:n=>`줄거리 풀이 (원래 ${n}장)`,ref:(c,v)=>c+','+v,ch:(n,ps)=>n+(ps?'편':'장'),pic:'삽화',
   ph:'낱말 찾기',hint:'성경 전체에서 찾는다. 예: 씨앗, 용서, 베들레헴',none:'찾은 곳이 없다.',hits:n=>n>100?`${n}곳 가운데 100곳`:`${n}곳`,empty:'오른쪽 위 책갈피 단추를 누르면 여기에 모인다.',
-  menu:'차례 열기',prev:'앞으로 넘기기',next:'뒤로 넘기기',small:'글자 작게',big:'글자 크게',A:'가',load:'불러오는 중',
+  menu:'왼쪽 메뉴 숨기기와 펴기',prev:'앞으로 넘기기',next:'뒤로 넘기기',small:'글자 작게',big:'글자 크게',A:'가',load:'불러오는 중',
   legal:'천주교 「성경」의 책 차례와 장절, 이름을 따라 새로 쉽게 풀어쓴 공부용 글이다. 교회가 인정한 공식 번역이 아니다. 미사와 인용에는 <a href="https://bible.cbck.or.kr/" target="_blank" rel="noopener">한국천주교주교회의 「성경」</a>을 쓴다.'},
  en:{brand:'Easy Bible',toc:'Contents',find:'Search',keep:'Bookmarks',old:'Old Testament',new:'New Testament',full:'Full text, retold verse by verse',all:'Full',short:n=>`Short retelling (the original has ${n} chapter${n>1?'s':''})`,ref:(c,v)=>c+':'+v,ch:n=>n+' ch.',pic:'Painting',
   ph:'Search for a word',hint:'Searches the whole Bible. Try: seed, forgive, Bethlehem',none:'Nothing found.',hits:n=>n>100?`First 100 of ${n} results`:`${n} result${n>1?'s':''}`,empty:'Press the bookmark button at the top right to save a page here.',
-  menu:'Open contents',prev:'Previous',next:'Next',small:'Smaller text',big:'Larger text',A:'A',load:'Loading',
+  menu:'Show or hide the contents',prev:'Previous',next:'Next',small:'Smaller text',big:'Larger text',A:'A',load:'Loading',
   legal:'A study text, newly written in plain words. It follows the books, names and verse numbers of the Catholic Bible, but it is not an official translation approved by the Church. For Mass and for quoting, use <a href="https://bible.usccb.org/bible" target="_blank" rel="noopener">an approved translation</a>.'},
  ja:{brand:'やさしい聖書',toc:'目次',find:'検索',keep:'しおり',old:'旧約',new:'新約',full:'全文をやさしく',all:'全文',short:n=>`あらすじ（もとは${n}章）`,ref:(c,v)=>c+'・'+v,ch:(n,ps)=>n+(ps?'編':'章'),pic:'挿絵',
   ph:'ことばを探す',hint:'聖書全体から探します。例：種、ゆるし、ベツレヘム',none:'見つかりませんでした。',hits:n=>n>100?`${n}件のうち100件`:`${n}件`,empty:'右上のしおりボタンを押すと、ここに集まります。',
-  menu:'目次を開く',prev:'前へ',next:'次へ',small:'文字を小さく',big:'文字を大きく',A:'あ',load:'読み込み中',
+  menu:'目次を隠す・開く',prev:'前へ',next:'次へ',small:'文字を小さく',big:'文字を大きく',A:'あ',load:'読み込み中',
   legal:'カトリックの聖書の書名、章と節にそって、新しくやさしく書き直した学習用の文章です。教会が認めた公式の翻訳ではありません。ミサや引用には、教会が認めた聖書を使ってください。'}};
 // 삽화 자리. 줄거리 책은 책:대목, 전체 풀이 책은 책-장:절 (그 절이 든 소제목 아래)
 const ART={'gen:1':'creation','gen:4':'flood','gen:6':'stars','gen:7':'ladder','gen-1:1':'creation','gen-7:17':'flood','gen-9:8':'rainbow','gen-15:5':'stars','gen-28:12':'ladder',
@@ -161,7 +161,10 @@ document.addEventListener('keydown',e=>{
 });
 const turn=d=>{if(!cur)return;const p=pages[pages.indexOf(cur)+d];if(p)go(p.key)};
 $('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
-$('menu').onclick=()=>root.classList.add('open');$('veil').onclick=()=>root.classList.remove('open');
+// 넓은 화면에서는 왼쪽 칸을 접고 펴며 기억하고, 좁은 화면에서는 서랍처럼 연다
+const narrow=matchMedia('(max-width:640px)'),menu=()=>$('menu').setAttribute('aria-expanded',narrow.matches?root.classList.contains('open'):!root.classList.contains('shut'));
+$('menu').onclick=()=>{if(narrow.matches)root.classList.add('open');else store.set('shut',root.classList.toggle('shut'));hide();trail()};
+new MutationObserver(menu).observe(root,{attributeFilter:['class']});narrow.onchange=menu;root.classList.toggle('shut',store.get('shut',false));menu();$('veil').onclick=()=>root.classList.remove('open');
 for(const t of ['toc','find','keep'])$('t-'+t).onclick=()=>{tab(t);if(t==='find')$('q').focus()};
 $('q').oninput=find;
 const size=n=>{fs=Math.min(Math.max(n,14),26);root.style.setProperty('--fs',fs+'px');store.set('fs',fs);hide()};
@@ -177,7 +180,7 @@ async function load(l){
   lang=WORDS[l]?l:'ko';W=WORDS[lang];root.lang=lang;store.set('lang',lang);$('lang').value=lang;$('lang').disabled=true;hide();
   $('brand').textContent=document.title=W.brand;for(const t of ['toc','find','keep'])$('t-'+t).textContent=W[t];
   $('q').placeholder=W.ph;$('q').setAttribute('aria-label',W.ph);$('keep').setAttribute('aria-label',W.keep);
-  for(const x of ['menu','prev','next','small','big'])$(x).setAttribute('aria-label',W[x]);$('small').textContent=$('big').textContent=W.A;
+  for(const x of ['menu','prev','next','small','big']){$(x).setAttribute('aria-label',W[x]);$(x).title=W[x]}$('small').textContent=$('big').textContent=W.A;
   const here=location.hash.slice(1)||store.get('last','gen');
   self.BIBLE=[];let n=0;const say=()=>{$('crumb').textContent=`${W.load} ${n}/${PARTS.length}`};say();
   await Promise.all(PARTS.map(f=>new Promise(ok=>{const s=document.createElement('script');s.src=`data/${lang==='ko'?'':lang+'/'}${f}.js`;s.onload=s.onerror=()=>{n++;say();s.remove();ok()};document.body.append(s)})));
