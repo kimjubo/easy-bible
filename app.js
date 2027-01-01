@@ -85,7 +85,7 @@ function trail(){
   let k=0;hs.forEach((h,n)=>{if(h.getBoundingClientRect().top<=top)k=n});
   if($('scroll').scrollTop+$('scroll').clientHeight>=$('scroll').scrollHeight-4&&$('scroll').scrollTop>0&&!b.full)k=hs.length-1;
   const last=b.full?hs[k]?.textContent:b.secs[k]?.title,parts=[b.group,b.name,...(b.full?[b.secs[i].ref]:[]),last].filter(Boolean);
-  const html=parts.map(x=>`<span>${esc(x)}</span>`).join('<i>&gt;</i>');
+  const html=parts.map(x=>`<span${b.full&&x===b.secs[i].ref?' class="ch"':''}>${esc(x)}</span>`).join('<i>&gt;</i>');
   if($('crumb').innerHTML!==html)$('crumb').innerHTML=html;
   document.querySelectorAll('#p-toc .sec').forEach((r,n)=>r.classList.toggle('on',n===k));
 }
